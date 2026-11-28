@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-11-28T06:16:47+00:00",
+  "generated_utc": "2026-11-28T21:43:30+00:00",
   "as_of": "2026-11-27",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1350,7 +1350,7 @@
   "values": {
     "MSTR": 81.62,
     "ASST": 15.59,
-    "btc": 59866.0664,
+    "btc": 59866.3711,
     "mstr_mnav": 0.9686,
     "asst_mnav": 1.3826,
     "mnav_avg": 1.1756,
@@ -1453,7 +1453,7 @@
       "preferred_notional_m": 12485.6,
       "cash_m": 4901.2,
       "enterprise_value_m": 49363.5,
-      "btc_nav_m": 50964,
+      "btc_nav_m": 50965,
       "btc_nav_per_basic_share": 118.63
     },
     "ASST": {
@@ -1783,10 +1783,10 @@
       "change_pts": -29.0,
       "from_date": "2026-11-21",
       "news": {
-        "headline": "BTC price range on Nov 28, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnpaVmg1dy05bWZZcTBycHBRdlhVUVMwWmtDQlpzNzNqQURMSERNcDFxZE1DQnVtdkdvRlhRa2h5aUQtclNVbjZQR1N4LWNKeEVxZkdEZTRFUjdxa2ItZTJSc3V2b2JWMmQyZE1QSms2T19nRXlndXZYUXdzWWRFcWFmbVZPNlhqVG5KX1FtNEpGU290Yk9ZMTdUNFVxNlUwcFB5emt5eVFYaXVrUTBGdTV3dm1vdw?oc=5",
-        "published": "Sat, 28 Nov 2026 06:04:31 GMT",
-        "publisher": "Robinhood",
+        "headline": "Donald Trump\u2019s Crypto Empire Is Suddenly Crashing Down\u2014Adding To Bitcoin Price Crash Panic - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkQ2bFBwRmw5eHpGWEJVZXR6VWlTR0pRZkxLM3VrRm9kMTVBMFVJVGRlWnJQNXJzYnBrcjV1VW9RelFvUk1BSVJtY3NqNEU0ckpOU2MtMnFGWHB0WmNVaWJudVYtM2tkODhkTnZDelR1b3lGVFJrY1g4Ny1DQnBEaDNrTHVycHR3TUNDRndIYV9mOWIxWHdXd0hZZVA1bFBMQkwxZ3J3V2pKWUNoWjB2UFM4QmQtMUlaNWUxaVhlQThMbGFCcTBnM1V0YjloZmE0QTdaMFk5S284ZGFDZlE?oc=5",
+        "published": "Sat, 28 Nov 2026 13:23:36 GMT",
+        "publisher": "Forbes",
         "via": "Google News RSS"
       }
     },
@@ -1804,10 +1804,10 @@
       "change_pts": 10.0,
       "from_date": "2026-11-27",
       "news": {
-        "headline": "BTC price range on Nov 28, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnpaVmg1dy05bWZZcTBycHBRdlhVUVMwWmtDQlpzNzNqQURMSERNcDFxZE1DQnVtdkdvRlhRa2h5aUQtclNVbjZQR1N4LWNKeEVxZkdEZTRFUjdxa2ItZTJSc3V2b2JWMmQyZE1QSms2T19nRXlndXZYUXdzWWRFcWFmbVZPNlhqVG5KX1FtNEpGU290Yk9ZMTdUNFVxNlUwcFB5emt5eVFYaXVrUTBGdTV3dm1vdw?oc=5",
-        "published": "Sat, 28 Nov 2026 06:04:31 GMT",
-        "publisher": "Robinhood",
+        "headline": "Donald Trump\u2019s Crypto Empire Is Suddenly Crashing Down\u2014Adding To Bitcoin Price Crash Panic - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkQ2bFBwRmw5eHpGWEJVZXR6VWlTR0pRZkxLM3VrRm9kMTVBMFVJVGRlWnJQNXJzYnBrcjV1VW9RelFvUk1BSVJtY3NqNEU0ckpOU2MtMnFGWHB0WmNVaWJudVYtM2tkODhkTnZDelR1b3lGVFJrY1g4Ny1DQnBEaDNrTHVycHR3TUNDRndIYV9mOWIxWHdXd0hZZVA1bFBMQkwxZ3J3V2pKWUNoWjB2UFM4QmQtMUlaNWUxaVhlQThMbGFCcTBnM1V0YjloZmE0QTdaMFk5S284ZGFDZlE?oc=5",
+        "published": "Sat, 28 Nov 2026 13:23:36 GMT",
+        "publisher": "Forbes",
         "via": "Google News RSS"
       }
     },
@@ -1967,11 +1967,11 @@
       "odds": [
         {
           "outcome": "\u2191 100,000",
-          "yes": 0.013
+          "yes": 0.011
         },
         {
           "outcome": "\u2193 55,000",
-          "yes": 0.545
+          "yes": 0.555
         }
       ]
     },
@@ -1988,7 +1988,7 @@
       "odds": [
         {
           "outcome": "Before Jan 1, 2027",
-          "yes": 0.01
+          "yes": 0.023
         }
       ]
     },
@@ -2013,19 +2013,19 @@
       "top": [
         {
           "outcome": "\u2193 55,000",
-          "yes": 0.545
+          "yes": 0.555
         },
         {
           "outcome": "\u2193 50,000",
-          "yes": 0.298
+          "yes": 0.311
         },
         {
           "outcome": "\u2193 45,000",
-          "yes": 0.1315
+          "yes": 0.1345
         },
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.078
+          "yes": 0.08
         }
       ]
     },
@@ -2050,7 +2050,7 @@
         },
         {
           "outcome": "50+ bps increase",
-          "yes": 0.018
+          "yes": 0.0185
         },
         {
           "outcome": "25 bps decrease",
@@ -2065,7 +2065,7 @@
       "top": [
         {
           "outcome": "0 (0 bps)",
-          "yes": 0.987
+          "yes": 0.9875
         },
         {
           "outcome": "1 (25 bps)",
@@ -2088,7 +2088,7 @@
       "top": [
         {
           "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.0035
+          "yes": 0.0045
         }
       ]
     },
@@ -2122,7 +2122,7 @@
       "top": [
         {
           "outcome": "1M+",
-          "yes": 0.0105
+          "yes": 0.008
         }
       ]
     },
@@ -2139,7 +2139,7 @@
       "top": [
         {
           "outcome": "Will MicroStrategy be margin called in 2026?",
-          "yes": 0.038
+          "yes": 0.0345
         }
       ]
     },
@@ -2149,12 +2149,12 @@
       "url": "https://kalshi.com/markets/kxbtcmaxy",
       "top": [
         {
-          "outcome": "Above $129,999.99",
+          "outcome": "Above $99,999.99",
           "yes": 0.02
         },
         {
-          "outcome": "Above $99,999.99",
-          "yes": 0.01
+          "outcome": "Above $129,999.99",
+          "yes": 0.02
         },
         {
           "outcome": "Above $199,999.99",
@@ -2173,19 +2173,19 @@
       "top": [
         {
           "outcome": "Below $55,000.00",
-          "yes": 0.58
+          "yes": 0.6
         },
         {
           "outcome": "Below $50,000.00",
-          "yes": 0.32
+          "yes": 0.33
         },
         {
           "outcome": "Below $45,000.00",
-          "yes": 0.16
+          "yes": 0.18
         },
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.09
+          "yes": 0.1
         }
       ]
     },
@@ -2232,12 +2232,12 @@
           "yes": 0.14
         },
         {
-          "outcome": "Before Apr 1, 2027",
-          "yes": 0.08
+          "outcome": "Before Jul 1, 2027",
+          "yes": 0.1
         },
         {
-          "outcome": "Before Jul 1, 2027",
-          "yes": 0.08
+          "outcome": "Before Apr 1, 2027",
+          "yes": 0.09
         }
       ]
     },
