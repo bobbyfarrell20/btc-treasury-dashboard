@@ -6,6 +6,27 @@
  },
  "jumps": [
   {
+   "date": "2026-11-30",
+   "window": "24h",
+   "source": "polymarket",
+   "group": "BTC",
+   "market": "BTC price targets hit in 2026",
+   "outcome": "↓ 55,000",
+   "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+   "from": 0.565,
+   "to": 0.665,
+   "change_pts": 10.0,
+   "from_date": "2026-11-29",
+   "news": {
+    "headline": "Strategy’s (MSTR) exit from MSCI equity indexes may weigh on bitcoin’s price: Crypto Daily - CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWlmMGN2T2JvU0hYamNkMWVsZjJOX2RLRnFCaVFvVzdTRW05ZXd4cHNpSlRnN0FTY3pzc3VIRkFRVmExYU9IdDBQZ2lnN3FtNjRza0NsTzc5UUJmM04xQjdOYmkydElpZnZmS29hX2Vual8yQXdHdFhlVjJYTUlZOERwOFo3b2tvLU04RGVqNUpzcWl1M1lERHM4TjZBMEtOQW9rbQ?oc=5",
+    "published": "Mon, 30 Nov 2026 12:37:47 GMT",
+    "publisher": "CoinDesk",
+    "via": "Google News RSS"
+   }
+  },
+  {
    "date": "2026-11-28",
    "window": "7d",
    "source": "kalshi",
@@ -140,11 +161,11 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.011
+     "yes": 0.0095
     },
     {
      "outcome": "↓ 55,000",
-     "yes": 0.625
+     "yes": 0.665
     }
    ]
   },
@@ -178,5 +199,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-11-30T14:56:55+00:00"
+ "generated_utc": "2026-11-30T20:58:29+00:00"
 }

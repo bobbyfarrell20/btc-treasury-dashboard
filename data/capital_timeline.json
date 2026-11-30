@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T14:56:33+00:00",
+ "generated_utc": "2026-11-30T20:58:06+00:00",
  "version": 1,
  "MSTR": {
   "basic_shares": [
@@ -509,7 +509,7 @@
    ],
    [
     "2026-11-30",
-    429901599.0,
+    429898203.0,
     "https://api.strategy.com/btc/kpiData",
     false
    ]
@@ -1029,7 +1029,7 @@
    ],
    [
     "2026-11-30",
-    114039430.0,
+    114060444.0,
     "https://api.strategy.com/btc/kpiData",
     false
    ]
@@ -1347,9 +1347,9 @@
     },
     {
      "date": "2026-11-30",
-     "anchor": 429901599,
+     "anchor": 429898203,
      "predicted_from_flows": 429851367.0,
-     "residual": 50232.0,
+     "residual": 46836.0,
      "src": "https://api.strategy.com/btc/kpiData"
     }
    ],
@@ -1463,9 +1463,9 @@
     },
     {
      "date": "2026-11-30",
-     "anchor": 114039430,
+     "anchor": 114060444,
      "predicted_from_flows": 114036493.0,
-     "residual": 2937.0,
+     "residual": 23951.0,
      "src": "https://api.strategy.com/btc/kpiData"
     }
    ],
@@ -1480,33 +1480,33 @@
    ]
   },
   "strategy_kpi_latest": {
-   "fetched_utc": "2026-11-30T14:56:34+00:00",
-   "timestamp_utc": "2026-11-30T14:56:00",
-   "market_cap_m": 34951.0,
-   "ev_m": 49391.0,
+   "fetched_utc": "2026-11-30T20:58:07+00:00",
+   "timestamp_utc": "2026-11-30T20:57:00",
+   "market_cap_m": 34207.0,
+   "ev_m": 48647.0,
    "debt_m": 6714.0,
    "pref_m": 12251.0,
-   "price": 81.3,
+   "price": 79.57,
    "per_ticker": {
     "MSTR": {
-     "shares": 429901599,
-     "price": 81.3
+     "shares": 429898203,
+     "price": 79.57
     },
     "STRK": {
-     "shares": 14016000,
-     "price": 62.5
+     "shares": 14028251,
+     "price": 61.59
     },
     "STRF": {
-     "shares": 12842081,
-     "price": 97.9592
+     "shares": 12844792,
+     "price": 97.16
     },
     "STRD": {
-     "shares": 14025933,
-     "price": 63.24
+     "shares": 14030878,
+     "price": 62.505
     },
     "STRC": {
-     "shares": 73155416,
-     "price": 98.735
+     "shares": 73156523,
+     "price": 97.845
     },
     "STRE": {
      "shares": 7753547,
