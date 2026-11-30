@@ -237,5 +237,19 @@
       "source_url": "https://x.com/STRC_live/status/2126421626333864111",
       "note": "no ATM activity; weekly: seventh straight week with zero ATM, all sessions below $100; Friday close $92.00, up $7.00 from last week's $85.00"
     }
+  },
+  "2026-11-30": {
+    "STRC": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2127508754019058062",
+      "note": "no ATM activity; closed $97.91, still below par; 2.0M shares traded"
+    },
+    "SATA": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2127508754019058062",
+      "note": "no ATM activity; closed $90.33, still well below $100; 405k volume"
+    }
   }
 }
