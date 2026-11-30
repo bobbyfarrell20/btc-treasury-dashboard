@@ -19,10 +19,10 @@
    "change_pts": -29.0,
    "from_date": "2026-11-21",
    "news": {
-    "headline": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWxTN0RtVENGMzZGcnFaa1RIZnNKV3ZRd3k1SGUzUm1fSjBpem03WFR6UzhGX1JEVjZrV2FLalIzSnBrXzA0aFhOQk1hVEFfQmNUdXpya280TjZqeldDZ0JzNDNIMnRyNDdNSHBCWVU1MmZYNDhPeG1CTWk1QV9lY0VjYXlYenhLN1gyWkpKX05oRkdyd0hyeVV6TC1JbHNL?oc=5",
-    "published": "Sat, 28 Nov 2026 18:04:44 GMT",
-    "publisher": "Yahoo Finance",
+    "headline": "Bitcoin Futures - CME Group",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Db1M3SWg3WG9OOU9xZ1QwTjlKUDZvSVpVektnRnFTSXFvdXBmQm5lS2h5ODFwdWl2eFlQT0hRZWR1ZUxfdzFHVXhBZUNKRl9Semw3NG55S0lrUXFXNFR4eVZwdHFtLVZxU1NZeS1Va0RZNU0?oc=5",
+    "published": "Sat, 28 Nov 2026 15:26:16 GMT",
+    "publisher": "CME Group",
     "via": "Google News RSS"
    }
   },
@@ -40,10 +40,10 @@
    "change_pts": 10.0,
    "from_date": "2026-11-27",
    "news": {
-    "headline": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWxTN0RtVENGMzZGcnFaa1RIZnNKV3ZRd3k1SGUzUm1fSjBpem03WFR6UzhGX1JEVjZrV2FLalIzSnBrXzA0aFhOQk1hVEFfQmNUdXpya280TjZqeldDZ0JzNDNIMnRyNDdNSHBCWVU1MmZYNDhPeG1CTWk1QV9lY0VjYXlYenhLN1gyWkpKX05oRkdyd0hyeVV6TC1JbHNL?oc=5",
-    "published": "Sat, 28 Nov 2026 18:04:44 GMT",
-    "publisher": "Yahoo Finance",
+    "headline": "Bitcoin Futures - CME Group",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Db1M3SWg3WG9OOU9xZ1QwTjlKUDZvSVpVektnRnFTSXFvdXBmQm5lS2h5ODFwdWl2eFlQT0hRZWR1ZUxfdzFHVXhBZUNKRl9Semw3NG55S0lrUXFXNFR4eVZwdHFtLVZxU1NZeS1Va0RZNU0?oc=5",
+    "published": "Sat, 28 Nov 2026 15:26:16 GMT",
+    "publisher": "CME Group",
     "via": "Google News RSS"
    }
   },
@@ -130,27 +130,6 @@
     "publisher": "Fortune",
     "via": "Google News RSS"
    }
-  },
-  {
-   "date": "2026-11-22",
-   "window": "24h",
-   "source": "kalshi",
-   "group": "BTC",
-   "market": "How low will BTC get in 2026",
-   "outcome": "Below $55,000.00",
-   "question": null,
-   "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.86,
-   "to": 0.66,
-   "change_pts": -20.0,
-   "from_date": "2026-11-21",
-   "news": {
-    "headline": "‘Dump It Now’—Panic Suddenly Sweeps Bitcoin As Crypto Braces For Massive $2 Trillion Weekend Price Crash - Forbes",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdlBmNjFNYjY0WjVVQXFWb2p3OU1TRHZMSkhaU1gxdVc4eDVJcUpqc293UWU1YnZfRlNtYWwzOTZTa2tiQTg3Y3p1b3RnRzBmZ3ZpYlNBZG1vMzhqOC13UzVhZXROTUhlSnVmQnFPNUVCazAzSUI1TGhCWlhTZ245cnV3MFJ0Y3hNSEo3blVrdTVCRDQyeEtSbzRZd0k1SWNvaUpOS3Mxc1ZmM3ZoWFpMdG4yeXNpa1lnMGU3bzI5YzJZOE4zUGhMMXlZOTlBY3plcXh6Ni16dUZrb3B2RGc?oc=5",
-    "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-    "publisher": "Forbes",
-    "via": "Google News RSS"
-   }
   }
  ],
  "summary": [
@@ -161,11 +140,11 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.012
+     "yes": 0.011
     },
     {
      "outcome": "↓ 55,000",
-     "yes": 0.575
+     "yes": 0.625
     }
    ]
   },
@@ -199,5 +178,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-11-29T21:44:45+00:00"
+ "generated_utc": "2026-11-30T14:56:55+00:00"
 }

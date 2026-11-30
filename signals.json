@@ -21,8 +21,8 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-11-29T21:44:45+00:00",
-  "as_of": "2026-11-27",
+  "generated_utc": "2026-11-30T14:56:55+00:00",
+  "as_of": "2026-11-30",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
     "action": "STAY_BTC",
@@ -30,7 +30,7 @@
     "also_valid": null,
     "lean": null,
     "notes": [],
-    "rotation_z": 0.944,
+    "rotation_z": 0.908,
     "per_asset": {
       "MSTR": {
         "preferred": "STRC",
@@ -42,8 +42,8 @@
         "buyback_held": false,
         "flywheel_state": "Stalled",
         "flywheel_effect": "STRC stalled \u2192 flywheel off for MSTR",
-        "mnav_ev": 0.9686,
-        "mnav_ev_pct": 0.016,
+        "mnav_ev": 0.9828,
+        "mnav_ev_pct": 0.036,
         "has_data": true
       },
       "ASST": {
@@ -56,8 +56,8 @@
         "buyback_held": false,
         "flywheel_state": "Stalled",
         "flywheel_effect": "SATA stalled \u2192 flywheel off for ASST",
-        "mnav_ev": 1.3826,
-        "mnav_ev_pct": 0.639,
+        "mnav_ev": 1.3887,
+        "mnav_ev_pct": 0.655,
         "has_data": true
       }
     }
@@ -66,9 +66,9 @@
     "STRC": {
       "preferred": "STRC",
       "parent": "MSTR",
-      "date": "2026-11-27",
-      "close": 98.9,
-      "price": 98.9,
+      "date": "2026-11-30",
+      "close": 98.735,
+      "price": 98.735,
       "peg_state": "SELL",
       "status": "OFF_PEG",
       "flywheel_code": "STALLED",
@@ -76,7 +76,7 @@
       "flywheel_on_for_call": false,
       "buyback_held": false,
       "on_close_threshold": 100.0,
-      "session_complete": true,
+      "session_complete": false,
       "touched_trigger_today": false,
       "flywheel_state": "Stalled",
       "flywheel_effect": "STRC stalled \u2192 flywheel off for MSTR",
@@ -85,10 +85,10 @@
       "last_below_trigger": null,
       "minutes_below_trigger_now": null,
       "method": "intraday_1m",
-      "vol_mult": 0.57,
-      "vol_partial_session": false,
+      "vol_mult": 1.5,
+      "vol_partial_session": true,
       "share_vol_at_or_above_100": 0.0,
-      "days_in_state": 136,
+      "days_in_state": 137,
       "running_hot_days_1y": 16,
       "atm_day": false,
       "atm": {
@@ -96,8 +96,7 @@
         "btc_raised": 0,
         "source_url": "https://x.com/STRC_live/status/2126421589239517326",
         "note": "no ATM activity; weekly recap: fourteenth straight week with zero ATM; closed $98.90, rebounded from $93.60, up $5.30 on the week",
-        "verified_by_8k": false,
-        "provisional": true
+        "verified_by_8k": true
       },
       "atm_date": "2026-11-27",
       "btc_today": 0.0,
@@ -181,310 +180,10 @@
       "off_minutes_below": 30,
       "stalled_below": 99.0,
       "threshold": 100.0,
-      "distance_to_threshold": -1.1,
-      "distance_to_trigger": -0.9,
-      "distance_to_par": -1.1,
+      "distance_to_threshold": -1.265,
+      "distance_to_trigger": -1.065,
+      "distance_to_par": -1.265,
       "sparkline": [
-        {
-          "t": 1795617000,
-          "c": 96.27
-        },
-        {
-          "t": 1795617300,
-          "c": 95.79
-        },
-        {
-          "t": 1795617600,
-          "c": 96.201
-        },
-        {
-          "t": 1795617900,
-          "c": 96.025
-        },
-        {
-          "t": 1795618200,
-          "c": 96.09
-        },
-        {
-          "t": 1795618500,
-          "c": 96.615
-        },
-        {
-          "t": 1795618800,
-          "c": 96.78
-        },
-        {
-          "t": 1795619100,
-          "c": 96.885
-        },
-        {
-          "t": 1795619400,
-          "c": 96.23
-        },
-        {
-          "t": 1795619700,
-          "c": 96.25
-        },
-        {
-          "t": 1795620000,
-          "c": 96.21
-        },
-        {
-          "t": 1795620300,
-          "c": 96.29
-        },
-        {
-          "t": 1795620600,
-          "c": 96.3
-        },
-        {
-          "t": 1795620900,
-          "c": 96.5
-        },
-        {
-          "t": 1795621200,
-          "c": 96.4
-        },
-        {
-          "t": 1795621500,
-          "c": 96.36
-        },
-        {
-          "t": 1795621800,
-          "c": 96.441
-        },
-        {
-          "t": 1795622100,
-          "c": 96.6
-        },
-        {
-          "t": 1795622400,
-          "c": 96.67
-        },
-        {
-          "t": 1795622700,
-          "c": 96.59
-        },
-        {
-          "t": 1795623000,
-          "c": 96.315
-        },
-        {
-          "t": 1795623300,
-          "c": 96.5
-        },
-        {
-          "t": 1795623600,
-          "c": 96.58
-        },
-        {
-          "t": 1795623900,
-          "c": 96.73
-        },
-        {
-          "t": 1795624200,
-          "c": 96.66
-        },
-        {
-          "t": 1795624500,
-          "c": 96.662
-        },
-        {
-          "t": 1795624800,
-          "c": 96.95
-        },
-        {
-          "t": 1795625100,
-          "c": 96.55
-        },
-        {
-          "t": 1795625400,
-          "c": 96.6
-        },
-        {
-          "t": 1795625700,
-          "c": 96.65
-        },
-        {
-          "t": 1795626000,
-          "c": 96.83
-        },
-        {
-          "t": 1795626300,
-          "c": 97.079
-        },
-        {
-          "t": 1795626600,
-          "c": 97.54
-        },
-        {
-          "t": 1795626900,
-          "c": 97.6
-        },
-        {
-          "t": 1795627200,
-          "c": 97.835
-        },
-        {
-          "t": 1795627500,
-          "c": 97.57
-        },
-        {
-          "t": 1795627800,
-          "c": 97.53
-        },
-        {
-          "t": 1795628100,
-          "c": 97.88
-        },
-        {
-          "t": 1795628400,
-          "c": 97.925
-        },
-        {
-          "t": 1795628700,
-          "c": 98.01
-        },
-        {
-          "t": 1795629000,
-          "c": 98.055
-        },
-        {
-          "t": 1795629300,
-          "c": 98.14
-        },
-        {
-          "t": 1795629600,
-          "c": 97.89
-        },
-        {
-          "t": 1795629900,
-          "c": 97.95
-        },
-        {
-          "t": 1795630200,
-          "c": 97.805
-        },
-        {
-          "t": 1795630500,
-          "c": 97.94
-        },
-        {
-          "t": 1795630800,
-          "c": 97.975
-        },
-        {
-          "t": 1795631400,
-          "c": 97.9
-        },
-        {
-          "t": 1795631700,
-          "c": 97.93
-        },
-        {
-          "t": 1795632000,
-          "c": 97.915
-        },
-        {
-          "t": 1795632300,
-          "c": 98.17
-        },
-        {
-          "t": 1795632600,
-          "c": 98.155
-        },
-        {
-          "t": 1795632900,
-          "c": 98.262
-        },
-        {
-          "t": 1795633200,
-          "c": 98.15
-        },
-        {
-          "t": 1795633500,
-          "c": 98.215
-        },
-        {
-          "t": 1795633800,
-          "c": 98.1
-        },
-        {
-          "t": 1795634100,
-          "c": 98.149
-        },
-        {
-          "t": 1795634400,
-          "c": 98.1
-        },
-        {
-          "t": 1795634700,
-          "c": 98.145
-        },
-        {
-          "t": 1795635000,
-          "c": 98.18
-        },
-        {
-          "t": 1795635300,
-          "c": 98.215
-        },
-        {
-          "t": 1795635900,
-          "c": 98.195
-        },
-        {
-          "t": 1795636200,
-          "c": 98.175
-        },
-        {
-          "t": 1795636500,
-          "c": 98.21
-        },
-        {
-          "t": 1795637100,
-          "c": 98.215
-        },
-        {
-          "t": 1795637400,
-          "c": 98.17
-        },
-        {
-          "t": 1795638000,
-          "c": 98.12
-        },
-        {
-          "t": 1795638300,
-          "c": 98.11
-        },
-        {
-          "t": 1795638600,
-          "c": 98.02
-        },
-        {
-          "t": 1795638900,
-          "c": 98.13
-        },
-        {
-          "t": 1795639200,
-          "c": 98.05
-        },
-        {
-          "t": 1795639500,
-          "c": 98.07
-        },
-        {
-          "t": 1795639800,
-          "c": 98.13
-        },
-        {
-          "t": 1795640100,
-          "c": 98.07
-        },
-        {
-          "t": 1795640340,
-          "c": 98.03
-        },
         {
           "t": 1795789800,
           "c": 98.4
@@ -648,6 +347,34 @@
         {
           "t": 1795802400,
           "c": 98.9
+        },
+        {
+          "t": 1796049000,
+          "c": 98.42
+        },
+        {
+          "t": 1796049300,
+          "c": 98.763
+        },
+        {
+          "t": 1796049600,
+          "c": 98.71
+        },
+        {
+          "t": 1796049900,
+          "c": 99.0
+        },
+        {
+          "t": 1796050200,
+          "c": 98.93
+        },
+        {
+          "t": 1796050500,
+          "c": 98.8
+        },
+        {
+          "t": 1796050564,
+          "c": 98.735
         }
       ],
       "sparkline_par": 100.0,
@@ -667,14 +394,14 @@
           "note": "Strategy 8-K (filed 2026-11-09, accession 0001193125-26-452693), ATM table for Nov 2-8: STRC Shares Sold '-', notional '-'. Repurchase table: 1,887,464 STRC repurchased for $188.3M, funded by MSTR ATM sales (2,051,348 MSTR shares, $283.8M net; 1,036 BTC bought with MSTR proceeds). Contradicts @STRC_live's 2026-11-04 '392k STRC shares / 191 BTC' wrap. No later Strategy 8-K filed through 2026-11-13 (next weekly expected Mon 2026-11-16)."
         }
       },
-      "atm_verified_through": "2026-11-22"
+      "atm_verified_through": "2026-11-29"
     },
     "SATA": {
       "preferred": "SATA",
       "parent": "ASST",
-      "date": "2026-11-27",
-      "close": 92.0,
-      "price": 92.0,
+      "date": "2026-11-30",
+      "close": 92.19,
+      "price": 92.19,
       "peg_state": "SELL",
       "status": "OFF_PEG",
       "flywheel_code": "STALLED",
@@ -682,7 +409,7 @@
       "flywheel_on_for_call": false,
       "buyback_held": false,
       "on_close_threshold": 99.8,
-      "session_complete": true,
+      "session_complete": false,
       "touched_trigger_today": false,
       "flywheel_state": "Stalled",
       "flywheel_effect": "SATA stalled \u2192 flywheel off for ASST",
@@ -691,10 +418,10 @@
       "last_below_trigger": null,
       "minutes_below_trigger_now": null,
       "method": "intraday_1m",
-      "vol_mult": 0.36,
-      "vol_partial_session": false,
+      "vol_mult": 1.61,
+      "vol_partial_session": true,
       "share_vol_at_or_above_100": 0.0,
-      "days_in_state": 37,
+      "days_in_state": 38,
       "running_hot_days_1y": 16,
       "atm_day": false,
       "atm": {
@@ -702,8 +429,7 @@
         "btc_raised": 0,
         "source_url": "https://x.com/STRC_live/status/2126421626333864111",
         "note": "no ATM activity; weekly: seventh straight week with zero ATM, all sessions below $100; Friday close $92.00, up $7.00 from last week's $85.00",
-        "verified_by_8k": false,
-        "provisional": true
+        "verified_by_8k": true
       },
       "atm_date": "2026-11-27",
       "btc_today": 0.0,
@@ -787,198 +513,10 @@
       "off_minutes_below": 30,
       "stalled_below": 99.0,
       "threshold": 99.8,
-      "distance_to_threshold": -7.8,
-      "distance_to_trigger": -7.8,
-      "distance_to_par": -8.0,
+      "distance_to_threshold": -7.61,
+      "distance_to_trigger": -7.61,
+      "distance_to_par": -7.81,
       "sparkline": [
-        {
-          "t": 1795617000,
-          "c": 87.525
-        },
-        {
-          "t": 1795617300,
-          "c": 87.145
-        },
-        {
-          "t": 1795617600,
-          "c": 87.115
-        },
-        {
-          "t": 1795617900,
-          "c": 86.895
-        },
-        {
-          "t": 1795618500,
-          "c": 87.496
-        },
-        {
-          "t": 1795618800,
-          "c": 87.92
-        },
-        {
-          "t": 1795619100,
-          "c": 87.845
-        },
-        {
-          "t": 1795619400,
-          "c": 87.46
-        },
-        {
-          "t": 1795620000,
-          "c": 86.911
-        },
-        {
-          "t": 1795620300,
-          "c": 86.77
-        },
-        {
-          "t": 1795620600,
-          "c": 86.975
-        },
-        {
-          "t": 1795621200,
-          "c": 86.822
-        },
-        {
-          "t": 1795621500,
-          "c": 86.995
-        },
-        {
-          "t": 1795621800,
-          "c": 86.735
-        },
-        {
-          "t": 1795623000,
-          "c": 86.937
-        },
-        {
-          "t": 1795623600,
-          "c": 86.95
-        },
-        {
-          "t": 1795623900,
-          "c": 87.17
-        },
-        {
-          "t": 1795624200,
-          "c": 87.01
-        },
-        {
-          "t": 1795624800,
-          "c": 86.925
-        },
-        {
-          "t": 1795625100,
-          "c": 86.98
-        },
-        {
-          "t": 1795626000,
-          "c": 87.26
-        },
-        {
-          "t": 1795626600,
-          "c": 88.022
-        },
-        {
-          "t": 1795626900,
-          "c": 87.9
-        },
-        {
-          "t": 1795627200,
-          "c": 88.0
-        },
-        {
-          "t": 1795627800,
-          "c": 88.06
-        },
-        {
-          "t": 1795628400,
-          "c": 88.31
-        },
-        {
-          "t": 1795628700,
-          "c": 88.58
-        },
-        {
-          "t": 1795629000,
-          "c": 88.67
-        },
-        {
-          "t": 1795629300,
-          "c": 88.83
-        },
-        {
-          "t": 1795629600,
-          "c": 88.69
-        },
-        {
-          "t": 1795630200,
-          "c": 88.91
-        },
-        {
-          "t": 1795630800,
-          "c": 89.25
-        },
-        {
-          "t": 1795631100,
-          "c": 88.96
-        },
-        {
-          "t": 1795631400,
-          "c": 89.19
-        },
-        {
-          "t": 1795632000,
-          "c": 88.995
-        },
-        {
-          "t": 1795632300,
-          "c": 89.045
-        },
-        {
-          "t": 1795632600,
-          "c": 89.24
-        },
-        {
-          "t": 1795632900,
-          "c": 89.52
-        },
-        {
-          "t": 1795633500,
-          "c": 89.666
-        },
-        {
-          "t": 1795634100,
-          "c": 89.6
-        },
-        {
-          "t": 1795634700,
-          "c": 89.538
-        },
-        {
-          "t": 1795638300,
-          "c": 90.26
-        },
-        {
-          "t": 1795638600,
-          "c": 90.06
-        },
-        {
-          "t": 1795638900,
-          "c": 89.835
-        },
-        {
-          "t": 1795639200,
-          "c": 89.95
-        },
-        {
-          "t": 1795639500,
-          "c": 90.11
-        },
-        {
-          "t": 1795640340,
-          "c": 89.9
-        },
         {
           "t": 1795789800,
           "c": 91.6
@@ -1090,11 +628,35 @@
         {
           "t": 1795802400,
           "c": 92.0
+        },
+        {
+          "t": 1796049000,
+          "c": 92.05
+        },
+        {
+          "t": 1796049300,
+          "c": 92.35
+        },
+        {
+          "t": 1796049600,
+          "c": 92.25
+        },
+        {
+          "t": 1796049900,
+          "c": 92.15
+        },
+        {
+          "t": 1796050200,
+          "c": 92.165
+        },
+        {
+          "t": 1796050577,
+          "c": 92.19
         }
       ],
       "sparkline_par": 100.0,
       "atm_cancelled": null,
-      "atm_verified_through": "2026-11-20"
+      "atm_verified_through": "2026-11-27"
     }
   },
   "flywheel_state": {
@@ -1152,14 +714,14 @@
         "peg_state": "SELL",
         "flywheel_code": "STALLED",
         "flywheel_state": "Stalled",
-        "mnav": 0.9686,
-        "mnav_pct_1y": 0.016,
+        "mnav": 0.9828,
+        "mnav_pct_1y": 0.036,
         "zone": "CHEAP",
         "low_fair": false,
         "cheap_or_low_fair": true,
         "flywheel_cheap": false,
         "very_low_mnav": true,
-        "very_low_reason": "mNAV incl. debt & preferreds 0.97x <= 1.0x; 1y percentile 2% <= 20%",
+        "very_low_reason": "mNAV incl. debt & preferreds 0.98x <= 1.0x; 1y percentile 4% <= 20%",
         "very_low_with_peg_near_or_on": false
       },
       "ASST": {
@@ -1167,8 +729,8 @@
         "peg_state": "SELL",
         "flywheel_code": "STALLED",
         "flywheel_state": "Stalled",
-        "mnav": 1.3826,
-        "mnav_pct_1y": 0.639,
+        "mnav": 1.3887,
+        "mnav_pct_1y": 0.655,
         "zone": "OVERVALUED",
         "low_fair": false,
         "cheap_or_low_fair": false,
@@ -1181,25 +743,25 @@
   },
   "btc_yield": {
     "MSTR": {
-      "30d": -0.01092,
-      "90d": -0.02103,
-      "ytd": -0.0492,
-      "1y": -0.07122,
-      "prev_30d": -0.00146,
+      "30d": -0.00916,
+      "90d": -0.01118,
+      "ytd": -0.04787,
+      "1y": -0.06656,
+      "prev_30d": -0.00183,
       "accelerating": false,
-      "btc_per_1000_diluted_shares": 1.85392
+      "btc_per_1000_diluted_shares": 1.85652
     },
     "ASST": {
-      "30d": 0.0094,
-      "90d": 0.39125,
-      "ytd": 1.00083,
-      "1y": 0.99238,
-      "prev_30d": 0.2134,
+      "30d": 0.00478,
+      "90d": 0.38889,
+      "ytd": 0.99731,
+      "1y": 0.98888,
+      "prev_30d": 0.2169,
       "accelerating": false,
-      "btc_per_1000_diluted_shares": 0.33376
+      "btc_per_1000_diluted_shares": 0.3332
     }
   },
-  "headline": "SELL/TRIM MSTR (STRC Stalled \u2192 flywheel off for MSTR); SELL/TRIM ASST (SATA Stalled \u2192 flywheel off for ASST); DIP-BUY: BTC -16% in 10 trading days; buy MSTR (mNAV fell most)",
+  "headline": "SELL/TRIM MSTR (STRC Stalled \u2192 flywheel off for MSTR); SELL/TRIM ASST (SATA Stalled \u2192 flywheel off for ASST)",
   "per_asset": {
     "MSTR": {
       "peg_state": "SELL",
@@ -1209,11 +771,11 @@
       "flywheel_code": "STALLED",
       "overheated_floor": 1.25,
       "action": "SELL",
-      "mnav": 0.9686,
-      "mnav_pct_1y": 0.016,
+      "mnav": 0.9828,
+      "mnav_pct_1y": 0.036,
       "overheated": false,
-      "price_chg_dip_window": -0.2866,
-      "mnav_chg_dip_window": -0.0736
+      "price_chg_dip_window": -0.27,
+      "mnav_chg_dip_window": -0.0836
     },
     "ASST": {
       "peg_state": "SELL",
@@ -1223,35 +785,35 @@
       "flywheel_code": "STALLED",
       "overheated_floor": 1.3,
       "action": "SELL",
-      "mnav": 1.3826,
-      "mnav_pct_1y": 0.639,
+      "mnav": 1.3887,
+      "mnav_pct_1y": 0.655,
       "overheated": false,
-      "price_chg_dip_window": -0.2993,
-      "mnav_chg_dip_window": -0.033
+      "price_chg_dip_window": -0.2837,
+      "mnav_chg_dip_window": -0.048
     }
   },
   "both_overheated": false,
   "rotation": "NEUTRAL",
   "dip": {
-    "active": true,
-    "target": "MSTR",
+    "active": false,
+    "target": null,
     "lookback_trading_days": 10,
     "trigger_btc_drop": 0.15,
-    "btc_change": -0.1609,
+    "btc_change": -0.1349,
     "cheapened_most": "MSTR",
-    "mstr_price_change": -0.2866,
-    "asst_price_change": -0.2993,
-    "mstr_mnav_change": -0.0736,
-    "asst_mnav_change": -0.033
+    "mstr_price_change": -0.27,
+    "asst_price_change": -0.2837,
+    "mstr_mnav_change": -0.0836,
+    "asst_mnav_change": -0.048
   },
   "strc_buyback_support": true,
   "buyback_support": {
     "flag": true,
-    "week_start": "2026-11-16",
-    "week_end": "2026-11-22",
-    "filed": "2026-11-23",
-    "source": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm",
-    "buyback_m": 211.8,
+    "week_start": "2026-11-23",
+    "week_end": "2026-11-29",
+    "filed": "2026-11-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm",
+    "buyback_m": 227.1,
     "sales_m": 0.0,
     "sales_inferred": false,
     "since": "2026-07-27",
@@ -1281,97 +843,97 @@
       "STRC": {
         "preferred": "STRC",
         "issuer": "MSTR",
-        "start": "2026-11-16",
-        "end": "2026-11-22",
-        "filed": "2026-11-23",
+        "start": "2026-11-23",
+        "end": "2026-11-29",
+        "filed": "2026-11-30",
         "verdict": "no_sales",
         "sec_notional_m": 0.0,
         "sec_shares_sold": 0,
-        "buyback_m": 211.8,
-        "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm",
+        "buyback_m": 227.1,
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm",
         "origin": "auto_8k"
       },
       "SATA": {
         "preferred": "SATA",
         "issuer": "ASST",
-        "start": "2026-11-14",
-        "end": "2026-11-20",
-        "filed": "2026-11-23",
+        "start": "2026-11-21",
+        "end": "2026-11-27",
+        "filed": "2026-11-30",
         "verdict": "no_sales",
         "sec_shares_sold": 0.0,
-        "source_url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026075372/asst-20261123.htm",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123/asst-20261130.htm",
         "origin": "auto_8k"
       }
     },
     "provisional_after": {
-      "STRC": "2026-11-22",
-      "SATA": "2026-11-20"
+      "STRC": "2026-11-29",
+      "SATA": "2026-11-27"
     }
   },
   "zone_buffer_mnav": 0.03,
   "sats_context": {
-    "date": "2026-11-27",
-    "price": 90.51,
+    "date": "2026-11-30",
+    "price": 90.6,
     "stated_value": 100.0,
     "issue_price": 90.0,
-    "vs_stated": -9.49,
-    "vs_issue": 0.51,
-    "shares_outstanding": 7141037.0,
-    "shares_date": "2026-11-20",
-    "shares_source": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026075372/asst-20261123.htm",
+    "vs_stated": -9.4,
+    "vs_issue": 0.6,
+    "shares_outstanding": 7173838.0,
+    "shares_date": "2026-11-27",
+    "shares_source": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123/asst-20261130.htm",
     "latest_atm": {
-      "date": "2026-11-13",
-      "prev_date": "2026-11-06",
-      "shares_added": 104478.0,
-      "stated_value_m": 10.4,
-      "source": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026074004/asst-20261116.htm"
+      "date": "2026-11-27",
+      "prev_date": "2026-11-20",
+      "shares_added": 32801.0,
+      "stated_value_m": 3.3,
+      "source": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123/asst-20261130.htm"
     },
     "atm_note": null,
     "note": "Context only, not a trigger."
   },
   "peg": {
     "STRC": {
-      "price": 98.9,
+      "price": 98.735,
       "state": "SELL",
       "flywheel_state": "Stalled",
       "flywheel_code": "STALLED",
-      "distance_from_par": -1.1
+      "distance_from_par": -1.265
     },
     "SATA": {
-      "price": 92.0,
+      "price": 92.19,
       "state": "SELL",
       "flywheel_state": "Stalled",
       "flywheel_code": "STALLED",
-      "distance_from_par": -8.0
+      "distance_from_par": -7.81
     }
   },
   "signal_basis": "ev",
   "signal_basis_label": "mNAV incl. debt & preferreds: adds debt and preferreds, minus cash ((price x basic shares + debt + preferred notional - cash) / BTC NAV)",
   "values": {
-    "MSTR": 81.62,
-    "ASST": 15.59,
-    "btc": 59866.3711,
-    "mstr_mnav": 0.9686,
-    "asst_mnav": 1.3826,
-    "mnav_avg": 1.1756,
-    "mnav_spread": 0.414,
-    "spread_z": 0.944,
-    "ratio": 0.19101,
-    "mstr_mnav_basic": 0.688,
-    "asst_mnav_basic": 0.764,
-    "mstr_mnav_ev": 0.9686,
-    "asst_mnav_ev": 1.3826,
-    "mstr_mnav_diluted": 0.7354,
-    "asst_mnav_diluted": 0.7802,
-    "mstr_ev_m": 49363.5,
-    "asst_ev_m": 3592.5,
-    "btc_chg": -0.1609,
-    "mstr_chg": -0.2866,
-    "asst_chg": -0.2993,
-    "mstr_mnav_chg": -0.0736,
-    "asst_mnav_chg": -0.033,
-    "mstr_nav_ps": 110.99,
-    "asst_nav_ps": 19.98
+    "MSTR": 81.48,
+    "ASST": 15.3,
+    "btc": 59039.3906,
+    "mstr_mnav": 0.9828,
+    "asst_mnav": 1.3887,
+    "mnav_avg": 1.1858,
+    "mnav_spread": 0.4059,
+    "spread_z": 0.908,
+    "ratio": 0.18778,
+    "mstr_mnav_basic": 0.696,
+    "asst_mnav_basic": 0.7616,
+    "mstr_mnav_ev": 0.9828,
+    "asst_mnav_ev": 1.3887,
+    "mstr_mnav_diluted": 0.7434,
+    "asst_mnav_diluted": 0.7778,
+    "mstr_ev_m": 49465.7,
+    "asst_ev_m": 3562.4,
+    "btc_chg": -0.1349,
+    "mstr_chg": -0.27,
+    "asst_chg": -0.2837,
+    "mstr_mnav_chg": -0.0836,
+    "asst_mnav_chg": -0.048,
+    "mstr_nav_ps": 109.61,
+    "asst_nav_ps": 19.67
   },
   "zone_display_labels": {
     "CHEAP": "CHEAP",
@@ -1388,8 +950,8 @@
         "overheated": false,
         "blocks_buys": false,
         "basis": "ev",
-        "mnav": 0.9686,
-        "mnav_pct_1y": 0.016,
+        "mnav": 0.9828,
+        "mnav_pct_1y": 0.036,
         "floor": 1.25,
         "percentile_min": 0.9,
         "above_floor": false,
@@ -1398,19 +960,19 @@
         "rule": "overheated = mNAV >= floor AND 1y percentile >= percentile_min; the zone label (VERY RICH = floor OR 90th pct) does not block buys"
       },
       "market_standard": {
-        "mnav": 0.688,
-        "mnav_pct_1y": 0.107,
+        "mnav": 0.696,
+        "mnav_pct_1y": 0.127,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
         "cutoffs": {
-          "p25": 0.7871,
-          "median": 0.8452,
+          "p25": 0.7859,
+          "median": 0.8444,
           "p75": 0.9017,
           "p90": 0.9478,
           "cheap_cap": 1.1,
           "cheap_cap_eff": 1.1,
           "cheap_pct": 0.25,
-          "cheap_gate": 0.7871,
+          "cheap_gate": 0.7859,
           "cap_mode": "halving",
           "halving_bonus": 0.0,
           "halving_phase": "bear",
@@ -1422,19 +984,19 @@
         }
       },
       "all_in_ev": {
-        "mnav": 0.9686,
-        "mnav_pct_1y": 0.016,
+        "mnav": 0.9828,
+        "mnav_pct_1y": 0.036,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
         "cutoffs": {
-          "p25": 1.0466,
-          "median": 1.1062,
+          "p25": 1.046,
+          "median": 1.1058,
           "p75": 1.1831,
           "p90": 1.2307,
           "cheap_cap": 1.1,
           "cheap_cap_eff": 1.1,
           "cheap_pct": 0.25,
-          "cheap_gate": 1.0466,
+          "cheap_gate": 1.046,
           "cap_mode": "halving",
           "halving_bonus": 0.0,
           "halving_phase": "bear",
@@ -1445,16 +1007,16 @@
           "anticip_score": 0.0
         }
       },
-      "diluted_equity_mnav": 0.7354,
-      "price": 81.62,
-      "btc_held": 851305.0,
-      "basic_shares": 429597223.0,
-      "debt_m": 6715.4,
-      "preferred_notional_m": 12485.6,
-      "cash_m": 4901.2,
-      "enterprise_value_m": 49363.5,
-      "btc_nav_m": 50965,
-      "btc_nav_per_basic_share": 118.63
+      "diluted_equity_mnav": 0.7434,
+      "price": 81.48,
+      "btc_held": 852500.0,
+      "basic_shares": 429901599.0,
+      "debt_m": 6714.0,
+      "preferred_notional_m": 12248.3,
+      "cash_m": 4525.0,
+      "enterprise_value_m": 49465.7,
+      "btc_nav_m": 50331,
+      "btc_nav_per_basic_share": 117.08
     },
     "ASST": {
       "signal_basis": "ev",
@@ -1464,8 +1026,8 @@
         "overheated": false,
         "blocks_buys": false,
         "basis": "ev",
-        "mnav": 1.3826,
-        "mnav_pct_1y": 0.639,
+        "mnav": 1.3887,
+        "mnav_pct_1y": 0.655,
         "floor": 1.3,
         "percentile_min": 0.9,
         "above_floor": true,
@@ -1474,39 +1036,39 @@
         "rule": "overheated = mNAV >= floor AND 1y percentile >= percentile_min; the zone label (VERY RICH = floor OR 90th pct) does not block buys"
       },
       "market_standard": {
-        "mnav": 0.764,
-        "mnav_pct_1y": 0.202,
+        "mnav": 0.7616,
+        "mnav_pct_1y": 0.194,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
         "cutoffs": {
-          "p25": 0.7883,
-          "median": 0.957,
-          "p75": 1.12,
-          "p90": 1.27,
+          "p25": 0.7873,
+          "median": 0.9551,
+          "p75": 1.1178,
+          "p90": 1.2668,
           "cheap_cap": 1.1,
           "cheap_cap_eff": 1.1083,
           "cheap_pct": 0.275,
-          "cheap_gate": 0.7991,
+          "cheap_gate": 0.7988,
           "cap_mode": "halving",
           "halving_bonus": 0.0,
           "halving_phase": "bear",
           "call_filter_floor": 1.3,
           "overheated_floor": 1.3,
           "overheated_premium": 0.05,
-          "ov_line": 1.27,
+          "ov_line": 1.2668,
           "anticip_score": 0.1667
         }
       },
       "all_in_ev": {
-        "mnav": 1.3826,
-        "mnav_pct_1y": 0.639,
+        "mnav": 1.3887,
+        "mnav_pct_1y": 0.655,
         "zone": "OVERVALUED",
         "zone_display": "VERY RICH",
         "cutoffs": {
           "p25": 1.2155,
           "median": 1.3131,
-          "p75": 1.4495,
-          "p90": 1.6048,
+          "p75": 1.4473,
+          "p90": 1.6047,
           "cheap_cap": 1.1,
           "cheap_cap_eff": 1.1083,
           "cheap_pct": 0.275,
@@ -1521,42 +1083,42 @@
           "anticip_score": 0.1667
         }
       },
-      "diluted_equity_mnav": 0.7802,
-      "price": 15.59,
-      "btc_held": 43404.0,
-      "basic_shares": 127331109.0,
+      "diluted_equity_mnav": 0.7778,
+      "price": 15.3,
+      "btc_held": 43452.0,
+      "basic_shares": 127696635.0,
       "debt_m": 0.0,
-      "preferred_notional_m": 2117.1,
-      "cash_m": 509.7,
-      "enterprise_value_m": 3592.5,
-      "btc_nav_m": 2598,
-      "btc_nav_per_basic_share": 20.41
+      "preferred_notional_m": 2120.4,
+      "cash_m": 511.7,
+      "enterprise_value_m": 3562.4,
+      "btc_nav_m": 2565,
+      "btc_nav_per_basic_share": 20.09
     },
     "spread_z": {
-      "basic": -0.227,
-      "ev": 0.944
+      "basic": -0.268,
+      "ev": 0.908
     },
     "relative_verdict": {
-      "basic": "Neither is clearly cheaper vs its usual gap (spread z -0.23, within \u00b11); MSTR has the lower mNAV today (0.69x vs 0.76x)",
-      "ev": "Neither is clearly cheaper vs its usual gap (spread z +0.94, within \u00b11); MSTR has the lower mNAV today (0.97x vs 1.38x)"
+      "basic": "Neither is clearly cheaper vs its usual gap (spread z -0.27, within \u00b11); MSTR has the lower mNAV today (0.70x vs 0.76x)",
+      "ev": "Neither is clearly cheaper vs its usual gap (spread z +0.91, within \u00b11); MSTR has the lower mNAV today (0.98x vs 1.39x)"
     },
     "relative_value": {
       "ev": {
         "basis": "ev",
         "lookback_trading_days": 252,
-        "mstr_mnav": 0.9686,
-        "asst_mnav": 1.3826,
-        "ratio_now": 1.4274,
+        "mstr_mnav": 0.9828,
+        "asst_mnav": 1.3887,
+        "ratio_now": 1.413,
         "ratio_mean_1y": 1.1964,
         "ratio_median_1y": 1.2172,
         "ratio_sd_1y": 0.1958,
-        "ratio_z": 1.18,
-        "ratio_pct_1y": 0.909,
-        "diff_now": 0.414,
-        "diff_mean_1y": 0.2109,
-        "diff_sd_1y": 0.2152,
-        "diff_z": 0.944,
-        "diff_pct_1y": 0.833,
+        "ratio_z": 1.106,
+        "ratio_pct_1y": 0.873,
+        "diff_now": 0.4059,
+        "diff_mean_1y": 0.2107,
+        "diff_sd_1y": 0.215,
+        "diff_z": 0.908,
+        "diff_pct_1y": 0.825,
         "verdict": "NORMAL",
         "verdict_text": "Spread normal",
         "cheaper_vs_usual": null,
@@ -1565,19 +1127,19 @@
       "basic": {
         "basis": "basic",
         "lookback_trading_days": 252,
-        "mstr_mnav": 0.688,
-        "asst_mnav": 0.764,
-        "ratio_now": 1.1105,
-        "ratio_mean_1y": 1.1544,
-        "ratio_median_1y": 1.1692,
-        "ratio_sd_1y": 0.2459,
-        "ratio_z": -0.179,
-        "ratio_pct_1y": 0.381,
-        "diff_now": 0.076,
-        "diff_mean_1y": 0.124,
-        "diff_sd_1y": 0.2119,
-        "diff_z": -0.227,
-        "diff_pct_1y": 0.341,
+        "mstr_mnav": 0.696,
+        "asst_mnav": 0.7616,
+        "ratio_now": 1.0943,
+        "ratio_mean_1y": 1.152,
+        "ratio_median_1y": 1.1661,
+        "ratio_sd_1y": 0.2435,
+        "ratio_z": -0.237,
+        "ratio_pct_1y": 0.357,
+        "diff_now": 0.0656,
+        "diff_mean_1y": 0.1219,
+        "diff_sd_1y": 0.2098,
+        "diff_z": -0.268,
+        "diff_pct_1y": 0.321,
         "verdict": "NORMAL",
         "verdict_text": "Spread normal",
         "cheaper_vs_usual": null,
@@ -1729,24 +1291,6 @@
       "prev_close": 20.66,
       "threshold": 0.07,
       "btc_change_same_day": 0.0396
-    },
-    {
-      "date": "2026-10-30",
-      "asset": "MSTR",
-      "change": -0.0784,
-      "close": 130.51,
-      "prev_close": 141.62,
-      "threshold": 0.07,
-      "btc_change_same_day": -0.0074
-    },
-    {
-      "date": "2026-10-30",
-      "asset": "ASST",
-      "change": -0.109,
-      "close": 22.195,
-      "prev_close": 24.91,
-      "threshold": 0.07,
-      "btc_change_same_day": -0.0074
     }
   ],
   "upcoming_events_7d": [],
@@ -1765,10 +1309,10 @@
       "change_pts": -29.0,
       "from_date": "2026-11-21",
       "news": {
-        "headline": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWxTN0RtVENGMzZGcnFaa1RIZnNKV3ZRd3k1SGUzUm1fSjBpem03WFR6UzhGX1JEVjZrV2FLalIzSnBrXzA0aFhOQk1hVEFfQmNUdXpya280TjZqeldDZ0JzNDNIMnRyNDdNSHBCWVU1MmZYNDhPeG1CTWk1QV9lY0VjYXlYenhLN1gyWkpKX05oRkdyd0hyeVV6TC1JbHNL?oc=5",
-        "published": "Sat, 28 Nov 2026 18:04:44 GMT",
-        "publisher": "Yahoo Finance",
+        "headline": "Bitcoin Futures - CME Group",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Db1M3SWg3WG9OOU9xZ1QwTjlKUDZvSVpVektnRnFTSXFvdXBmQm5lS2h5ODFwdWl2eFlQT0hRZWR1ZUxfdzFHVXhBZUNKRl9Semw3NG55S0lrUXFXNFR4eVZwdHFtLVZxU1NZeS1Va0RZNU0?oc=5",
+        "published": "Sat, 28 Nov 2026 15:26:16 GMT",
+        "publisher": "CME Group",
         "via": "Google News RSS"
       }
     },
@@ -1786,10 +1330,10 @@
       "change_pts": 10.0,
       "from_date": "2026-11-27",
       "news": {
-        "headline": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWxTN0RtVENGMzZGcnFaa1RIZnNKV3ZRd3k1SGUzUm1fSjBpem03WFR6UzhGX1JEVjZrV2FLalIzSnBrXzA0aFhOQk1hVEFfQmNUdXpya280TjZqeldDZ0JzNDNIMnRyNDdNSHBCWVU1MmZYNDhPeG1CTWk1QV9lY0VjYXlYenhLN1gyWkpKX05oRkdyd0hyeVV6TC1JbHNL?oc=5",
-        "published": "Sat, 28 Nov 2026 18:04:44 GMT",
-        "publisher": "Yahoo Finance",
+        "headline": "Bitcoin Futures - CME Group",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Db1M3SWg3WG9OOU9xZ1QwTjlKUDZvSVpVektnRnFTSXFvdXBmQm5lS2h5ODFwdWl2eFlQT0hRZWR1ZUxfdzFHVXhBZUNKRl9Semw3NG55S0lrUXFXNFR4eVZwdHFtLVZxU1NZeS1Va0RZNU0?oc=5",
+        "published": "Sat, 28 Nov 2026 15:26:16 GMT",
+        "publisher": "CME Group",
         "via": "Google News RSS"
       }
     },
@@ -1876,27 +1420,6 @@
         "publisher": "Fortune",
         "via": "Google News RSS"
       }
-    },
-    {
-      "date": "2026-11-22",
-      "window": "24h",
-      "source": "kalshi",
-      "group": "BTC",
-      "market": "How low will BTC get in 2026",
-      "outcome": "Below $55,000.00",
-      "question": null,
-      "url": "https://kalshi.com/markets/kxbtcminy",
-      "from": 0.86,
-      "to": 0.66,
-      "change_pts": -20.0,
-      "from_date": "2026-11-21",
-      "news": {
-        "headline": "\u2018Dump It Now\u2019\u2014Panic Suddenly Sweeps Bitcoin As Crypto Braces For Massive $2 Trillion Weekend Price Crash - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdlBmNjFNYjY0WjVVQXFWb2p3OU1TRHZMSkhaU1gxdVc4eDVJcUpqc293UWU1YnZfRlNtYWwzOTZTa2tiQTg3Y3p1b3RnRzBmZ3ZpYlNBZG1vMzhqOC13UzVhZXROTUhlSnVmQnFPNUVCazAzSUI1TGhCWlhTZ245cnV3MFJ0Y3hNSEo3blVrdTVCRDQyeEtSbzRZd0k1SWNvaUpOS3Mxc1ZmM3ZoWFpMdG4yeXNpa1lnMGU3bzI5YzJZOE4zUGhMMXlZOTlBY3plcXh6Ni16dUZrb3B2RGc?oc=5",
-        "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-        "publisher": "Forbes",
-        "via": "Google News RSS"
-      }
     }
   ],
   "key_odds": [
@@ -1907,11 +1430,11 @@
       "odds": [
         {
           "outcome": "\u2191 100,000",
-          "yes": 0.012
+          "yes": 0.011
         },
         {
           "outcome": "\u2193 55,000",
-          "yes": 0.575
+          "yes": 0.625
         }
       ]
     },
@@ -1953,11 +1476,11 @@
       "top": [
         {
           "outcome": "\u2193 55,000",
-          "yes": 0.575
+          "yes": 0.625
         },
         {
           "outcome": "\u2193 50,000",
-          "yes": 0.3085
+          "yes": 0.3195
         },
         {
           "outcome": "\u2193 45,000",
@@ -1965,7 +1488,7 @@
         },
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.0805
+          "yes": 0.0655
         }
       ]
     },
@@ -1982,15 +1505,15 @@
       "top": [
         {
           "outcome": "25 bps increase",
-          "yes": 0.945
+          "yes": 0.9615
         },
         {
           "outcome": "No change",
-          "yes": 0.0365
+          "yes": 0.0225
         },
         {
           "outcome": "50+ bps increase",
-          "yes": 0.0185
+          "yes": 0.0105
         },
         {
           "outcome": "25 bps decrease",
@@ -2005,7 +1528,7 @@
       "top": [
         {
           "outcome": "0 (0 bps)",
-          "yes": 0.9885
+          "yes": 0.989
         },
         {
           "outcome": "1 (25 bps)",
@@ -2028,7 +1551,7 @@
       "top": [
         {
           "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.006
+          "yes": 0.0035
         }
       ]
     },
@@ -2079,7 +1602,7 @@
       "top": [
         {
           "outcome": "Will MicroStrategy be margin called in 2026?",
-          "yes": 0.037
+          "yes": 0.0375
         }
       ]
     },
@@ -2089,16 +1612,16 @@
       "url": "https://kalshi.com/markets/kxbtcmaxy",
       "top": [
         {
-          "outcome": "Above $99,999.99",
-          "yes": 0.02
-        },
-        {
           "outcome": "Above $109,999.99",
           "yes": 0.02
         },
         {
           "outcome": "Above $129,999.99",
           "yes": 0.02
+        },
+        {
+          "outcome": "Above $99,999.99",
+          "yes": 0.01
         },
         {
           "outcome": "Above $199,999.99",
@@ -2113,19 +1636,19 @@
       "top": [
         {
           "outcome": "Below $55,000.00",
-          "yes": 0.57
+          "yes": 0.6
         },
         {
           "outcome": "Below $50,000.00",
-          "yes": 0.29
+          "yes": 0.33
         },
         {
           "outcome": "Below $45,000.00",
-          "yes": 0.15
+          "yes": 0.16
         },
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.08
+          "yes": 0.09
         }
       ]
     },
@@ -2142,7 +1665,7 @@
       "top": [
         {
           "outcome": "Hike 25bps",
-          "yes": 0.93
+          "yes": 0.95
         },
         {
           "outcome": "Fed maintains rate",
@@ -2165,19 +1688,19 @@
       "top": [
         {
           "outcome": "Before Jan 1, 2028",
-          "yes": 0.17
-        },
-        {
-          "outcome": "Before Oct 1, 2027",
-          "yes": 0.13
-        },
-        {
-          "outcome": "Before Jul 1, 2027",
           "yes": 0.12
         },
         {
+          "outcome": "Before Jul 1, 2027",
+          "yes": 0.06
+        },
+        {
+          "outcome": "Before Oct 1, 2027",
+          "yes": 0.05
+        },
+        {
           "outcome": "Before Apr 1, 2027",
-          "yes": 0.08
+          "yes": 0.05
         }
       ]
     },
@@ -2415,7 +1938,7 @@
       "tier": "NIBBLE",
       "label": "NIBBLE",
       "size": 0.25,
-      "mnav": 0.9686,
+      "mnav": 0.9828,
       "zone": "CHEAP",
       "preferred": "STRC",
       "criteria": {
@@ -2424,16 +1947,16 @@
         "flywheel_on": false,
         "in_official_call": false,
         "buyback_held_par": true,
-        "dip_target": true,
+        "dip_target": false,
         "below_par": true
       },
-      "reason": "CHEAP 0.97x, flywheel off, buyback-held par"
+      "reason": "CHEAP 0.98x, flywheel off, buyback-held par"
     },
     "ASST": {
       "tier": "WAIT",
       "label": "WAIT",
       "size": 0.0,
-      "mnav": 1.3826,
+      "mnav": 1.3887,
       "zone": "OVERVALUED",
       "preferred": "SATA",
       "criteria": {
@@ -2445,7 +1968,7 @@
         "dip_target": false,
         "below_par": false
       },
-      "reason": "VERY RICH 1.38x, flywheel off"
+      "reason": "VERY RICH 1.39x, flywheel off"
     }
   },
   "tier_sizes": {
@@ -2454,7 +1977,7 @@
     "BUY": 0.6,
     "STRONG_BUY": 1.0
   },
-  "tier_headline": "MSTR: NIBBLE 25% (CHEAP 0.97x, flywheel off, buyback-held par) \u00b7 ASST: WAIT",
+  "tier_headline": "MSTR: NIBBLE 25% (CHEAP 0.98x, flywheel off, buyback-held par) \u00b7 ASST: WAIT",
   "tier_hash": "ae0ed677052d",
   "tier_last_changed": {
     "date": "2026-11-17",
@@ -2469,5 +1992,5 @@
   },
   "_tier_note": "DISPLAY ONLY (Bobby 2026-11-23), not part of the call: recommendation, headline, headline_legacy and signal_hash are unchanged. Per stock: STRONG_BUY = in the official call (flywheel ON, not overheated) + zone CHEAP (100% of that stock's allocation); BUY = in the official call (60%); NIBBLE = CHEAP or mNAV below 1.00x, not overheated, flywheel off for the call (25%; par held by buybacks is a caveat, not a block); otherwise WAIT (0%). tier_hash changes only when a stock's tier changes. Not yet proven: in the 2025-10-27 to 2026-11-18 backtest most of the gain came from one ASST CHEAP stretch (Feb-Apr 2026). Rules-based, not financial advice.",
   "changed_since_prev_close": true,
-  "prev_headline": "SELL/TRIM MSTR (STRC Stalled \u2192 flywheel off for MSTR); SELL/TRIM ASST (SATA Stalled \u2192 flywheel off for ASST); DIP-BUY: BTC -18% in 10 trading days; buy MSTR (mNAV fell most)"
+  "prev_headline": "SELL/TRIM MSTR (STRC Stalled \u2192 flywheel off for MSTR); SELL/TRIM ASST (SATA Stalled \u2192 flywheel off for ASST); DIP-BUY: BTC -16% in 10 trading days; buy MSTR (mNAV fell most)"
 }
