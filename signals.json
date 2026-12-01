@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-01T09:51:39+00:00",
+  "generated_utc": "2026-12-01T14:15:47+00:00",
   "as_of": "2026-11-30",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1731,14 +1731,14 @@
       "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
       "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
       "from": 0.565,
-      "to": 0.435,
-      "change_pts": -13.0,
+      "to": 0.455,
+      "change_pts": -11.0,
       "from_date": "2026-11-29",
       "news": {
-        "headline": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSGlGRjBhSUlQdXZtSXRJWmhTcWlLMmt2WEM2WFk0LV9Bd3BzOGNZQzJmQXJycTBZcmpSNWZiWHMzMDdzY3cyQzlKYXNYSk0tUF9MVzdB?oc=5",
-        "published": "Mon, 30 Nov 2026 17:05:25 GMT",
-        "publisher": "Yahoo! Finance Canada",
+        "headline": "Anthropic\u2019s AI \u2018Bombshell\u2019 Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONDAxdEJQTnZzZTI3NXRRQmhfZVhzM1lBaHZyemxtUzRKQmU4cEdjSWhRaUlEb0w1NjJSWUxmcE8zR1dONGNhdHZqUzJLa0Q5bHJoWDM4STR5bTB4VE5YSWhEcHdqS2EtZVhQa2h2alNpRlZicXJkQXNTeDJsX3kxcm1UOUJraXp3clY4VnhORzZPeDV5RGIwdWpOSVM4Q3M3MHA0OVN6NkN2R3VGQk9QeE1Ed1U1SjhrOFdCQUNlYUxPcC14MjN3eE1KSkoyRkFEX0tmNG1hS0RMZUFNYXJPZkxuWGFLbVltc2c?oc=5",
+        "published": "Mon, 30 Nov 2026 21:51:27 GMT",
+        "publisher": "Forbes",
         "via": "Google News RSS"
       }
     },
@@ -1798,7 +1798,7 @@
       "change_pts": -17.0,
       "from_date": "2026-11-25",
       "news": {
-        "headline": "Current price of Bitcoin for November 25, 2026 - Fortune",
+        "headline": "Current price of Bitcoin for Nov. 25, 2026 - Fortune",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Na2pvV2xpZm03U3B4MlM5LUhQNDM2cGlsRXNmUDF5UTdtUzBkSHlTZVI3MVp0RGg2MHpWYVhiSFVRR0xFaWxZamsxLXdheUlwaTV6R2RXWW9yVzZMVHctOHRydktiXzg?oc=5",
         "published": "Wed, 25 Nov 2026 12:00:00 GMT",
         "publisher": "Fortune",
@@ -1819,7 +1819,7 @@
       "change_pts": 31.0,
       "from_date": "2026-11-18",
       "news": {
-        "headline": "Current price of Bitcoin for November 25, 2026 - Fortune",
+        "headline": "Current price of Bitcoin for Nov. 25, 2026 - Fortune",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Na2pvV2xpZm03U3B4MlM5LUhQNDM2cGlsRXNmUDF5UTdtUzBkSHlTZVI3MVp0RGg2MHpWYVhiSFVRR0xFaWxZamsxLXdheUlwaTV6R2RXWW9yVzZMVHctOHRydktiXzg?oc=5",
         "published": "Wed, 25 Nov 2026 12:00:00 GMT",
         "publisher": "Fortune",
@@ -1840,7 +1840,7 @@
       "change_pts": 13.0,
       "from_date": "2026-11-24",
       "news": {
-        "headline": "Current price of Bitcoin for November 25, 2026 - Fortune",
+        "headline": "Current price of Bitcoin for Nov. 25, 2026 - Fortune",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Na2pvV2xpZm03U3B4MlM5LUhQNDM2cGlsRXNmUDF5UTdtUzBkSHlTZVI3MVp0RGg2MHpWYVhiSFVRR0xFaWxZamsxLXdheUlwaTV6R2RXWW9yVzZMVHctOHRydktiXzg?oc=5",
         "published": "Wed, 25 Nov 2026 12:00:00 GMT",
         "publisher": "Fortune",
@@ -1856,11 +1856,11 @@
       "odds": [
         {
           "outcome": "\u2191 100,000",
-          "yes": 0.0115
+          "yes": 0.013
         },
         {
           "outcome": "\u2193 55,000",
-          "yes": 0.43
+          "yes": 0.455
         }
       ]
     },
@@ -1902,19 +1902,19 @@
       "top": [
         {
           "outcome": "\u2193 55,000",
-          "yes": 0.43
+          "yes": 0.455
         },
         {
           "outcome": "\u2193 50,000",
-          "yes": 0.221
+          "yes": 0.2385
         },
         {
           "outcome": "\u2193 45,000",
-          "yes": 0.0725
+          "yes": 0.0865
         },
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.0515
+          "yes": 0.0525
         }
       ]
     },
@@ -1931,15 +1931,15 @@
       "top": [
         {
           "outcome": "25 bps increase",
-          "yes": 0.9565
+          "yes": 0.9525
         },
         {
           "outcome": "50+ bps increase",
-          "yes": 0.0215
+          "yes": 0.0295
         },
         {
           "outcome": "No change",
-          "yes": 0.0195
+          "yes": 0.0165
         },
         {
           "outcome": "25 bps decrease",
@@ -1954,11 +1954,11 @@
       "top": [
         {
           "outcome": "0 (0 bps)",
-          "yes": 0.9895
+          "yes": 0.9905
         },
         {
           "outcome": "1 (25 bps)",
-          "yes": 0.004
+          "yes": 0.0035
         },
         {
           "outcome": "3 (75 bps)",
@@ -1988,7 +1988,7 @@
       "top": [
         {
           "outcome": "Crypto Market Structure legislation becomes law in 2026?",
-          "yes": 0.019
+          "yes": 0.0185
         }
       ]
     },
@@ -2011,7 +2011,7 @@
       "top": [
         {
           "outcome": "1M+",
-          "yes": 0.008
+          "yes": 0.0075
         }
       ]
     },
@@ -2028,7 +2028,7 @@
       "top": [
         {
           "outcome": "Will MicroStrategy be margin called in 2026?",
-          "yes": 0.032
+          "yes": 0.0305
         }
       ]
     },
@@ -2062,11 +2062,11 @@
       "top": [
         {
           "outcome": "Below $55,000.00",
-          "yes": 0.45
+          "yes": 0.44
         },
         {
           "outcome": "Below $50,000.00",
-          "yes": 0.24
+          "yes": 0.22
         },
         {
           "outcome": "Below $45,000.00",
@@ -2091,15 +2091,15 @@
       "top": [
         {
           "outcome": "Hike 25bps",
-          "yes": 0.94
-        },
-        {
-          "outcome": "Hike >25bps",
-          "yes": 0.03
+          "yes": 0.95
         },
         {
           "outcome": "Fed maintains rate",
-          "yes": 0.02
+          "yes": 0.04
+        },
+        {
+          "outcome": "Hike >25bps",
+          "yes": 0.04
         },
         {
           "outcome": "Cut 25bps",
@@ -2118,7 +2118,7 @@
         },
         {
           "outcome": "Before Oct 1, 2027",
-          "yes": 0.08
+          "yes": 0.11
         },
         {
           "outcome": "Before Jul 1, 2027",
