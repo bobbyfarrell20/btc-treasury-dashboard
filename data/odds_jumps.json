@@ -15,14 +15,14 @@
    "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
    "from": 0.565,
-   "to": 0.455,
-   "change_pts": -11.0,
+   "to": 0.46,
+   "change_pts": -10.5,
    "from_date": "2026-11-29",
    "news": {
-    "headline": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash - Forbes",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONDAxdEJQTnZzZTI3NXRRQmhfZVhzM1lBaHZyemxtUzRKQmU4cEdjSWhRaUlEb0w1NjJSWUxmcE8zR1dONGNhdHZqUzJLa0Q5bHJoWDM4STR5bTB4VE5YSWhEcHdqS2EtZVhQa2h2alNpRlZicXJkQXNTeDJsX3kxcm1UOUJraXp3clY4VnhORzZPeDV5RGIwdWpOSVM4Q3M3MHA0OVN6NkN2R3VGQk9QeE1Ed1U1SjhrOFdCQUNlYUxPcC14MjN3eE1KSkoyRkFEX0tmNG1hS0RMZUFNYXJPZkxuWGFLbVltc2c?oc=5",
-    "published": "Mon, 30 Nov 2026 21:51:27 GMT",
-    "publisher": "Forbes",
+    "headline": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NeVkwY1dKeWxrcExZc0dzcnlWSUZ4czQtZHIyX1JYUnp5cWE5WFcwNjl3clkxY3dyUjFtbG1FOU43Ny1leHhSaVpCMzFQREhacmFmaTRR?oc=5",
+    "published": "Tue, 01 Dec 2026 00:19:57 GMT",
+    "publisher": "Yahoo Finance UK",
     "via": "Google News RSS"
    }
   },
@@ -140,11 +140,11 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.013
+     "yes": 0.0115
     },
     {
      "outcome": "↓ 55,000",
-     "yes": 0.455
+     "yes": 0.475
     }
    ]
   },
@@ -178,5 +178,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-01T14:15:47+00:00"
+ "generated_utc": "2026-12-01T14:48:00+00:00"
 }
