@@ -265,5 +265,19 @@
       "source_url": "https://x.com/STRC_live/status/2127871143562326218",
       "note": "no ATM activity; closed $90.53; still well below $100; 209k volume"
     }
+  },
+  "2026-12-02": {
+    "STRC": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2128233534389092844",
+      "note": "no ATM activity; closed $98.86; still below par; 1.3M shares traded"
+    },
+    "SATA": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2128233534389092844",
+      "note": "no ATM activity; closed $90.40; still well below $100; 162k volume"
+    }
   }
 }
