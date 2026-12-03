@@ -15,14 +15,14 @@
    "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
    "from": 0.265,
-   "to": 0.6605,
-   "change_pts": 39.5,
+   "to": 0.6975,
+   "change_pts": 43.2,
    "from_date": "2026-12-03",
    "news": {
-    "headline": "Bitcoin Plunges to Two-Year Low on Mounting Cryptography Security Fears - WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
-    "published": "Thu, 03 Dec 2026 13:07:00 GMT",
-    "publisher": "WSJ",
+    "headline": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC? - The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3pBejcwUmFNN3J3Sm5wQlRNQk5KTlpsblpfaXJEX19FWmgzdHJKSXJRaThCaG4xVEwwbU40LUpsU0J0Ukt2NGlFTkl3N09xdmVDaVNVSVl4QW5zRGZ1OElxSF9FSlJlYkZEcFpqRjBEUXNSQWxXWHRHNnEzQ2drcFBFY2lrNlI4SzZGMFNDUWp3amY1dGxKZF9yWndsTkpaRGpuWmpfZUQ5eGFpaVVTSzdOUFJfdHdhWUdnWFFPVTViSjU3cndJSUNpYjc?oc=5",
+    "published": "Thu, 03 Dec 2026 21:30:02 GMT",
+    "publisher": "The Motley Fool",
     "via": "Google News RSS"
    }
   },
@@ -36,14 +36,14 @@
    "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
    "from": 0.2835,
-   "to": 0.6605,
-   "change_pts": 37.7,
+   "to": 0.6975,
+   "change_pts": 41.4,
    "from_date": "2026-11-26",
    "news": {
-    "headline": "Bitcoin Plunges to Two-Year Low on Mounting Cryptography Security Fears - WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
-    "published": "Thu, 03 Dec 2026 13:07:00 GMT",
-    "publisher": "WSJ",
+    "headline": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC? - The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3pBejcwUmFNN3J3Sm5wQlRNQk5KTlpsblpfaXJEX19FWmgzdHJKSXJRaThCaG4xVEwwbU40LUpsU0J0Ukt2NGlFTkl3N09xdmVDaVNVSVl4QW5zRGZ1OElxSF9FSlJlYkZEcFpqRjBEUXNSQWxXWHRHNnEzQ2drcFBFY2lrNlI4SzZGMFNDUWp3amY1dGxKZF9yWndsTkpaRGpuWmpfZUQ5eGFpaVVTSzdOUFJfdHdhWUdnWFFPVTViSjU3cndJSUNpYjc?oc=5",
+    "published": "Thu, 03 Dec 2026 21:30:02 GMT",
+    "publisher": "The Motley Fool",
     "via": "Google News RSS"
    }
   },
@@ -53,60 +53,18 @@
    "source": "kalshi",
    "group": "BTC",
    "market": "How low will BTC get in 2026",
-   "outcome": "Below $55,000.00",
+   "outcome": "Below $50,000.00",
    "question": null,
    "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.86,
-   "to": 0.57,
-   "change_pts": -29.0,
+   "from": 0.52,
+   "to": 0.31,
+   "change_pts": -21.0,
    "from_date": "2026-11-21",
    "news": {
     "headline": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWxTN0RtVENGMzZGcnFaa1RIZnNKV3ZRd3k1SGUzUm1fSjBpem03WFR6UzhGX1JEVjZrV2FLalIzSnBrXzA0aFhOQk1hVEFfQmNUdXpya280TjZqeldDZ0JzNDNIMnRyNDdNSHBCWVU1MmZYNDhPeG1CTWk1QV9lY0VjYXlYenhLN1gyWkpKX05oRkdyd0hyeVV6TC1JbHNL?oc=5",
     "published": "Sat, 28 Nov 2026 18:04:44 GMT",
     "publisher": "Yahoo Finance",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-11-28",
-   "window": "24h",
-   "source": "kalshi",
-   "group": "BTC",
-   "market": "How low will BTC get in 2026",
-   "outcome": "Below $55,000.00",
-   "question": null,
-   "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.47,
-   "to": 0.57,
-   "change_pts": 10.0,
-   "from_date": "2026-11-27",
-   "news": {
-    "headline": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWxTN0RtVENGMzZGcnFaa1RIZnNKV3ZRd3k1SGUzUm1fSjBpem03WFR6UzhGX1JEVjZrV2FLalIzSnBrXzA0aFhOQk1hVEFfQmNUdXpya280TjZqeldDZ0JzNDNIMnRyNDdNSHBCWVU1MmZYNDhPeG1CTWk1QV9lY0VjYXlYenhLN1gyWkpKX05oRkdyd0hyeVV6TC1JbHNL?oc=5",
-    "published": "Sat, 28 Nov 2026 18:04:44 GMT",
-    "publisher": "Yahoo Finance",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-11-26",
-   "window": "24h",
-   "source": "kalshi",
-   "group": "BTC",
-   "market": "How low will BTC get in 2026",
-   "outcome": "Below $55,000.00",
-   "question": null,
-   "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.64,
-   "to": 0.47,
-   "change_pts": -17.0,
-   "from_date": "2026-11-25",
-   "news": {
-    "headline": "Current price of Bitcoin for Nov. 25, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Na2pvV2xpZm03U3B4MlM5LUhQNDM2cGlsRXNmUDF5UTdtUzBkSHlTZVI3MVp0RGg2MHpWYVhiSFVRR0xFaWxZamsxLXdheUlwaTV6R2RXWW9yVzZMVHctOHRydktiXzg?oc=5",
-    "published": "Wed, 25 Nov 2026 12:00:00 GMT",
-    "publisher": "Fortune",
     "via": "Google News RSS"
    }
   }
@@ -153,5 +111,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-03T14:48:50+00:00"
+ "generated_utc": "2026-12-03T23:45:09+00:00"
 }
