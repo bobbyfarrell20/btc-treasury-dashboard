@@ -336,7 +336,14 @@
    "reason": "No flywheel ON (STRC cooling off \u2192 flywheel off for MSTR; SATA stalled \u2192 flywheel off for ASST): wait (no buy right now)",
    "initial": false,
    "after": {
-    "1d": null,
+    "1d": {
+     "to": "2026-12-03",
+     "BTC": -0.1103,
+     "MSTR": -0.1536,
+     "MSTR_mnav_ev": 0.0005,
+     "ASST": -0.1165,
+     "ASST_mnav_ev": 0.0537
+    },
     "7d": null,
     "30d": null
    }
@@ -351,7 +358,14 @@
    "reason": "No flywheel ON (STRC stalled \u2192 flywheel off for MSTR; SATA stalled \u2192 flywheel off for ASST): wait (no buy right now)",
    "initial": false,
    "after": {
-    "1d": null,
+    "1d": {
+     "to": "2026-12-03",
+     "BTC": -0.1103,
+     "MSTR": -0.1536,
+     "MSTR_mnav_ev": 0.0005,
+     "ASST": -0.1165,
+     "ASST_mnav_ev": 0.0537
+    },
     "7d": null,
     "30d": null
    }
