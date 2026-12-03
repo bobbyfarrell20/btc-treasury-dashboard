@@ -6,6 +6,48 @@
  },
  "jumps": [
   {
+   "date": "2026-12-03",
+   "window": "7d",
+   "source": "polymarket",
+   "group": "BTC",
+   "market": "BTC price targets hit in 2026",
+   "outcome": "↓ 55,000",
+   "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+   "from": 0.525,
+   "to": 0.9995,
+   "change_pts": 47.5,
+   "from_date": "2026-11-26",
+   "news": {
+    "headline": "BTC news: Below $57,000 as 50-basis-point Fed rate hike talk returns - CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUtHaW5yNlY0MUI1UE1HYjZ1UWhzdzA1c3FZNVkyeFZrNTd4TGY5Z0ZmUF9FZ042WG9yTENGaGxvWTU1VVJUdTdoS3lZVWpDenUzS0pzQWI5Z1hWQjZSQzctWXBDNzlGaGM5bTNvbzBkTHR5U01kQWtsaGZLa3E5Y0ZodDV4QnhSX1hocVhCNzhlUkZFd1czY0kwTTVmV1VKTTgyVUJ5dmszcldMekx0ZUNTOFYxazA?oc=5",
+    "published": "Thu, 03 Dec 2026 07:00:46 GMT",
+    "publisher": "CoinDesk",
+    "via": "Google News RSS"
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "window": "24h",
+   "source": "polymarket",
+   "group": "BTC",
+   "market": "BTC price targets hit in 2026",
+   "outcome": "↓ 50,000",
+   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+   "from": 0.265,
+   "to": 0.7095,
+   "change_pts": 44.5,
+   "from_date": "2026-12-03",
+   "news": {
+    "headline": "BTC news: Below $57,000 as 50-basis-point Fed rate hike talk returns - CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUtHaW5yNlY0MUI1UE1HYjZ1UWhzdzA1c3FZNVkyeFZrNTd4TGY5Z0ZmUF9FZ042WG9yTENGaGxvWTU1VVJUdTdoS3lZVWpDenUzS0pzQWI5Z1hWQjZSQzctWXBDNzlGaGM5bTNvbzBkTHR5U01kQWtsaGZLa3E5Y0ZodDV4QnhSX1hocVhCNzhlUkZFd1czY0kwTTVmV1VKTTgyVUJ5dmszcldMekx0ZUNTOFYxazA?oc=5",
+    "published": "Thu, 03 Dec 2026 07:00:46 GMT",
+    "publisher": "CoinDesk",
+    "via": "Google News RSS"
+   }
+  },
+  {
    "date": "2026-11-28",
    "window": "7d",
    "source": "kalshi",
@@ -67,48 +109,6 @@
     "publisher": "Fortune",
     "via": "Google News RSS"
    }
-  },
-  {
-   "date": "2026-11-25",
-   "window": "7d",
-   "source": "polymarket",
-   "group": "BTC",
-   "market": "BTC price targets hit in 2026",
-   "outcome": "↓ 55,000",
-   "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.285,
-   "to": 0.595,
-   "change_pts": 31.0,
-   "from_date": "2026-11-18",
-   "news": {
-    "headline": "Current price of Bitcoin for Nov. 25, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Na2pvV2xpZm03U3B4MlM5LUhQNDM2cGlsRXNmUDF5UTdtUzBkSHlTZVI3MVp0RGg2MHpWYVhiSFVRR0xFaWxZamsxLXdheUlwaTV6R2RXWW9yVzZMVHctOHRydktiXzg?oc=5",
-    "published": "Wed, 25 Nov 2026 12:00:00 GMT",
-    "publisher": "Fortune",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-11-25",
-   "window": "24h",
-   "source": "polymarket",
-   "group": "BTC",
-   "market": "BTC price targets hit in 2026",
-   "outcome": "↓ 55,000",
-   "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.465,
-   "to": 0.595,
-   "change_pts": 13.0,
-   "from_date": "2026-11-24",
-   "news": {
-    "headline": "Current price of Bitcoin for Nov. 25, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Na2pvV2xpZm03U3B4MlM5LUhQNDM2cGlsRXNmUDF5UTdtUzBkSHlTZVI3MVp0RGg2MHpWYVhiSFVRR0xFaWxZamsxLXdheUlwaTV6R2RXWW9yVzZMVHctOHRydktiXzg?oc=5",
-    "published": "Wed, 25 Nov 2026 12:00:00 GMT",
-    "publisher": "Fortune",
-    "via": "Google News RSS"
-   }
   }
  ],
  "summary": [
@@ -119,11 +119,11 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.0115
+     "yes": 0.0085
     },
     {
      "outcome": "↓ 55,000",
-     "yes": 0.545
+     "yes": 0.9995
     }
    ]
   },
@@ -140,7 +140,7 @@
    "odds": [
     {
      "outcome": "Before Jan 1, 2027",
-     "yes": 0.014
+     "yes": 0.003
     }
    ]
   },
@@ -157,5 +157,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-02T21:45:37+00:00"
+ "generated_utc": "2026-12-03T09:59:35+00:00"
 }
