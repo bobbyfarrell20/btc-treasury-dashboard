@@ -11,18 +11,18 @@
    "source": "polymarket",
    "group": "BTC",
    "market": "BTC price targets hit in 2026",
-   "outcome": "↓ 50,000",
-   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+   "outcome": "↓ 45,000",
+   "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.265,
-   "to": 0.906,
-   "change_pts": 64.1,
+   "from": 0.1025,
+   "to": 0.9995,
+   "change_pts": 89.7,
    "from_date": "2026-12-03",
    "news": {
-    "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMTTZweUVEMGVlUGdJd0JyRmxBbE01cF83VU55OGlwV0lxWkFwYWcxVFVuN0pCNFRXbVZrR3dGV1dROTQycmtoNHg3Nk4tUXpvOWN2VTRaTXJHY2ZPVHFiUHNMLWl2MFZEbTg5cUhLUmliSFZaSkVuNjVn0gF_QVVfeXFMTmtrSXhlMjAyODZQdzFvbHJuNXM4WjVaRU1Qb2ZfcUotN0ZoU1dWcWRLMzU3XzdQT2Ewc2YzS0drUnBlb3dQQ1VJMlJvb1NGczN3R0Z3OGNNU01TcXNRamFPWkZKLVNvVnowa3NOc05EM2dkZGJwVnBaUDZXczdGbw?oc=5",
-    "published": "Fri, 04 Dec 2026 12:04:29 GMT",
-    "publisher": "CNBC",
+    "headline": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’ - Fast Company",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGp5d0o3QUczQmVrUUE1bUVSYkFOa0JLZWRPeFZyRmxrTTd5WW41THdQeGtlcElLWGZscS1KdFROUEh2Q0M1ejYwY21zLUNJcVdGTkJUZXRndVRMdVZHaHV4NEJPbTBaU0xJZEVOZWVmNldkUEl3VUNTMDU3TzlWQVIzZ25lT2k3X3d4RVN4d3djcklSUW4yZUVaTDZSbUNXY0VqREh6TTc5R3lGQjA0VHdLbE9zaGZzUHhNRnln?oc=5",
+    "published": "Fri, 04 Dec 2026 20:03:24 GMT",
+    "publisher": "Fast Company",
     "via": "Google News RSS"
    }
   },
@@ -32,39 +32,18 @@
    "source": "polymarket",
    "group": "BTC",
    "market": "BTC price targets hit in 2026",
-   "outcome": "↓ 50,000",
-   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+   "outcome": "↓ 45,000",
+   "question": "Will Bitcoin dip to $45,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.305,
-   "to": 0.906,
-   "change_pts": 60.1,
+   "from": 0.1285,
+   "to": 0.9995,
+   "change_pts": 87.1,
    "from_date": "2026-11-27",
    "news": {
-    "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMTTZweUVEMGVlUGdJd0JyRmxBbE01cF83VU55OGlwV0lxWkFwYWcxVFVuN0pCNFRXbVZrR3dGV1dROTQycmtoNHg3Nk4tUXpvOWN2VTRaTXJHY2ZPVHFiUHNMLWl2MFZEbTg5cUhLUmliSFZaSkVuNjVn0gF_QVVfeXFMTmtrSXhlMjAyODZQdzFvbHJuNXM4WjVaRU1Qb2ZfcUotN0ZoU1dWcWRLMzU3XzdQT2Ewc2YzS0drUnBlb3dQQ1VJMlJvb1NGczN3R0Z3OGNNU01TcXNRamFPWkZKLVNvVnowa3NOc05EM2dkZGJwVnBaUDZXczdGbw?oc=5",
-    "published": "Fri, 04 Dec 2026 12:04:29 GMT",
-    "publisher": "CNBC",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-12-04",
-   "window": "7d",
-   "source": "kalshi",
-   "group": "BTC",
-   "market": "How low will BTC get in 2026",
-   "outcome": "Below $50,000.00",
-   "question": null,
-   "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.24,
-   "to": 0.77,
-   "change_pts": 53.0,
-   "from_date": "2026-11-27",
-   "news": {
-    "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMTTZweUVEMGVlUGdJd0JyRmxBbE01cF83VU55OGlwV0lxWkFwYWcxVFVuN0pCNFRXbVZrR3dGV1dROTQycmtoNHg3Nk4tUXpvOWN2VTRaTXJHY2ZPVHFiUHNMLWl2MFZEbTg5cUhLUmliSFZaSkVuNjVn0gF_QVVfeXFMTmtrSXhlMjAyODZQdzFvbHJuNXM4WjVaRU1Qb2ZfcUotN0ZoU1dWcWRLMzU3XzdQT2Ewc2YzS0drUnBlb3dQQ1VJMlJvb1NGczN3R0Z3OGNNU01TcXNRamFPWkZKLVNvVnowa3NOc05EM2dkZGJwVnBaUDZXczdGbw?oc=5",
-    "published": "Fri, 04 Dec 2026 12:04:29 GMT",
-    "publisher": "CNBC",
+    "headline": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’ - Fast Company",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGp5d0o3QUczQmVrUUE1bUVSYkFOa0JLZWRPeFZyRmxrTTd5WW41THdQeGtlcElLWGZscS1KdFROUEh2Q0M1ejYwY21zLUNJcVdGTkJUZXRndVRMdVZHaHV4NEJPbTBaU0xJZEVOZWVmNldkUEl3VUNTMDU3TzlWQVIzZ25lT2k3X3d4RVN4d3djcklSUW4yZUVaTDZSbUNXY0VqREh6TTc5R3lGQjA0VHdLbE9zaGZzUHhNRnln?oc=5",
+    "published": "Fri, 04 Dec 2026 20:03:24 GMT",
+    "publisher": "Fast Company",
     "via": "Google News RSS"
    }
   },
@@ -74,18 +53,39 @@
    "source": "kalshi",
    "group": "BTC",
    "market": "How low will BTC get in 2026",
-   "outcome": "Below $50,000.00",
+   "outcome": "Below $45,000.00",
    "question": null,
    "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.27,
-   "to": 0.77,
-   "change_pts": 50.0,
+   "from": 0.12,
+   "to": 0.43,
+   "change_pts": 31.0,
    "from_date": "2026-12-03",
    "news": {
-    "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMTTZweUVEMGVlUGdJd0JyRmxBbE01cF83VU55OGlwV0lxWkFwYWcxVFVuN0pCNFRXbVZrR3dGV1dROTQycmtoNHg3Nk4tUXpvOWN2VTRaTXJHY2ZPVHFiUHNMLWl2MFZEbTg5cUhLUmliSFZaSkVuNjVn0gF_QVVfeXFMTmtrSXhlMjAyODZQdzFvbHJuNXM4WjVaRU1Qb2ZfcUotN0ZoU1dWcWRLMzU3XzdQT2Ewc2YzS0drUnBlb3dQQ1VJMlJvb1NGczN3R0Z3OGNNU01TcXNRamFPWkZKLVNvVnowa3NOc05EM2dkZGJwVnBaUDZXczdGbw?oc=5",
-    "published": "Fri, 04 Dec 2026 12:04:29 GMT",
-    "publisher": "CNBC",
+    "headline": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’ - Fast Company",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGp5d0o3QUczQmVrUUE1bUVSYkFOa0JLZWRPeFZyRmxrTTd5WW41THdQeGtlcElLWGZscS1KdFROUEh2Q0M1ejYwY21zLUNJcVdGTkJUZXRndVRMdVZHaHV4NEJPbTBaU0xJZEVOZWVmNldkUEl3VUNTMDU3TzlWQVIzZ25lT2k3X3d4RVN4d3djcklSUW4yZUVaTDZSbUNXY0VqREh6TTc5R3lGQjA0VHdLbE9zaGZzUHhNRnln?oc=5",
+    "published": "Fri, 04 Dec 2026 20:03:24 GMT",
+    "publisher": "Fast Company",
+    "via": "Google News RSS"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "window": "7d",
+   "source": "kalshi",
+   "group": "BTC",
+   "market": "How low will BTC get in 2026",
+   "outcome": "Below $45,000.00",
+   "question": null,
+   "url": "https://kalshi.com/markets/kxbtcminy",
+   "from": 0.16,
+   "to": 0.43,
+   "change_pts": 27.0,
+   "from_date": "2026-11-27",
+   "news": {
+    "headline": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’ - Fast Company",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGp5d0o3QUczQmVrUUE1bUVSYkFOa0JLZWRPeFZyRmxrTTd5WW41THdQeGtlcElLWGZscS1KdFROUEh2Q0M1ejYwY21zLUNJcVdGTkJUZXRndVRMdVZHaHV4NEJPbTBaU0xJZEVOZWVmNldkUEl3VUNTMDU3TzlWQVIzZ25lT2k3X3d4RVN4d3djcklSUW4yZUVaTDZSbUNXY0VqREh6TTc5R3lGQjA0VHdLbE9zaGZzUHhNRnln?oc=5",
+    "published": "Fri, 04 Dec 2026 20:03:24 GMT",
+    "publisher": "Fast Company",
     "via": "Google News RSS"
    }
   },
@@ -103,10 +103,10 @@
    "change_pts": -11.0,
    "from_date": "2026-12-03",
    "news": {
-    "headline": "Who would the CLARITY Act treat as a crypto money transmitter? - WEEX",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2NaYjY0UnBzVUc5RWtXY0xjNGd3TGFEMTN3aGczTlFFTmIyeFdaZWx3QTFwaFQyeUtQVy1CLXdqbXJ4RFIzZEJCYTJMZ0M1a1hLUjBNVl8yVnVBcHBSZUUzalJXUmdPN1E5ekFKUGdqd3ZCY2o4VXZiS0lIbThMbE5zMGN0R0hjbExZa1h5UlBGTjlESk1VemNqVlEwNVdmT0xjX2xxYm8zQ3dvRTNSOUlScUVTLW9yaTBz?oc=5",
-    "published": "Fri, 04 Dec 2026 11:11:46 GMT",
-    "publisher": "WEEX",
+    "headline": "Trump Set To Meet Senators Thursday To Break Crypto CLARITY Act Deadlock - CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzhFaXVzbV9kZE5ZWGYzV0todnpnQU9NY00yMW13UkpWMWlJb3owUkVaU193VzdjR0JpVlI5T1BrS3lXMnI0SDR6aDJ5Vjd6NmNvSm5PNnFGUGgzVFhrUVl1WWlzbmRiTHFpZ21DNWlWZGQ5eVpzWkhzTDNtYVZkaFUtMzlacVBKTW9jeHFpR3I5Sm9a?oc=5",
+    "published": "Thu, 03 Dec 2026 08:05:33 GMT",
+    "publisher": "CoinMarketCap",
     "via": "Google News RSS"
    }
   }
@@ -119,7 +119,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.007
+     "yes": 0.01
     }
    ]
   },
@@ -136,7 +136,7 @@
    "odds": [
     {
      "outcome": "Before Jan 1, 2027",
-     "yes": 0.003
+     "yes": 0.01
     }
    ]
   },
@@ -153,5 +153,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-04T16:43:37+00:00"
+ "generated_utc": "2026-12-04T23:34:16+00:00"
 }
