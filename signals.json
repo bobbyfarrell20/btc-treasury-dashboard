@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-04T07:07:18+00:00",
+  "generated_utc": "2026-12-04T12:56:07+00:00",
   "as_of": "2026-12-03",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1389,7 +1389,7 @@
     "target": "ASST",
     "lookback_trading_days": 10,
     "trigger_btc_drop": 0.15,
-    "btc_change": -0.1623,
+    "btc_change": -0.1624,
     "cheapened_most": "ASST",
     "mstr_price_change": -0.2143,
     "asst_price_change": -0.316,
@@ -1502,7 +1502,7 @@
   "values": {
     "MSTR": 70.96,
     "ASST": 11.73,
-    "btc": 52761.3203,
+    "btc": 52760.8906,
     "mstr_mnav": 0.9992,
     "asst_mnav": 1.355,
     "mnav_avg": 1.1771,
@@ -1517,7 +1517,7 @@
     "asst_mnav_diluted": 0.6672,
     "mstr_ev_m": 44941.1,
     "asst_ev_m": 3106.5,
-    "btc_chg": -0.1623,
+    "btc_chg": -0.1624,
     "mstr_chg": -0.2143,
     "asst_chg": -0.316,
     "mstr_mnav_chg": 0.0076,
@@ -1760,7 +1760,7 @@
       "date": "2026-12-03",
       "asset": "BTC",
       "change": -0.1037,
-      "close": 52761.3203,
+      "close": 52760.8906,
       "prev_close": 58867.9922,
       "threshold": 0.04,
       "btc_change_same_day": -0.1037
@@ -1938,27 +1938,6 @@
   "odds_jumps": [
     {
       "date": "2026-12-04",
-      "window": "24h",
-      "source": "polymarket",
-      "group": "BTC",
-      "market": "BTC price targets hit in 2026",
-      "outcome": "\u2193 50,000",
-      "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-      "from": 0.265,
-      "to": 0.824,
-      "change_pts": 55.9,
-      "from_date": "2026-12-03",
-      "news": {
-        "headline": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data - CoinDesk",
-        "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
-        "published": "Fri, 04 Dec 2026 03:01:31 GMT",
-        "publisher": "CoinDesk",
-        "via": "Google News RSS"
-      }
-    },
-    {
-      "date": "2026-12-04",
       "window": "7d",
       "source": "kalshi",
       "group": "BTC",
@@ -1971,31 +1950,31 @@
       "change_pts": 53.0,
       "from_date": "2026-11-27",
       "news": {
-        "headline": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data - CoinDesk",
-        "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
-        "published": "Fri, 04 Dec 2026 03:01:31 GMT",
-        "publisher": "CoinDesk",
+        "headline": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTm12dWRSV3JVQjVmeF9hZEdueXozYV95MXI3X2pscW1ZdkJEQUVwSjdHR3F0MmZmSlBiWW1HendtZFowS0wxUmFPR2Q3Q1JGYjJNVldSOHRUaFVtSWpBRV95MXFTZDlRU19QVVJKT0NPQ25ZYlNWYzNGTmJjMXlWNXZKTEFSRzVpOEE?oc=5",
+        "published": "Fri, 04 Dec 2026 09:34:00 GMT",
+        "publisher": "The New York Times",
         "via": "Google News RSS"
       }
     },
     {
       "date": "2026-12-04",
-      "window": "7d",
+      "window": "24h",
       "source": "polymarket",
       "group": "BTC",
       "market": "BTC price targets hit in 2026",
       "outcome": "\u2193 50,000",
       "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
       "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-      "from": 0.305,
-      "to": 0.824,
-      "change_pts": 51.9,
-      "from_date": "2026-11-27",
+      "from": 0.265,
+      "to": 0.7945,
+      "change_pts": 52.9,
+      "from_date": "2026-12-03",
       "news": {
-        "headline": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data - CoinDesk",
-        "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
-        "published": "Fri, 04 Dec 2026 03:01:31 GMT",
-        "publisher": "CoinDesk",
+        "headline": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTm12dWRSV3JVQjVmeF9hZEdueXozYV95MXI3X2pscW1ZdkJEQUVwSjdHR3F0MmZmSlBiWW1HendtZFowS0wxUmFPR2Q3Q1JGYjJNVldSOHRUaFVtSWpBRV95MXFTZDlRU19QVVJKT0NPQ25ZYlNWYzNGTmJjMXlWNXZKTEFSRzVpOEE?oc=5",
+        "published": "Fri, 04 Dec 2026 09:34:00 GMT",
+        "publisher": "The New York Times",
         "via": "Google News RSS"
       }
     },
@@ -2013,10 +1992,31 @@
       "change_pts": 50.0,
       "from_date": "2026-12-03",
       "news": {
-        "headline": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data - CoinDesk",
-        "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
-        "published": "Fri, 04 Dec 2026 03:01:31 GMT",
-        "publisher": "CoinDesk",
+        "headline": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTm12dWRSV3JVQjVmeF9hZEdueXozYV95MXI3X2pscW1ZdkJEQUVwSjdHR3F0MmZmSlBiWW1HendtZFowS0wxUmFPR2Q3Q1JGYjJNVldSOHRUaFVtSWpBRV95MXFTZDlRU19QVVJKT0NPQ25ZYlNWYzNGTmJjMXlWNXZKTEFSRzVpOEE?oc=5",
+        "published": "Fri, 04 Dec 2026 09:34:00 GMT",
+        "publisher": "The New York Times",
+        "via": "Google News RSS"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "window": "7d",
+      "source": "polymarket",
+      "group": "BTC",
+      "market": "BTC price targets hit in 2026",
+      "outcome": "\u2193 50,000",
+      "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "from": 0.305,
+      "to": 0.7945,
+      "change_pts": 48.9,
+      "from_date": "2026-11-27",
+      "news": {
+        "headline": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTm12dWRSV3JVQjVmeF9hZEdueXozYV95MXI3X2pscW1ZdkJEQUVwSjdHR3F0MmZmSlBiWW1HendtZFowS0wxUmFPR2Q3Q1JGYjJNVldSOHRUaFVtSWpBRV95MXFTZDlRU19QVVJKT0NPQ25ZYlNWYzNGTmJjMXlWNXZKTEFSRzVpOEE?oc=5",
+        "published": "Fri, 04 Dec 2026 09:34:00 GMT",
+        "publisher": "The New York Times",
         "via": "Google News RSS"
       }
     },
@@ -2034,10 +2034,10 @@
       "change_pts": -11.0,
       "from_date": "2026-12-03",
       "news": {
-        "headline": "Trump Set To Meet Senators Thursday To Break Crypto CLARITY Act Deadlock - CoinMarketCap",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzhFaXVzbV9kZE5ZWGYzV0todnpnQU9NY00yMW13UkpWMWlJb3owUkVaU193VzdjR0JpVlI5T1BrS3lXMnI0SDR6aDJ5Vjd6NmNvSm5PNnFGUGgzVFhrUVl1WWlzbmRiTHFpZ21DNWlWZGQ5eVpzWkhzTDNtYVZkaFUtMzlacVBKTW9jeHFpR3I5Sm9a?oc=5",
-        "published": "Thu, 03 Dec 2026 08:05:33 GMT",
-        "publisher": "CoinMarketCap",
+        "headline": "Who would the CLARITY Act treat as a crypto money transmitter? - Crypto News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVRKYVdldm9KdzN4SXlncGlRNWUydlpRTWpMdlV6U21PM1dxWTFiY1VhWW9sVldQTkRJWXVEdERydVZ3a1kzcWxMRmpJR2xrcFc4TXpqYUY0N1pXTDFXUEpTR0ZESjlrR0dfWjhYaWpEdXYxSXBkVVF6a2I1WXlUZ0hRVFAxU01vLXc?oc=5",
+        "published": "Fri, 04 Dec 2026 10:44:54 GMT",
+        "publisher": "Crypto News",
         "via": "Google News RSS"
       }
     }
@@ -2092,19 +2092,19 @@
       "top": [
         {
           "outcome": "\u2193 50,000",
-          "yes": 0.824
+          "yes": 0.7945
         },
         {
           "outcome": "\u2193 45,000",
-          "yes": 0.4245
+          "yes": 0.3925
         },
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.251
+          "yes": 0.209
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.126
+          "yes": 0.1275
         }
       ]
     },
@@ -2121,15 +2121,15 @@
       "top": [
         {
           "outcome": "25 bps increase",
-          "yes": 0.941
+          "yes": 0.9335
         },
         {
           "outcome": "50+ bps increase",
-          "yes": 0.0455
+          "yes": 0.051
         },
         {
           "outcome": "No change",
-          "yes": 0.0125
+          "yes": 0.0145
         },
         {
           "outcome": "25 bps decrease",
@@ -2144,15 +2144,15 @@
       "top": [
         {
           "outcome": "0 (0 bps)",
-          "yes": 0.9945
+          "yes": 0.994
         },
         {
           "outcome": "1 (25 bps)",
-          "yes": 0.0035
+          "yes": 0.0045
         },
         {
           "outcome": "3 (75 bps)",
-          "yes": 0.0015
+          "yes": 0.001
         },
         {
           "outcome": "11 (275 bps)",
@@ -2167,7 +2167,7 @@
       "top": [
         {
           "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.0095
+          "yes": 0.009
         }
       ]
     },
@@ -2218,7 +2218,7 @@
       "top": [
         {
           "outcome": "Will MicroStrategy be margin called in 2026?",
-          "yes": 0.022
+          "yes": 0.023
         }
       ]
     },
@@ -2252,15 +2252,15 @@
       "top": [
         {
           "outcome": "Below $50,000.00",
-          "yes": 0.81
+          "yes": 0.74
         },
         {
           "outcome": "Below $45,000.00",
-          "yes": 0.47
+          "yes": 0.49
         },
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.29
+          "yes": 0.26
         }
       ]
     },
@@ -2277,7 +2277,7 @@
       "top": [
         {
           "outcome": "Hike 25bps",
-          "yes": 0.95
+          "yes": 0.94
         },
         {
           "outcome": "Hike >25bps",
@@ -2304,7 +2304,7 @@
         },
         {
           "outcome": "Before Jul 1, 2027",
-          "yes": 0.12
+          "yes": 0.11
         },
         {
           "outcome": "Before Jan 1, 2028",
