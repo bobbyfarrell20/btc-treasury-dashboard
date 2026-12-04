@@ -6,7 +6,7 @@
  },
  "jumps": [
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "window": "24h",
    "source": "polymarket",
    "group": "BTC",
@@ -15,40 +15,19 @@
    "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
    "from": 0.265,
-   "to": 0.6975,
-   "change_pts": 43.2,
+   "to": 0.824,
+   "change_pts": 55.9,
    "from_date": "2026-12-03",
    "news": {
-    "headline": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC? - The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3pBejcwUmFNN3J3Sm5wQlRNQk5KTlpsblpfaXJEX19FWmgzdHJKSXJRaThCaG4xVEwwbU40LUpsU0J0Ukt2NGlFTkl3N09xdmVDaVNVSVl4QW5zRGZ1OElxSF9FSlJlYkZEcFpqRjBEUXNSQWxXWHRHNnEzQ2drcFBFY2lrNlI4SzZGMFNDUWp3amY1dGxKZF9yWndsTkpaRGpuWmpfZUQ5eGFpaVVTSzdOUFJfdHdhWUdnWFFPVTViSjU3cndJSUNpYjc?oc=5",
-    "published": "Thu, 03 Dec 2026 21:30:02 GMT",
-    "publisher": "The Motley Fool",
+    "headline": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data - CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
+    "published": "Fri, 04 Dec 2026 03:01:31 GMT",
+    "publisher": "CoinDesk",
     "via": "Google News RSS"
    }
   },
   {
-   "date": "2026-12-03",
-   "window": "7d",
-   "source": "polymarket",
-   "group": "BTC",
-   "market": "BTC price targets hit in 2026",
-   "outcome": "↓ 50,000",
-   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.2835,
-   "to": 0.6975,
-   "change_pts": 41.4,
-   "from_date": "2026-11-26",
-   "news": {
-    "headline": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC? - The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU3pBejcwUmFNN3J3Sm5wQlRNQk5KTlpsblpfaXJEX19FWmgzdHJKSXJRaThCaG4xVEwwbU40LUpsU0J0Ukt2NGlFTkl3N09xdmVDaVNVSVl4QW5zRGZ1OElxSF9FSlJlYkZEcFpqRjBEUXNSQWxXWHRHNnEzQ2drcFBFY2lrNlI4SzZGMFNDUWp3amY1dGxKZF9yWndsTkpaRGpuWmpfZUQ5eGFpaVVTSzdOUFJfdHdhWUdnWFFPVTViSjU3cndJSUNpYjc?oc=5",
-    "published": "Thu, 03 Dec 2026 21:30:02 GMT",
-    "publisher": "The Motley Fool",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-11-28",
+   "date": "2026-12-04",
    "window": "7d",
    "source": "kalshi",
    "group": "BTC",
@@ -56,15 +35,78 @@
    "outcome": "Below $50,000.00",
    "question": null,
    "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.52,
-   "to": 0.31,
-   "change_pts": -21.0,
-   "from_date": "2026-11-21",
+   "from": 0.24,
+   "to": 0.77,
+   "change_pts": 53.0,
+   "from_date": "2026-11-27",
    "news": {
-    "headline": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWxTN0RtVENGMzZGcnFaa1RIZnNKV3ZRd3k1SGUzUm1fSjBpem03WFR6UzhGX1JEVjZrV2FLalIzSnBrXzA0aFhOQk1hVEFfQmNUdXpya280TjZqeldDZ0JzNDNIMnRyNDdNSHBCWVU1MmZYNDhPeG1CTWk1QV9lY0VjYXlYenhLN1gyWkpKX05oRkdyd0hyeVV6TC1JbHNL?oc=5",
-    "published": "Sat, 28 Nov 2026 18:04:44 GMT",
-    "publisher": "Yahoo Finance",
+    "headline": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data - CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
+    "published": "Fri, 04 Dec 2026 03:01:31 GMT",
+    "publisher": "CoinDesk",
+    "via": "Google News RSS"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "window": "7d",
+   "source": "polymarket",
+   "group": "BTC",
+   "market": "BTC price targets hit in 2026",
+   "outcome": "↓ 50,000",
+   "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
+   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+   "from": 0.305,
+   "to": 0.824,
+   "change_pts": 51.9,
+   "from_date": "2026-11-27",
+   "news": {
+    "headline": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data - CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
+    "published": "Fri, 04 Dec 2026 03:01:31 GMT",
+    "publisher": "CoinDesk",
+    "via": "Google News RSS"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "window": "24h",
+   "source": "kalshi",
+   "group": "BTC",
+   "market": "How low will BTC get in 2026",
+   "outcome": "Below $50,000.00",
+   "question": null,
+   "url": "https://kalshi.com/markets/kxbtcminy",
+   "from": 0.27,
+   "to": 0.77,
+   "change_pts": 50.0,
+   "from_date": "2026-12-03",
+   "news": {
+    "headline": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data - CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
+    "published": "Fri, 04 Dec 2026 03:01:31 GMT",
+    "publisher": "CoinDesk",
+    "via": "Google News RSS"
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "window": "24h",
+   "source": "kalshi",
+   "group": "Congress",
+   "market": "Will the CLARITY Act become law (by date)",
+   "outcome": "Before Jan 1, 2028",
+   "question": null,
+   "url": "https://kalshi.com/markets/kxcryptostructure",
+   "from": 0.19,
+   "to": 0.08,
+   "change_pts": -11.0,
+   "from_date": "2026-12-03",
+   "news": {
+    "headline": "Trump Set To Meet Senators Thursday To Break Crypto CLARITY Act Deadlock - CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzhFaXVzbV9kZE5ZWGYzV0todnpnQU9NY00yMW13UkpWMWlJb3owUkVaU193VzdjR0JpVlI5T1BrS3lXMnI0SDR6aDJ5Vjd6NmNvSm5PNnFGUGgzVFhrUVl1WWlzbmRiTHFpZ21DNWlWZGQ5eVpzWkhzTDNtYVZkaFUtMzlacVBKTW9jeHFpR3I5Sm9a?oc=5",
+    "published": "Thu, 03 Dec 2026 08:05:33 GMT",
+    "publisher": "CoinMarketCap",
     "via": "Google News RSS"
    }
   }
@@ -77,7 +119,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.0125
+     "yes": 0.0095
     }
    ]
   },
@@ -111,5 +153,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-03T23:45:09+00:00"
+ "generated_utc": "2026-12-04T07:07:18+00:00"
 }

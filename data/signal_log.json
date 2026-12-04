@@ -338,11 +338,11 @@
    "after": {
     "1d": {
      "to": "2026-12-03",
-     "BTC": -0.101,
+     "BTC": -0.1037,
      "MSTR": -0.1549,
-     "MSTR_mnav_ev": -0.0108,
+     "MSTR_mnav_ev": -0.0077,
      "ASST": -0.1988,
-     "ASST_mnav_ev": -0.0064
+     "ASST_mnav_ev": -0.0035
     },
     "7d": null,
     "30d": null
@@ -360,11 +360,11 @@
    "after": {
     "1d": {
      "to": "2026-12-03",
-     "BTC": -0.101,
+     "BTC": -0.1037,
      "MSTR": -0.1549,
-     "MSTR_mnav_ev": -0.0108,
+     "MSTR_mnav_ev": -0.0077,
      "ASST": -0.1988,
-     "ASST_mnav_ev": -0.0064
+     "ASST_mnav_ev": -0.0035
     },
     "7d": null,
     "30d": null
