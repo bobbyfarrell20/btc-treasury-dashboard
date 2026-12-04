@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-04T12:55:48+00:00",
+ "generated_utc": "2026-12-04T14:49:35+00:00",
  "version": 1,
  "MSTR": {
   "basic_shares": [
@@ -509,7 +509,7 @@
    ],
    [
     "2026-12-04",
-    429904171.0,
+    429909144.0,
     "https://api.strategy.com/btc/kpiData",
     false
    ]
@@ -1029,7 +1029,7 @@
    ],
    [
     "2026-12-04",
-    114038761.0,
+    114030721.0,
     "https://api.strategy.com/btc/kpiData",
     false
    ]
@@ -1347,9 +1347,9 @@
     },
     {
      "date": "2026-12-04",
-     "anchor": 429904171,
+     "anchor": 429909144,
      "predicted_from_flows": 429851367.0,
-     "residual": 52804.0,
+     "residual": 57777.0,
      "src": "https://api.strategy.com/btc/kpiData"
     }
    ],
@@ -1463,9 +1463,9 @@
     },
     {
      "date": "2026-12-04",
-     "anchor": 114038761,
+     "anchor": 114030721,
      "predicted_from_flows": 114036493.0,
-     "residual": 2268.0,
+     "residual": -5772.0,
      "src": "https://api.strategy.com/btc/kpiData"
     }
    ],
@@ -1480,33 +1480,33 @@
    ]
   },
   "strategy_kpi_latest": {
-   "fetched_utc": "2026-12-04T12:55:49+00:00",
-   "timestamp_utc": "2026-12-03T21:00:00",
-   "market_cap_m": 30506.0,
-   "ev_m": 44945.0,
+   "fetched_utc": "2026-12-04T14:49:36+00:00",
+   "timestamp_utc": "2026-12-04T14:49:00",
+   "market_cap_m": 29337.0,
+   "ev_m": 43776.0,
    "debt_m": 6714.0,
    "pref_m": 12251.0,
-   "price": 70.96,
+   "price": 68.24,
    "per_ticker": {
     "MSTR": {
-     "shares": 429904171,
-     "price": 70.96
+     "shares": 429909144,
+     "price": 68.24
     },
     "STRK": {
-     "shares": 14028469,
-     "price": 58.31
+     "shares": 14028021,
+     "price": 57.1
     },
     "STRF": {
-     "shares": 12835979,
-     "price": 94.5
+     "shares": 12836173,
+     "price": 93.33
     },
     "STRD": {
-     "shares": 14018379,
-     "price": 59.85
+     "shares": 14015989,
+     "price": 58.79
     },
     "STRC": {
-     "shares": 73155934,
-     "price": 93.95
+     "shares": 73150538,
+     "price": 93.0
     },
     "STRE": {
      "shares": 7750490,
