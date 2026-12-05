@@ -7,6 +7,48 @@
  "jumps": [
   {
    "date": "2026-12-05",
+   "window": "7d",
+   "source": "kalshi",
+   "group": "BTC",
+   "market": "How low will BTC get in 2026",
+   "outcome": "Below $40,000.00",
+   "question": null,
+   "url": "https://kalshi.com/markets/kxbtcminy",
+   "from": 0.09,
+   "to": 0.65,
+   "change_pts": 56.0,
+   "from_date": "2026-11-28",
+   "news": {
+    "headline": "As bitcoin price falls, investors can get a tax break — but there are key things to know - CNBC",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRkVHLXpTQ1NBN05BbE44WXhDTi1hd2hxaXdCSnZlc1BORHNpeGN1MzQ5cXY5S255Uk5hMXBsdFhnWEtnM3VIT2Vnamh6OWR2b3FycnlKZDItckM4ODYxNXJEYzJCWVdMN1h2WkZGVlNKU2VQN2VFbG1jWUJKd9IBgwFBVV95cUxPV0g0eXBlT3RiTGE3OUJJMzFsQmRocnhZWi1RNEltRmF3Vk55c3V3Y0hYMWlCNFFuTU91aVVzcGVyT2IxRy12SWo2OENZNlVHOXE3ekVvcXNFcWtMS2RqMHprbnVvLVEtYnUyWElVWnlZcUhoeWc3NnhTdTNaeXd3bXNKaw?oc=5",
+    "published": "Fri, 04 Dec 2026 19:12:11 GMT",
+    "publisher": "CNBC",
+    "via": "Google News RSS"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "window": "24h",
+   "source": "kalshi",
+   "group": "BTC",
+   "market": "How low will BTC get in 2026",
+   "outcome": "Below $40,000.00",
+   "question": null,
+   "url": "https://kalshi.com/markets/kxbtcminy",
+   "from": 0.24,
+   "to": 0.65,
+   "change_pts": 41.0,
+   "from_date": "2026-12-04",
+   "news": {
+    "headline": "As bitcoin price falls, investors can get a tax break — but there are key things to know - CNBC",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRkVHLXpTQ1NBN05BbE44WXhDTi1hd2hxaXdCSnZlc1BORHNpeGN1MzQ5cXY5S255Uk5hMXBsdFhnWEtnM3VIT2Vnamh6OWR2b3FycnlKZDItckM4ODYxNXJEYzJCWVdMN1h2WkZGVlNKU2VQN2VFbG1jWUJKd9IBgwFBVV95cUxPV0g0eXBlT3RiTGE3OUJJMzFsQmRocnhZWi1RNEltRmF3Vk55c3V3Y0hYMWlCNFFuTU91aVVzcGVyT2IxRy12SWo2OENZNlVHOXE3ekVvcXNFcWtMS2RqMHprbnVvLVEtYnUyWElVWnlZcUhoeWc3NnhTdTNaeXd3bXNKaw?oc=5",
+    "published": "Fri, 04 Dec 2026 19:12:11 GMT",
+    "publisher": "CNBC",
+    "via": "Google News RSS"
+   }
+  },
+  {
+   "date": "2026-12-05",
    "window": "24h",
    "source": "polymarket",
    "group": "BTC",
@@ -15,8 +57,8 @@
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
    "from": 0.0315,
-   "to": 0.33,
-   "change_pts": 29.8,
+   "to": 0.3385,
+   "change_pts": 30.7,
    "from_date": "2026-12-03",
    "news": {
     "headline": "As bitcoin price falls, investors can get a tax break — but there are key things to know - CNBC",
@@ -36,14 +78,35 @@
    "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
    "from": 0.0445,
-   "to": 0.33,
-   "change_pts": 28.6,
+   "to": 0.3385,
+   "change_pts": 29.4,
    "from_date": "2026-11-28",
    "news": {
     "headline": "As bitcoin price falls, investors can get a tax break — but there are key things to know - CNBC",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRkVHLXpTQ1NBN05BbE44WXhDTi1hd2hxaXdCSnZlc1BORHNpeGN1MzQ5cXY5S255Uk5hMXBsdFhnWEtnM3VIT2Vnamh6OWR2b3FycnlKZDItckM4ODYxNXJEYzJCWVdMN1h2WkZGVlNKU2VQN2VFbG1jWUJKd9IBgwFBVV95cUxPV0g0eXBlT3RiTGE3OUJJMzFsQmRocnhZWi1RNEltRmF3Vk55c3V3Y0hYMWlCNFFuTU91aVVzcGVyT2IxRy12SWo2OENZNlVHOXE3ekVvcXNFcWtMS2RqMHprbnVvLVEtYnUyWElVWnlZcUhoeWc3NnhTdTNaeXd3bXNKaw?oc=5",
     "published": "Fri, 04 Dec 2026 19:12:11 GMT",
     "publisher": "CNBC",
+    "via": "Google News RSS"
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "window": "24h",
+   "source": "kalshi",
+   "group": "Congress",
+   "market": "Will the CLARITY Act become law (by date)",
+   "outcome": "Before Jan 1, 2028",
+   "question": null,
+   "url": "https://kalshi.com/markets/kxcryptostructure",
+   "from": 0.08,
+   "to": 0.18,
+   "change_pts": 10.0,
+   "from_date": "2026-12-04",
+   "news": {
+    "headline": "Who would the CLARITY Act treat as a crypto money transmitter? - WEEX",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2NaYjY0UnBzVUc5RWtXY0xjNGd3TGFEMTN3aGczTlFFTmIyeFdaZWx3QTFwaFQyeUtQVy1CLXdqbXJ4RFIzZEJCYTJMZ0M1a1hLUjBNVl8yVnVBcHBSZUUzalJXUmdPN1E5ekFKUGdqd3ZCY2o4VXZiS0lIbThMbE5zMGN0R0hjbExZa1h5UlBGTjlESk1VemNqVlEwNVdmT0xjX2xxYm8zQ3dvRTNSOUlScUVTLW9yaTBz?oc=5",
+    "published": "Fri, 04 Dec 2026 11:11:46 GMT",
+    "publisher": "WEEX",
     "via": "Google News RSS"
    }
   },
@@ -70,27 +133,6 @@
   },
   {
    "date": "2026-12-04",
-   "window": "7d",
-   "source": "kalshi",
-   "group": "BTC",
-   "market": "How low will BTC get in 2026",
-   "outcome": "Below $40,000.00",
-   "question": null,
-   "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.09,
-   "to": 0.24,
-   "change_pts": 15.0,
-   "from_date": "2026-11-27",
-   "news": {
-    "headline": "As bitcoin price falls, investors can get a tax break — but there are key things to know - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRkVHLXpTQ1NBN05BbE44WXhDTi1hd2hxaXdCSnZlc1BORHNpeGN1MzQ5cXY5S255Uk5hMXBsdFhnWEtnM3VIT2Vnamh6OWR2b3FycnlKZDItckM4ODYxNXJEYzJCWVdMN1h2WkZGVlNKU2VQN2VFbG1jWUJKd9IBgwFBVV95cUxPV0g0eXBlT3RiTGE3OUJJMzFsQmRocnhZWi1RNEltRmF3Vk55c3V3Y0hYMWlCNFFuTU91aVVzcGVyT2IxRy12SWo2OENZNlVHOXE3ekVvcXNFcWtMS2RqMHprbnVvLVEtYnUyWElVWnlZcUhoeWc3NnhTdTNaeXd3bXNKaw?oc=5",
-    "published": "Fri, 04 Dec 2026 19:12:11 GMT",
-    "publisher": "CNBC",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-12-04",
    "window": "24h",
    "source": "kalshi",
    "group": "Congress",
@@ -103,10 +145,10 @@
    "change_pts": -11.0,
    "from_date": "2026-12-03",
    "news": {
-    "headline": "Who would the CLARITY Act treat as a crypto money transmitter? - WEEX",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2NaYjY0UnBzVUc5RWtXY0xjNGd3TGFEMTN3aGczTlFFTmIyeFdaZWx3QTFwaFQyeUtQVy1CLXdqbXJ4RFIzZEJCYTJMZ0M1a1hLUjBNVl8yVnVBcHBSZUUzalJXUmdPN1E5ekFKUGdqd3ZCY2o4VXZiS0lIbThMbE5zMGN0R0hjbExZa1h5UlBGTjlESk1VemNqVlEwNVdmT0xjX2xxYm8zQ3dvRTNSOUlScUVTLW9yaTBz?oc=5",
-    "published": "Fri, 04 Dec 2026 11:11:46 GMT",
-    "publisher": "WEEX",
+    "headline": "The CLARITY Act would change how failed crypto firms repay customers - Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUy0tNWt0Zk1naXlyQkM1akkyQUU0cU1BZk1kQ2dHc19SbW5DbVVKbkNqZ3BuRGFrNkYxbi1peGtzakJKMjRPUDE2ekhRSC1Yd3RmRkd4V2JmU0d4TmxTM2VKSmFBT181Z3VORGgzQ3VEenVhcUc0Rkk2dzZuN05pakw2aUtOang0dHp5cGxXV3ZkWlE?oc=5",
+    "published": "Thu, 03 Dec 2026 10:39:21 GMT",
+    "publisher": "Crypto News",
     "via": "Google News RSS"
    }
   }
@@ -119,7 +161,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.007
+     "yes": 0.006
     }
    ]
   },
@@ -153,5 +195,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-05T04:45:10+00:00"
+ "generated_utc": "2026-12-05T05:59:23+00:00"
 }
