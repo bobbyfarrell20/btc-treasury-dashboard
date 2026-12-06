@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-05T21:52:41+00:00",
+  "generated_utc": "2026-12-06T21:49:44+00:00",
   "as_of": "2026-12-04",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1966,15 +1966,33 @@
     }
   },
   "latest_big_move": {
-    "date": "2026-12-04",
-    "asset": "MSTR",
-    "change": -0.0924,
-    "close": 64.4,
-    "prev_close": 70.96,
-    "threshold": 0.07,
-    "btc_change_same_day": -0.1403
+    "date": "2026-12-06",
+    "asset": "BTC",
+    "change": 0.0824,
+    "close": 46564.7383,
+    "prev_close": 43018.3359,
+    "threshold": 0.04,
+    "btc_change_same_day": 0.0824
   },
   "big_moves_last_30d": [
+    {
+      "date": "2026-12-06",
+      "asset": "BTC",
+      "change": 0.0824,
+      "close": 46564.7383,
+      "prev_close": 43018.3359,
+      "threshold": 0.04,
+      "btc_change_same_day": 0.0824
+    },
+    {
+      "date": "2026-12-05",
+      "asset": "BTC",
+      "change": -0.0516,
+      "close": 43018.3359,
+      "prev_close": 45358.2891,
+      "threshold": 0.04,
+      "btc_change_same_day": -0.0516
+    },
     {
       "date": "2026-12-04",
       "asset": "MSTR",
@@ -2136,33 +2154,6 @@
       "prev_close": 21.55,
       "threshold": 0.07,
       "btc_change_same_day": 0.0033
-    },
-    {
-      "date": "2026-11-05",
-      "asset": "MSTR",
-      "change": -0.0929,
-      "close": 129.3,
-      "prev_close": 142.54,
-      "threshold": 0.07,
-      "btc_change_same_day": -0.0555
-    },
-    {
-      "date": "2026-11-05",
-      "asset": "BTC",
-      "change": -0.0555,
-      "close": 75942.125,
-      "prev_close": 80405.2891,
-      "threshold": 0.04,
-      "btc_change_same_day": -0.0555
-    },
-    {
-      "date": "2026-11-05",
-      "asset": "ASST",
-      "change": -0.1017,
-      "close": 20.59,
-      "prev_close": 22.92,
-      "threshold": 0.07,
-      "btc_change_same_day": -0.0555
     }
   ],
   "upcoming_events_7d": [
@@ -2183,7 +2174,28 @@
   ],
   "odds_jumps": [
     {
-      "date": "2026-12-05",
+      "date": "2026-12-06",
+      "window": "7d",
+      "source": "polymarket",
+      "group": "BTC",
+      "market": "BTC price targets hit in 2026",
+      "outcome": "\u2193 40,000",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "from": 0.08,
+      "to": 0.723,
+      "change_pts": 64.3,
+      "from_date": "2026-11-29",
+      "news": {
+        "headline": "Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTV9YVmVpVmhZS3VNOW1ySTEzMXN3WW1fWVllX0VoQzNhb3JCeE9PQkV4XzJ3dm5mTHRkQzh6UzJjbElwNnZSRUIwLVE2T282VjQzV1NZUUpJamFJTnYxQnlQSm0zeHFHeFJFYklnZnl6eFdETURGQ2p0RU9fNUtoaTRTdXB3Ul9TOWc0V0FIQV9tbTRpMDlPOTc4YjNubDA3cVp0UDd3Yw?oc=5",
+        "published": "Sun, 06 Dec 2026 17:33:16 GMT",
+        "publisher": "Yahoo Finance",
+        "via": "Google News RSS"
+      }
+    },
+    {
+      "date": "2026-12-06",
       "window": "7d",
       "source": "kalshi",
       "group": "BTC",
@@ -2192,13 +2204,34 @@
       "question": null,
       "url": "https://kalshi.com/markets/kxbtcminy",
       "from": 0.09,
-      "to": 0.65,
-      "change_pts": 56.0,
-      "from_date": "2026-11-28",
+      "to": 0.63,
+      "change_pts": 54.0,
+      "from_date": "2026-11-29",
       "news": {
-        "headline": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1VYU1VodGR6bkZuVW9FWXpQZVdTeDlwNWtqYXlOeWZ1ZnFNR0JLMW9RNEJRUzBuZTQ0NU1BMkM1V0QwRHlBbThBVm1XTF9xazdyQS1teXczSE9zOEhhZlJZNUpYMm1walhRbTF6RkhjekpFbHRKZDJlaWJrZWZCekVudERvZ0dGd205ay16V25vR0loRThzNQ?oc=5",
-        "published": "Sat, 05 Dec 2026 17:57:20 GMT",
+        "headline": "Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTV9YVmVpVmhZS3VNOW1ySTEzMXN3WW1fWVllX0VoQzNhb3JCeE9PQkV4XzJ3dm5mTHRkQzh6UzJjbElwNnZSRUIwLVE2T282VjQzV1NZUUpJamFJTnYxQnlQSm0zeHFHeFJFYklnZnl6eFdETURGQ2p0RU9fNUtoaTRTdXB3Ul9TOWc0V0FIQV9tbTRpMDlPOTc4YjNubDA3cVp0UDd3Yw?oc=5",
+        "published": "Sun, 06 Dec 2026 17:33:16 GMT",
+        "publisher": "Yahoo Finance",
+        "via": "Google News RSS"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "window": "24h",
+      "source": "polymarket",
+      "group": "BTC",
+      "market": "BTC price targets hit in 2026",
+      "outcome": "\u2193 40,000",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "from": 0.498,
+      "to": 0.723,
+      "change_pts": 22.5,
+      "from_date": "2026-12-06",
+      "news": {
+        "headline": "Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTV9YVmVpVmhZS3VNOW1ySTEzMXN3WW1fWVllX0VoQzNhb3JCeE9PQkV4XzJ3dm5mTHRkQzh6UzJjbElwNnZSRUIwLVE2T282VjQzV1NZUUpJamFJTnYxQnlQSm0zeHFHeFJFYklnZnl6eFdETURGQ2p0RU9fNUtoaTRTdXB3Ul9TOWc0V0FIQV9tbTRpMDlPOTc4YjNubDA3cVp0UDd3Yw?oc=5",
+        "published": "Sun, 06 Dec 2026 17:33:16 GMT",
         "publisher": "Yahoo Finance",
         "via": "Google News RSS"
       }
@@ -2217,9 +2250,9 @@
       "change_pts": 41.0,
       "from_date": "2026-12-04",
       "news": {
-        "headline": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1VYU1VodGR6bkZuVW9FWXpQZVdTeDlwNWtqYXlOeWZ1ZnFNR0JLMW9RNEJRUzBuZTQ0NU1BMkM1V0QwRHlBbThBVm1XTF9xazdyQS1teXczSE9zOEhhZlJZNUpYMm1walhRbTF6RkhjekpFbHRKZDJlaWJrZWZCekVudERvZ0dGd205ay16V25vR0loRThzNQ?oc=5",
-        "published": "Sat, 05 Dec 2026 17:57:20 GMT",
+        "headline": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMnpCa25kWEV6Um5hMjNUdjN3eVlHa0pxVXRldTZCU0llT29wNmhWMV81ekRHdi14VzZJMW1XM2J5dEVlOV9RN19yZk9yNTFmZklYT0l3WmxiUldVT1dMZUhNYmNtZVM1cWRTc0pBMmhjU2JBRmg1RXE4VXpNVFViRVdIRkxvTWE1ZXJpc1Y1cF84X0ZlZ1NJUFg0N1JrazVieFVsZmxn?oc=5",
+        "published": "Sun, 06 Dec 2026 06:01:00 GMT",
         "publisher": "Yahoo Finance",
         "via": "Google News RSS"
       }
@@ -2280,10 +2313,10 @@
       "change_pts": -11.0,
       "from_date": "2026-12-03",
       "news": {
-        "headline": "Thune Still Plans Clarity Act Cloture: What a Weekend Surprise Could Mean for Bitcoin - BeInCrypto",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVZk4yWXhvUW5pMkUxSmp1VnFvby1ubnY3azlyOTdzX3Zjb0Ntc1Z1REQ0U09MVzBTQTZWN09tdjVFWThIUFliNW9WMGNUVU5vSWdoTDFlamtwQl9HNFNVZ2IxSXNRa1lxUGt2TV9aV0lGdw?oc=5",
-        "published": "Thu, 03 Dec 2026 17:50:08 GMT",
-        "publisher": "BeInCrypto",
+        "headline": "Who would the CLARITY Act treat as a crypto money transmitter? - Crypto News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVRKYVdldm9KdzN4SXlncGlRNWUydlpRTWpMdlV6U21PM1dxWTFiY1VhWW9sVldQTkRJWXVEdERydVZ3a1kzcWxMRmpJR2xrcFc4TXpqYUY0N1pXTDFXUEpTR0ZESjlrR0dfWjhYaWpEdXYxSXBkVVF6a2I1WXlUZ0hRVFAxU01vLXc?oc=5",
+        "published": "Fri, 04 Dec 2026 10:44:54 GMT",
+        "publisher": "Crypto News",
         "via": "Google News RSS"
       }
     }
@@ -2296,7 +2329,7 @@
       "odds": [
         {
           "outcome": "\u2191 100,000",
-          "yes": 0.012
+          "yes": 0.01
         }
       ]
     },
@@ -2313,7 +2346,7 @@
       "odds": [
         {
           "outcome": "Before Jan 1, 2027",
-          "yes": 0.01
+          "yes": 0.005
         }
       ]
     },
@@ -2338,19 +2371,19 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.654
+          "yes": 0.4965
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.3415
+          "yes": 0.2655
         },
         {
           "outcome": "\u2193 25,000",
-          "yes": 0.1215
+          "yes": 0.0795
         },
         {
           "outcome": "\u2193 15,000",
-          "yes": 0.052
+          "yes": 0.023
         }
       ]
     },
@@ -2367,19 +2400,19 @@
       "top": [
         {
           "outcome": "25 bps increase",
-          "yes": 0.9645
+          "yes": 0.9695
         },
         {
           "outcome": "No change",
-          "yes": 0.015
+          "yes": 0.0175
         },
         {
           "outcome": "50+ bps increase",
-          "yes": 0.0115
+          "yes": 0.0105
         },
         {
           "outcome": "25 bps decrease",
-          "yes": 0.0045
+          "yes": 0.0025
         }
       ]
     },
@@ -2390,19 +2423,19 @@
       "top": [
         {
           "outcome": "0 (0 bps)",
-          "yes": 0.9875
+          "yes": 0.991
         },
         {
-          "outcome": "3 (75 bps)",
-          "yes": 0.0025
+          "outcome": "1 (25 bps)",
+          "yes": 0.004
         },
         {
           "outcome": "2 (50 bps)",
           "yes": 0.0015
         },
         {
-          "outcome": "1 (25 bps)",
-          "yes": 0.001
+          "outcome": "3 (75 bps)",
+          "yes": 0.0015
         }
       ]
     },
@@ -2413,7 +2446,7 @@
       "top": [
         {
           "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.008
+          "yes": 0.0245
         }
       ]
     },
@@ -2424,7 +2457,7 @@
       "top": [
         {
           "outcome": "Crypto Market Structure legislation becomes law in 2026?",
-          "yes": 0.0165
+          "yes": 0.0185
         }
       ]
     },
@@ -2464,7 +2497,7 @@
       "top": [
         {
           "outcome": "Will MicroStrategy be margin called in 2026?",
-          "yes": 0.0315
+          "yes": 0.026
         }
       ]
     },
@@ -2498,19 +2531,19 @@
       "top": [
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.66
+          "yes": 0.48
         },
         {
           "outcome": "Below $35,000",
-          "yes": 0.39
+          "yes": 0.27
         },
         {
           "outcome": "Below $30,000",
-          "yes": 0.26
+          "yes": 0.14
         },
         {
           "outcome": "Below $25,000",
-          "yes": 0.13
+          "yes": 0.09
         }
       ]
     },
@@ -2527,7 +2560,7 @@
       "top": [
         {
           "outcome": "Hike 25bps",
-          "yes": 0.97
+          "yes": 0.96
         },
         {
           "outcome": "Fed maintains rate",
@@ -2554,14 +2587,14 @@
         },
         {
           "outcome": "Before Oct 1, 2027",
-          "yes": 0.13
-        },
-        {
-          "outcome": "Before Apr 1, 2027",
-          "yes": 0.05
+          "yes": 0.15
         },
         {
           "outcome": "Before Jul 1, 2027",
+          "yes": 0.07
+        },
+        {
+          "outcome": "Before Apr 1, 2027",
           "yes": 0.05
         }
       ]
