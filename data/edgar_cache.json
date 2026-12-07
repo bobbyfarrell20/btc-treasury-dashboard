@@ -5373,5 +5373,90 @@
 ]
 }
 }
+},
+"0001193125-26-488929": {
+"filed": "2026-12-07",
+"url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+"v": 3,
+"parsed": {
+"holdings": [
+{
+"date": "2026-12-06",
+"btc": 853000.0
+}
+],
+"strc_atm": [
+{
+"start": "2026-11-30",
+"end": "2026-12-06",
+"shares": 0.0,
+"notional_m": 0.0,
+"net_m": 0.0
+}
+]
+}
+},
+"0001628280-26-077537": {
+"filed": "2026-12-07",
+"url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/asst-20261207.htm",
+"v": 3,
+"parsed": {
+"events": [
+{
+"date": "2026-11-27",
+"btc": 43452.0,
+"shares_basic": 127696635.0,
+"shares": 130409952.0,
+"shares_basis": "assumed_fully_diluted",
+"sata": 14030176.0,
+"sats": 7173838.0,
+"cash_k": 461800.0,
+"strc_fv_k": 49945.0
+},
+{
+"date": "2026-12-04",
+"btc": 43542.0,
+"shares_basic": 127853935.0,
+"shares": 130567252.0,
+"shares_basis": "assumed_fully_diluted",
+"sata": 14030176.0,
+"sats": 7177904.0,
+"cash_k": 454200.0,
+"strc_fv_k": 43965.0
+}
+]
+}
+},
+"8k:0001193125-26-488929": {
+"v": 1,
+"filed": "2026-12-07",
+"url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+"parsed": {
+"atm": [
+{
+"end": "2026-12-06",
+"sec": "MSTR",
+"shares": 4371371.0
+}
+],
+"rep": [
+{
+"end": "2026-12-06",
+"sec": "STRC",
+"shares": 3033157.0,
+"usd_m": 292.7
+}
+],
+"levels": {
+"usd_reserve": [
+"2026-12-06",
+3700.0
+],
+"usd_cash": [
+"2026-12-06",
+813.5
+]
+}
+}
 }
 }
