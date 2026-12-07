@@ -28,6 +28,27 @@
   },
   {
    "date": "2026-12-07",
+   "window": "24h",
+   "source": "polymarket",
+   "group": "BTC",
+   "market": "BTC price targets hit in 2026",
+   "outcome": "↓ 40,000",
+   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+   "from": 0.723,
+   "to": 0.3825,
+   "change_pts": -34.0,
+   "from_date": "2026-12-06",
+   "news": {
+    "headline": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHFGS01fUTZ1aDVoLWJKalF4eTlxTl93THNsVTctTnhGUm5NazdKTVRLX2I0WXIxTVJDNlBRTGxZLW1OaHVtSVlSN1EyZUlmUWNWaktsSkIwTk5oWHBCclBZeHNVM2xza3Vob1VYc1lGdFo1eDJMQUE1bC1CSUM5MWxleXl1UkhJN01yQmowelBaSkw0RVVmdDF1NXhPN0RKMDMwNEpTYw?oc=5",
+    "published": "Mon, 07 Dec 2026 13:05:53 GMT",
+    "publisher": "Yahoo Finance",
+    "via": "Google News RSS"
+   }
+  },
+  {
+   "date": "2026-12-07",
    "window": "7d",
    "source": "kalshi",
    "group": "BTC",
@@ -39,27 +60,6 @@
    "to": 0.42,
    "change_pts": 34.0,
    "from_date": "2026-11-30",
-   "news": {
-    "headline": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHFGS01fUTZ1aDVoLWJKalF4eTlxTl93THNsVTctTnhGUm5NazdKTVRLX2I0WXIxTVJDNlBRTGxZLW1OaHVtSVlSN1EyZUlmUWNWaktsSkIwTk5oWHBCclBZeHNVM2xza3Vob1VYc1lGdFo1eDJMQUE1bC1CSUM5MWxleXl1UkhJN01yQmowelBaSkw0RVVmdDF1NXhPN0RKMDMwNEpTYw?oc=5",
-    "published": "Mon, 07 Dec 2026 13:05:53 GMT",
-    "publisher": "Yahoo Finance",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "window": "24h",
-   "source": "polymarket",
-   "group": "BTC",
-   "market": "BTC price targets hit in 2026",
-   "outcome": "↓ 40,000",
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.723,
-   "to": 0.4715,
-   "change_pts": -25.1,
-   "from_date": "2026-12-06",
    "news": {
     "headline": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHFGS01fUTZ1aDVoLWJKalF4eTlxTl93THNsVTctTnhGUm5NazdKTVRLX2I0WXIxTVJDNlBRTGxZLW1OaHVtSVlSN1EyZUlmUWNWaktsSkIwTk5oWHBCclBZeHNVM2xza3Vob1VYc1lGdFo1eDJMQUE1bC1CSUM5MWxleXl1UkhJN01yQmowelBaSkw0RVVmdDF1NXhPN0RKMDMwNEpTYw?oc=5",
@@ -145,10 +145,10 @@
    "change_pts": 17.0,
    "from_date": "2026-12-03",
    "news": {
-    "headline": "Current price of Bitcoin for Dec. 4, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Fb3FIQXlyaFkxQzhhZVV0V1hValo2YjdCdWdwdV9yVnhyZ0VNb3dfaE44MF9LV2JFSXRXZWltbTdWNGFKY19rNlpNT0NlM0FpNk1IWmNLV3NhZVNMVDVjMWxoYWE0X2c?oc=5",
-    "published": "Fri, 04 Dec 2026 11:15:00 GMT",
-    "publisher": "Fortune",
+    "headline": "As bitcoin price falls, investors can get a tax break — but there are key things to know - CNBC",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRkVHLXpTQ1NBN05BbE44WXhDTi1hd2hxaXdCSnZlc1BORHNpeGN1MzQ5cXY5S255Uk5hMXBsdFhnWEtnM3VIT2Vnamh6OWR2b3FycnlKZDItckM4ODYxNXJEYzJCWVdMN1h2WkZGVlNKU2VQN2VFbG1jWUJKd9IBgwFBVV95cUxPV0g0eXBlT3RiTGE3OUJJMzFsQmRocnhZWi1RNEltRmF3Vk55c3V3Y0hYMWlCNFFuTU91aVVzcGVyT2IxRy12SWo2OENZNlVHOXE3ekVvcXNFcWtMS2RqMHprbnVvLVEtYnUyWElVWnlZcUhoeWc3NnhTdTNaeXd3bXNKaw?oc=5",
+    "published": "Fri, 04 Dec 2026 19:12:11 GMT",
+    "publisher": "CNBC",
     "via": "Google News RSS"
    }
   },
@@ -166,10 +166,10 @@
    "change_pts": -11.0,
    "from_date": "2026-12-03",
    "news": {
-    "headline": "CLARITY Act Update: Senate Status, Odds & Timeline (Dec. 2026) - DeFi Rate",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91YXhSM21VdVBsU1Y5dlpKQUlHTGFpQWU1X3NtdC1wa3RzSGJtMFhKWTlDd3dOVzdRNmNUbm83cF9mWVgwRGtkTFN6bWwzSVU?oc=5",
-    "published": "Fri, 04 Dec 2026 16:45:06 GMT",
-    "publisher": "DeFi Rate",
+    "headline": "Who would the CLARITY Act treat as a crypto money transmitter? - Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVRKYVdldm9KdzN4SXlncGlRNWUydlpRTWpMdlV6U21PM1dxWTFiY1VhWW9sVldQTkRJWXVEdERydVZ3a1kzcWxMRmpJR2xrcFc4TXpqYUY0N1pXTDFXUEpTR0ZESjlrR0dfWjhYaWpEdXYxSXBkVVF6a2I1WXlUZ0hRVFAxU01vLXc?oc=5",
+    "published": "Fri, 04 Dec 2026 10:44:54 GMT",
+    "publisher": "Crypto News",
     "via": "Google News RSS"
    }
   }
@@ -182,7 +182,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.007
+     "yes": 0.0085
     }
    ]
   },
@@ -216,5 +216,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-07T14:47:17+00:00"
+ "generated_utc": "2026-12-07T21:33:53+00:00"
 }
