@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-08T07:18:49+00:00",
+  "generated_utc": "2026-12-08T09:48:06+00:00",
   "as_of": "2026-12-07",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -2198,27 +2198,6 @@
     {
       "date": "2026-12-08",
       "window": "7d",
-      "source": "polymarket",
-      "group": "BTC",
-      "market": "BTC price targets hit in 2026",
-      "outcome": "\u2193 40,000",
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-      "from": 0.071,
-      "to": 0.395,
-      "change_pts": 32.4,
-      "from_date": "2026-12-01",
-      "news": {
-        "headline": "Bitcoin Price (BTC - USD) price chart - Business Insider",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHQWRxTlBFa2I4ek8tWVkzZGN4bFk0TDBuVEQ4VG83clNuWkJkVFBCaFMwTUhlRDZPMEZxamtkNzhGc2t2d1BvZWszaUhmNjV0MVJCenhLaFBMcElUUUtpR1phWFQ?oc=5",
-        "published": "Tue, 08 Dec 2026 06:12:07 GMT",
-        "publisher": "Business Insider",
-        "via": "Google News RSS"
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "window": "7d",
       "source": "kalshi",
       "group": "BTC",
       "market": "How low will BTC get in 2026",
@@ -2232,7 +2211,28 @@
       "news": {
         "headline": "Bitcoin Price (BTC - USD) price chart - Business Insider",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHQWRxTlBFa2I4ek8tWVkzZGN4bFk0TDBuVEQ4VG83clNuWkJkVFBCaFMwTUhlRDZPMEZxamtkNzhGc2t2d1BvZWszaUhmNjV0MVJCenhLaFBMcElUUUtpR1phWFQ?oc=5",
-        "published": "Tue, 08 Dec 2026 06:12:07 GMT",
+        "published": "Tue, 08 Dec 2026 09:12:35 GMT",
+        "publisher": "Business Insider",
+        "via": "Google News RSS"
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "window": "7d",
+      "source": "polymarket",
+      "group": "BTC",
+      "market": "BTC price targets hit in 2026",
+      "outcome": "\u2193 40,000",
+      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+      "from": 0.071,
+      "to": 0.3775,
+      "change_pts": 30.6,
+      "from_date": "2026-12-01",
+      "news": {
+        "headline": "Bitcoin Price (BTC - USD) price chart - Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHQWRxTlBFa2I4ek8tWVkzZGN4bFk0TDBuVEQ4VG83clNuWkJkVFBCaFMwTUhlRDZPMEZxamtkNzhGc2t2d1BvZWszaUhmNjV0MVJCenhLaFBMcElUUUtpR1phWFQ?oc=5",
+        "published": "Tue, 08 Dec 2026 09:12:35 GMT",
         "publisher": "Business Insider",
         "via": "Google News RSS"
       }
@@ -2253,7 +2253,7 @@
       "news": {
         "headline": "Bitcoin Price (BTC - USD) price chart - Business Insider",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHQWRxTlBFa2I4ek8tWVkzZGN4bFk0TDBuVEQ4VG83clNuWkJkVFBCaFMwTUhlRDZPMEZxamtkNzhGc2t2d1BvZWszaUhmNjV0MVJCenhLaFBMcElUUUtpR1phWFQ?oc=5",
-        "published": "Tue, 08 Dec 2026 06:12:07 GMT",
+        "published": "Tue, 08 Dec 2026 09:12:35 GMT",
         "publisher": "Business Insider",
         "via": "Google News RSS"
       }
@@ -2377,10 +2377,10 @@
       "change_pts": -11.0,
       "from_date": "2026-12-03",
       "news": {
-        "headline": "CLARITY Act Update: Senate Status, Odds & Timeline (Dec. 2026) - DeFi Rate",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91YXhSM21VdVBsU1Y5dlpKQUlHTGFpQWU1X3NtdC1wa3RzSGJtMFhKWTlDd3dOVzdRNmNUbm83cF9mWVgwRGtkTFN6bWwzSVU?oc=5",
-        "published": "Fri, 04 Dec 2026 16:45:06 GMT",
-        "publisher": "DeFi Rate",
+        "headline": "Who would the CLARITY Act treat as a crypto money transmitter? - Crypto News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVRKYVdldm9KdzN4SXlncGlRNWUydlpRTWpMdlV6U21PM1dxWTFiY1VhWW9sVldQTkRJWXVEdERydVZ3a1kzcWxMRmpJR2xrcFc4TXpqYUY0N1pXTDFXUEpTR0ZESjlrR0dfWjhYaWpEdXYxSXBkVVF6a2I1WXlUZ0hRVFAxU01vLXc?oc=5",
+        "published": "Fri, 04 Dec 2026 10:44:54 GMT",
+        "publisher": "Crypto News",
         "via": "Google News RSS"
       }
     }
@@ -2410,7 +2410,7 @@
       "odds": [
         {
           "outcome": "Before Jan 1, 2027",
-          "yes": 0.008
+          "yes": 0.016
         }
       ]
     },
@@ -2435,19 +2435,19 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.395
+          "yes": 0.3755
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.1855
+          "yes": 0.168
         },
         {
           "outcome": "\u2193 25,000",
-          "yes": 0.0495
+          "yes": 0.0465
         },
         {
           "outcome": "\u2193 15,000",
-          "yes": 0.028
+          "yes": 0.022
         }
       ]
     },
@@ -2464,11 +2464,11 @@
       "top": [
         {
           "outcome": "25 bps increase",
-          "yes": 0.9785
+          "yes": 0.9775
         },
         {
           "outcome": "No change",
-          "yes": 0.0145
+          "yes": 0.0115
         },
         {
           "outcome": "50+ bps increase",
@@ -2476,7 +2476,7 @@
         },
         {
           "outcome": "25 bps decrease",
-          "yes": 0.0015
+          "yes": 0.002
         }
       ]
     },
@@ -2487,7 +2487,7 @@
       "top": [
         {
           "outcome": "0 (0 bps)",
-          "yes": 0.9895
+          "yes": 0.99
         },
         {
           "outcome": "1 (25 bps)",
@@ -2510,7 +2510,7 @@
       "top": [
         {
           "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.02
+          "yes": 0.0195
         }
       ]
     },
@@ -2544,7 +2544,7 @@
       "top": [
         {
           "outcome": "1M+",
-          "yes": 0.002
+          "yes": 0.005
         }
       ]
     },
@@ -2595,15 +2595,15 @@
       "top": [
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.38
+          "yes": 0.37
         },
         {
           "outcome": "Below $35,000",
-          "yes": 0.22
+          "yes": 0.2
         },
         {
           "outcome": "Below $30,000",
-          "yes": 0.12
+          "yes": 0.09
         },
         {
           "outcome": "Below $25,000",
@@ -2624,11 +2624,11 @@
       "top": [
         {
           "outcome": "Hike 25bps",
-          "yes": 0.98
+          "yes": 0.97
         },
         {
           "outcome": "Fed maintains rate",
-          "yes": 0.02
+          "yes": 0.03
         },
         {
           "outcome": "Hike >25bps",
