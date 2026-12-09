@@ -15,19 +15,19 @@
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
    "from": 0.0545,
-   "to": 0.363,
-   "change_pts": 30.9,
+   "to": 0.36,
+   "change_pts": 30.6,
    "from_date": "2026-12-02",
    "news": {
-    "headline": "Bitcoin Drops on NSA Encryption Warning - WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
-    "published": "Wed, 09 Dec 2026 00:04:30 GMT",
-    "publisher": "WSJ",
+    "headline": "Bitcoin’s Price Has Been Dropping. Here’s How Many Americans Actually Own Crypto - Investopedia",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEl4cDlKSVNlYnA1SE1JYmYyaHhsVTFfcXRUVXNTcUJiYkVNcHdtZF9FZkJFWmpVMzM5RVktUDJMUjVTZG1EUTdGOHBBU0J0SHl1c3lDWnl4MG56X0lJZHQ2anZzNG54eVRvRlFtT3hlVDVlcUR0dVFDeW1zOGtoZE9jZmZPUWR6UXBSQkVYaVZsaHFkSVhVcnpmZEVGLUJJbjVlVUs5TnB3bV9RalBsSjFmcThNcV9MU1JtMmhR?oc=5",
+    "published": "Tue, 08 Dec 2026 19:08:30 GMT",
+    "publisher": "Investopedia",
     "via": "Google News RSS"
    }
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "window": "7d",
    "source": "kalshi",
    "group": "BTC",
@@ -35,15 +35,15 @@
    "outcome": "Below $40,000.00",
    "question": null,
    "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.07,
-   "to": 0.39,
-   "change_pts": 32.0,
-   "from_date": "2026-12-01",
+   "from": 0.05,
+   "to": 0.35,
+   "change_pts": 30.0,
+   "from_date": "2026-12-02",
    "news": {
-    "headline": "Bitcoin Drops on NSA Encryption Warning - WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
-    "published": "Wed, 09 Dec 2026 00:04:30 GMT",
-    "publisher": "WSJ",
+    "headline": "Bitcoin’s Price Has Been Dropping. Here’s How Many Americans Actually Own Crypto - Investopedia",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEl4cDlKSVNlYnA1SE1JYmYyaHhsVTFfcXRUVXNTcUJiYkVNcHdtZF9FZkJFWmpVMzM5RVktUDJMUjVTZG1EUTdGOHBBU0J0SHl1c3lDWnl4MG56X0lJZHQ2anZzNG54eVRvRlFtT3hlVDVlcUR0dVFDeW1zOGtoZE9jZmZPUWR6UXBSQkVYaVZsaHFkSVhVcnpmZEVGLUJJbjVlVUs5TnB3bV9RalBsSjFmcThNcV9MU1JtMmhR?oc=5",
+    "published": "Tue, 08 Dec 2026 19:08:30 GMT",
+    "publisher": "Investopedia",
     "via": "Google News RSS"
    }
   },
@@ -61,10 +61,10 @@
    "change_pts": -14.8,
    "from_date": "2026-12-07",
    "news": {
-    "headline": "Bitcoin Drops on NSA Encryption Warning - WSJ",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
-    "published": "Wed, 09 Dec 2026 00:04:30 GMT",
-    "publisher": "WSJ",
+    "headline": "Bitcoin’s Price Has Been Dropping. Here’s How Many Americans Actually Own Crypto - Investopedia",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEl4cDlKSVNlYnA1SE1JYmYyaHhsVTFfcXRUVXNTcUJiYkVNcHdtZF9FZkJFWmpVMzM5RVktUDJMUjVTZG1EUTdGOHBBU0J0SHl1c3lDWnl4MG56X0lJZHQ2anZzNG54eVRvRlFtT3hlVDVlcUR0dVFDeW1zOGtoZE9jZmZPUWR6UXBSQkVYaVZsaHFkSVhVcnpmZEVGLUJJbjVlVUs5TnB3bV9RalBsSjFmcThNcV9MU1JtMmhR?oc=5",
+    "published": "Tue, 08 Dec 2026 19:08:30 GMT",
+    "publisher": "Investopedia",
     "via": "Google News RSS"
    }
   },
@@ -145,10 +145,10 @@
    "change_pts": 10.0,
    "from_date": "2026-12-04",
    "news": {
-    "headline": "Bitcoin Slips to $46,000 as Clarity Act Hangs [2026] - shattered.io",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0FxcUlMeHp3V3gxc3NWVklPZnN1NjNKVkJkMEtMd0NJd09lQ3UtZXJOMzFTeEQySU5oUjJRR0UxUGhHX2pyenFWNTdPWm8taG1yZTNaSkJwZHk2eWN3TXoxTURpVmNhajVmYVk2TXoza2R3bW45eEtCQ0dzQnRJSFVmZGN1YWRFNi1OT1pGN2hMM0NlSkQ0?oc=5",
-    "published": "Sun, 06 Dec 2026 05:34:53 GMT",
-    "publisher": "shattered.io",
+    "headline": "Clarity Act signed into law in 2026 Odds & Prediction Market Analysis - CryptoSlate",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1NWUENEeUoyMmdQUDFPc0Z3Q19wTlZwelhjWThzMjBqTkZSYU52ZmliY2pTdFE3dnVHekp2Q053b3dGMUstajJSRnN1aU1yWDRDLUNwanI5VEJLS2xLRkxFa29KYS1COHRBRDF0aWxyOW5oTGk0WE04Uk00VjdBSHFWQTNoZw?oc=5",
+    "published": "Sun, 06 Dec 2026 01:50:00 GMT",
+    "publisher": "CryptoSlate",
     "via": "Google News RSS"
    }
   },
@@ -203,7 +203,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.0095
+     "yes": 0.011
     }
    ]
   },
@@ -237,5 +237,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-09T04:49:14+00:00"
+ "generated_utc": "2026-12-09T09:37:34+00:00"
 }
