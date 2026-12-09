@@ -6,6 +6,27 @@
  },
  "jumps": [
   {
+   "date": "2026-12-09",
+   "window": "7d",
+   "source": "polymarket",
+   "group": "BTC",
+   "market": "BTC price targets hit in 2026",
+   "outcome": "↓ 40,000",
+   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+   "from": 0.0545,
+   "to": 0.363,
+   "change_pts": 30.9,
+   "from_date": "2026-12-02",
+   "news": {
+    "headline": "Bitcoin Drops on NSA Encryption Warning - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
+    "published": "Wed, 09 Dec 2026 00:04:30 GMT",
+    "publisher": "WSJ",
+    "via": "Google News RSS"
+   }
+  },
+  {
    "date": "2026-12-08",
    "window": "7d",
    "source": "kalshi",
@@ -19,31 +40,10 @@
    "change_pts": 32.0,
    "from_date": "2026-12-01",
    "news": {
-    "headline": "Bitcoin Rises While Ethereum, XRP Fall. What History Suggests Happens Next for Cryptos. - Barron's",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jTWw0QVNzY3gwYnV4U2hQel9QU09nRlgzTk13SDFnRUNrTWc5UGwyOERpM1Z2aFZPRi1RZVR1SGdfd2VTcTBNWlRpeFlBMVVBNGFIdXFtRUZpQThFTmw3Zy05MUZJaWV2YXNCRExVc2ZiSmdZT0l1c3dEY3JETHc?oc=5",
-    "published": "Tue, 08 Dec 2026 18:18:00 GMT",
-    "publisher": "Barron's",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "window": "7d",
-   "source": "polymarket",
-   "group": "BTC",
-   "market": "BTC price targets hit in 2026",
-   "outcome": "↓ 40,000",
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.071,
-   "to": 0.3695,
-   "change_pts": 29.8,
-   "from_date": "2026-12-01",
-   "news": {
-    "headline": "Bitcoin Rises While Ethereum, XRP Fall. What History Suggests Happens Next for Cryptos. - Barron's",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jTWw0QVNzY3gwYnV4U2hQel9QU09nRlgzTk13SDFnRUNrTWc5UGwyOERpM1Z2aFZPRi1RZVR1SGdfd2VTcTBNWlRpeFlBMVVBNGFIdXFtRUZpQThFTmw3Zy05MUZJaWV2YXNCRExVc2ZiSmdZT0l1c3dEY3JETHc?oc=5",
-    "published": "Tue, 08 Dec 2026 18:18:00 GMT",
-    "publisher": "Barron's",
+    "headline": "Bitcoin Drops on NSA Encryption Warning - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
+    "published": "Wed, 09 Dec 2026 00:04:30 GMT",
+    "publisher": "WSJ",
     "via": "Google News RSS"
    }
   },
@@ -57,14 +57,14 @@
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
    "from": 0.517,
-   "to": 0.3525,
-   "change_pts": -16.5,
+   "to": 0.3695,
+   "change_pts": -14.8,
    "from_date": "2026-12-07",
    "news": {
-    "headline": "Bitcoin Rises While Ethereum, XRP Fall. What History Suggests Happens Next for Cryptos. - Barron's",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jTWw0QVNzY3gwYnV4U2hQel9QU09nRlgzTk13SDFnRUNrTWc5UGwyOERpM1Z2aFZPRi1RZVR1SGdfd2VTcTBNWlRpeFlBMVVBNGFIdXFtRUZpQThFTmw3Zy05MUZJaWV2YXNCRExVc2ZiSmdZT0l1c3dEY3JETHc?oc=5",
-    "published": "Tue, 08 Dec 2026 18:18:00 GMT",
-    "publisher": "Barron's",
+    "headline": "Bitcoin Drops on NSA Encryption Warning - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5",
+    "published": "Wed, 09 Dec 2026 00:04:30 GMT",
+    "publisher": "WSJ",
     "via": "Google News RSS"
    }
   },
@@ -82,10 +82,10 @@
    "change_pts": -21.0,
    "from_date": "2026-12-06",
    "news": {
-    "headline": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHFGS01fUTZ1aDVoLWJKalF4eTlxTl93THNsVTctTnhGUm5NazdKTVRLX2I0WXIxTVJDNlBRTGxZLW1OaHVtSVlSN1EyZUlmUWNWaktsSkIwTk5oWHBCclBZeHNVM2xza3Vob1VYc1lGdFo1eDJMQUE1bC1CSUM5MWxleXl1UkhJN01yQmowelBaSkw0RVVmdDF1NXhPN0RKMDMwNEpTYw?oc=5",
-    "published": "Mon, 07 Dec 2026 13:05:53 GMT",
-    "publisher": "Yahoo Finance",
+    "headline": "Current price of Bitcoin for December 7, 2026 - Fortune",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KX2tJSEN3NnNOVkVzd3RBRjRSQVFzVGZudXRYV2dqNFFwMzVtOE1IWUloUkxGb0NnNHFCRy1jNHpBRGFkQnhmR3RuemdqYzZtNEotRC1qS0x3czdaZG5McVVobGVoUlk?oc=5",
+    "published": "Mon, 07 Dec 2026 13:30:00 GMT",
+    "publisher": "Fortune",
     "via": "Google News RSS"
    }
   },
@@ -103,10 +103,10 @@
    "change_pts": -20.6,
    "from_date": "2026-12-06",
    "news": {
-    "headline": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHFGS01fUTZ1aDVoLWJKalF4eTlxTl93THNsVTctTnhGUm5NazdKTVRLX2I0WXIxTVJDNlBRTGxZLW1OaHVtSVlSN1EyZUlmUWNWaktsSkIwTk5oWHBCclBZeHNVM2xza3Vob1VYc1lGdFo1eDJMQUE1bC1CSUM5MWxleXl1UkhJN01yQmowelBaSkw0RVVmdDF1NXhPN0RKMDMwNEpTYw?oc=5",
-    "published": "Mon, 07 Dec 2026 13:05:53 GMT",
-    "publisher": "Yahoo Finance",
+    "headline": "Current price of Bitcoin for December 7, 2026 - Fortune",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KX2tJSEN3NnNOVkVzd3RBRjRSQVFzVGZudXRYV2dqNFFwMzVtOE1IWUloUkxGb0NnNHFCRy1jNHpBRGFkQnhmR3RuemdqYzZtNEotRC1qS0x3czdaZG5McVVobGVoUlk?oc=5",
+    "published": "Mon, 07 Dec 2026 13:30:00 GMT",
+    "publisher": "Fortune",
     "via": "Google News RSS"
    }
   },
@@ -145,10 +145,10 @@
    "change_pts": 10.0,
    "from_date": "2026-12-04",
    "news": {
-    "headline": "Clarity Act signed into law in 2026 Odds & Prediction Market Analysis - CryptoSlate",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb1NWUENEeUoyMmdQUDFPc0Z3Q19wTlZwelhjWThzMjBqTkZSYU52ZmliY2pTdFE3dnVHekp2Q053b3dGMUstajJSRnN1aU1yWDRDLUNwanI5VEJLS2xLRkxFa29KYS1COHRBRDF0aWxyOW5oTGk0WE04Uk00VjdBSHFWQTNoZw?oc=5",
-    "published": "Sun, 06 Dec 2026 01:50:00 GMT",
-    "publisher": "CryptoSlate",
+    "headline": "Bitcoin Slips to $46,000 as Clarity Act Hangs [2026] - shattered.io",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN0FxcUlMeHp3V3gxc3NWVklPZnN1NjNKVkJkMEtMd0NJd09lQ3UtZXJOMzFTeEQySU5oUjJRR0UxUGhHX2pyenFWNTdPWm8taG1yZTNaSkJwZHk2eWN3TXoxTURpVmNhajVmYVk2TXoza2R3bW45eEtCQ0dzQnRJSFVmZGN1YWRFNi1OT1pGN2hMM0NlSkQ0?oc=5",
+    "published": "Sun, 06 Dec 2026 05:34:53 GMT",
+    "publisher": "shattered.io",
     "via": "Google News RSS"
    }
   },
@@ -166,10 +166,10 @@
    "change_pts": 17.0,
    "from_date": "2026-12-03",
    "news": {
-    "headline": "Current price of Bitcoin for December 4, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Fb3FIQXlyaFkxQzhhZVV0V1hValo2YjdCdWdwdV9yVnhyZ0VNb3dfaE44MF9LV2JFSXRXZWltbTdWNGFKY19rNlpNT0NlM0FpNk1IWmNLV3NhZVNMVDVjMWxoYWE0X2c?oc=5",
-    "published": "Fri, 04 Dec 2026 11:15:00 GMT",
-    "publisher": "Fortune",
+    "headline": "As bitcoin price falls, investors can get a tax break — but there are key things to know - CNBC",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRkVHLXpTQ1NBN05BbE44WXhDTi1hd2hxaXdCSnZlc1BORHNpeGN1MzQ5cXY5S255Uk5hMXBsdFhnWEtnM3VIT2Vnamh6OWR2b3FycnlKZDItckM4ODYxNXJEYzJCWVdMN1h2WkZGVlNKU2VQN2VFbG1jWUJKd9IBgwFBVV95cUxPV0g0eXBlT3RiTGE3OUJJMzFsQmRocnhZWi1RNEltRmF3Vk55c3V3Y0hYMWlCNFFuTU91aVVzcGVyT2IxRy12SWo2OENZNlVHOXE3ekVvcXNFcWtMS2RqMHprbnVvLVEtYnUyWElVWnlZcUhoeWc3NnhTdTNaeXd3bXNKaw?oc=5",
+    "published": "Fri, 04 Dec 2026 19:12:11 GMT",
+    "publisher": "CNBC",
     "via": "Google News RSS"
    }
   },
@@ -220,7 +220,7 @@
    "odds": [
     {
      "outcome": "Before Jan 1, 2027",
-     "yes": 0.011
+     "yes": 0.005
     }
    ]
   },
@@ -237,5 +237,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-08T20:08:25+00:00"
+ "generated_utc": "2026-12-09T04:49:14+00:00"
 }
