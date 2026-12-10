@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-10T11:21:20+00:00",
+  "generated_utc": "2026-12-10T12:59:09+00:00",
   "as_of": "2026-12-09",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1842,21 +1842,21 @@
   "latest_big_move": {
     "date": "2026-12-10",
     "asset": "BTC",
-    "change": -0.0438,
-    "close": 48212.9883,
+    "change": -0.0439,
+    "close": 48207.0508,
     "prev_close": 50420.1289,
     "threshold": 0.04,
-    "btc_change_same_day": -0.0438
+    "btc_change_same_day": -0.0439
   },
   "big_moves_last_30d": [
     {
       "date": "2026-12-10",
       "asset": "BTC",
-      "change": -0.0438,
-      "close": 48212.9883,
+      "change": -0.0439,
+      "close": 48207.0508,
       "prev_close": 50420.1289,
       "threshold": 0.04,
-      "btc_change_same_day": -0.0438
+      "btc_change_same_day": -0.0439
     },
     {
       "date": "2026-12-09",
@@ -2086,14 +2086,14 @@
       "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
       "from": 0.051,
-      "to": 0.3325,
-      "change_pts": 28.2,
+      "to": 0.3015,
+      "change_pts": 25.1,
       "from_date": "2026-12-03",
       "news": {
-        "headline": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
-        "published": "Thu, 10 Dec 2026 08:23:48 GMT",
-        "publisher": "StoneX",
+        "headline": "BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDU2WUpOaXA3bHRaLWhkdnk1dk1DcE1xcWg4SDV4SHFwSkxSbU0xX0JYSTUya1YtQzdVcFhlUTk3OGpIU212TEpIWGtpeHZFRFJCTmhxal9QTzZ4ek9Vd291aFRaLWl3STN0dEhNc1RoYXBzZjY1QWFRNjB0RjBUa0pFUDhEYWNCWXhESkxjd2R2VGhJWUFnSXBiWXBCSlJGZC1CRDBQYi1WSU1fWVE?oc=5",
+        "published": "Thu, 10 Dec 2026 10:55:03 GMT",
+        "publisher": "CoinDesk",
         "via": "Google News RSS"
       }
     },
@@ -2111,10 +2111,10 @@
       "change_pts": 23.0,
       "from_date": "2026-12-03",
       "news": {
-        "headline": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
-        "published": "Thu, 10 Dec 2026 08:23:48 GMT",
-        "publisher": "StoneX",
+        "headline": "BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDU2WUpOaXA3bHRaLWhkdnk1dk1DcE1xcWg4SDV4SHFwSkxSbU0xX0JYSTUya1YtQzdVcFhlUTk3OGpIU212TEpIWGtpeHZFRFJCTmhxal9QTzZ4ek9Vd291aFRaLWl3STN0dEhNc1RoYXBzZjY1QWFRNjB0RjBUa0pFUDhEYWNCWXhESkxjd2R2VGhJWUFnSXBiWXBCSlJGZC1CRDBQYi1WSU1fWVE?oc=5",
+        "published": "Thu, 10 Dec 2026 10:55:03 GMT",
+        "publisher": "CoinDesk",
         "via": "Google News RSS"
       }
     },
@@ -2132,10 +2132,10 @@
       "change_pts": -13.4,
       "from_date": "2026-12-09",
       "news": {
-        "headline": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
-        "published": "Thu, 10 Dec 2026 08:23:48 GMT",
-        "publisher": "StoneX",
+        "headline": "BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDU2WUpOaXA3bHRaLWhkdnk1dk1DcE1xcWg4SDV4SHFwSkxSbU0xX0JYSTUya1YtQzdVcFhlUTk3OGpIU212TEpIWGtpeHZFRFJCTmhxal9QTzZ4ek9Vd291aFRaLWl3STN0dEhNc1RoYXBzZjY1QWFRNjB0RjBUa0pFUDhEYWNCWXhESkxjd2R2VGhJWUFnSXBiWXBCSlJGZC1CRDBQYi1WSU1fWVE?oc=5",
+        "published": "Thu, 10 Dec 2026 10:55:03 GMT",
+        "publisher": "CoinDesk",
         "via": "Google News RSS"
       }
     },
@@ -2173,7 +2173,13 @@
       "to": 0.42,
       "change_pts": -21.0,
       "from_date": "2026-12-06",
-      "news": null
+      "news": {
+        "headline": "Current price of Bitcoin for December 7, 2026 - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KX2tJSEN3NnNOVkVzd3RBRjRSQVFzVGZudXRYV2dqNFFwMzVtOE1IWUloUkxGb0NnNHFCRy1jNHpBRGFkQnhmR3RuemdqYzZtNEotRC1qS0x3czdaZG5McVVobGVoUlk?oc=5",
+        "published": "Mon, 07 Dec 2026 13:30:00 GMT",
+        "publisher": "Fortune",
+        "via": "Google News RSS"
+      }
     },
     {
       "date": "2026-12-07",
@@ -2188,7 +2194,13 @@
       "to": 0.517,
       "change_pts": -20.6,
       "from_date": "2026-12-06",
-      "news": null
+      "news": {
+        "headline": "Current price of Bitcoin for December 7, 2026 - Fortune",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KX2tJSEN3NnNOVkVzd3RBRjRSQVFzVGZudXRYV2dqNFFwMzVtOE1IWUloUkxGb0NnNHFCRy1jNHpBRGFkQnhmR3RuemdqYzZtNEotRC1qS0x3czdaZG5McVVobGVoUlk?oc=5",
+        "published": "Mon, 07 Dec 2026 13:30:00 GMT",
+        "publisher": "Fortune",
+        "via": "Google News RSS"
+      }
     },
     {
       "date": "2026-12-05",
@@ -2325,19 +2337,19 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.328
+          "yes": 0.302
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.1315
+          "yes": 0.1255
         },
         {
           "outcome": "\u2193 30,000",
-          "yes": 0.0585
+          "yes": 0.053
         },
         {
           "outcome": "\u2193 25,000",
-          "yes": 0.0385
+          "yes": 0.0325
         }
       ]
     },
@@ -2360,7 +2372,7 @@
       "top": [
         {
           "outcome": "0 (0 bps)",
-          "yes": 0.9935
+          "yes": 0.9945
         },
         {
           "outcome": "1 (25 bps)",
@@ -2468,11 +2480,11 @@
       "top": [
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.31
+          "yes": 0.35
         },
         {
           "outcome": "Below $35,000",
-          "yes": 0.13
+          "yes": 0.15
         },
         {
           "outcome": "Below $30,000",
