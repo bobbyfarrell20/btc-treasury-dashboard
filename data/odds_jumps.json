@@ -6,7 +6,7 @@
  },
  "jumps": [
   {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "window": "7d",
    "source": "polymarket",
    "group": "BTC",
@@ -14,20 +14,20 @@
    "outcome": "↓ 40,000",
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.0545,
-   "to": 0.36,
-   "change_pts": 30.6,
-   "from_date": "2026-12-02",
+   "from": 0.051,
+   "to": 0.3325,
+   "change_pts": 28.2,
+   "from_date": "2026-12-03",
    "news": {
-    "headline": "Bitcoin Price Flirts With $50,000 Ahead Of Fed Decision - Bitcoin Magazine",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53d3N0T09TS0lwQVlMY1ZNelh6dDJMV2tYNXJBeWRzdnB0TnBkTVJmN2cyQm4yb2FWMXNDQXkzdjhLc001WXRtOFlDbVJoQ1plazJlaHA1OWI4WEhjbFVYLXdOeFhhdjNjeElhaW5OSEF2cy1oU0E?oc=5",
-    "published": "Wed, 09 Dec 2026 14:19:31 GMT",
-    "publisher": "Bitcoin Magazine",
+    "headline": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
+    "published": "Thu, 10 Dec 2026 08:23:48 GMT",
+    "publisher": "StoneX",
     "via": "Google News RSS"
    }
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "window": "7d",
    "source": "kalshi",
    "group": "BTC",
@@ -35,20 +35,20 @@
    "outcome": "Below $40,000.00",
    "question": null,
    "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.05,
-   "to": 0.35,
-   "change_pts": 30.0,
-   "from_date": "2026-12-02",
+   "from": 0.07,
+   "to": 0.3,
+   "change_pts": 23.0,
+   "from_date": "2026-12-03",
    "news": {
-    "headline": "Bitcoin Price Flirts With $50,000 Ahead Of Fed Decision - Bitcoin Magazine",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53d3N0T09TS0lwQVlMY1ZNelh6dDJMV2tYNXJBeWRzdnB0TnBkTVJmN2cyQm4yb2FWMXNDQXkzdjhLc001WXRtOFlDbVJoQ1plazJlaHA1OWI4WEhjbFVYLXdOeFhhdjNjeElhaW5OSEF2cy1oU0E?oc=5",
-    "published": "Wed, 09 Dec 2026 14:19:31 GMT",
-    "publisher": "Bitcoin Magazine",
+    "headline": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
+    "published": "Thu, 10 Dec 2026 08:23:48 GMT",
+    "publisher": "StoneX",
     "via": "Google News RSS"
    }
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "window": "24h",
    "source": "polymarket",
    "group": "BTC",
@@ -56,15 +56,15 @@
    "outcome": "↓ 40,000",
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.3695,
-   "to": 0.2285,
-   "change_pts": -14.1,
-   "from_date": "2026-12-08",
+   "from": 0.36,
+   "to": 0.2255,
+   "change_pts": -13.4,
+   "from_date": "2026-12-09",
    "news": {
-    "headline": "Bitcoin Price Flirts With $50,000 Ahead Of Fed Decision - Bitcoin Magazine",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53d3N0T09TS0lwQVlMY1ZNelh6dDJMV2tYNXJBeWRzdnB0TnBkTVJmN2cyQm4yb2FWMXNDQXkzdjhLc001WXRtOFlDbVJoQ1plazJlaHA1OWI4WEhjbFVYLXdOeFhhdjNjeElhaW5OSEF2cy1oU0E?oc=5",
-    "published": "Wed, 09 Dec 2026 14:19:31 GMT",
-    "publisher": "Bitcoin Magazine",
+    "headline": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - StoneX",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
+    "published": "Thu, 10 Dec 2026 08:23:48 GMT",
+    "publisher": "StoneX",
     "via": "Google News RSS"
    }
   },
@@ -102,13 +102,7 @@
    "to": 0.42,
    "change_pts": -21.0,
    "from_date": "2026-12-06",
-   "news": {
-    "headline": "Current price of Bitcoin for December 7, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KX2tJSEN3NnNOVkVzd3RBRjRSQVFzVGZudXRYV2dqNFFwMzVtOE1IWUloUkxGb0NnNHFCRy1jNHpBRGFkQnhmR3RuemdqYzZtNEotRC1qS0x3czdaZG5McVVobGVoUlk?oc=5",
-    "published": "Mon, 07 Dec 2026 13:30:00 GMT",
-    "publisher": "Fortune",
-    "via": "Google News RSS"
-   }
+   "news": null
   },
   {
    "date": "2026-12-07",
@@ -123,13 +117,7 @@
    "to": 0.517,
    "change_pts": -20.6,
    "from_date": "2026-12-06",
-   "news": {
-    "headline": "Current price of Bitcoin for December 7, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KX2tJSEN3NnNOVkVzd3RBRjRSQVFzVGZudXRYV2dqNFFwMzVtOE1IWUloUkxGb0NnNHFCRy1jNHpBRGFkQnhmR3RuemdqYzZtNEotRC1qS0x3czdaZG5McVVobGVoUlk?oc=5",
-    "published": "Mon, 07 Dec 2026 13:30:00 GMT",
-    "publisher": "Fortune",
-    "via": "Google News RSS"
-   }
+   "news": null
   },
   {
    "date": "2026-12-05",
@@ -224,7 +212,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.009
+     "yes": 0.007
     }
    ]
   },
@@ -258,5 +246,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-09T23:14:34+00:00"
+ "generated_utc": "2026-12-10T11:21:20+00:00"
 }
