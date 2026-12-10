@@ -15,8 +15,8 @@
    "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
    "from": 0.051,
-   "to": 0.3015,
-   "change_pts": 25.1,
+   "to": 0.3005,
+   "change_pts": 24.9,
    "from_date": "2026-12-03",
    "news": {
     "headline": "BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk",
@@ -82,10 +82,10 @@
    "change_pts": -14.8,
    "from_date": "2026-12-07",
    "news": {
-    "headline": "Bitcoin’s Price Has Been Dropping. Here’s How Many Americans Actually Own Crypto - Investopedia",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZEl4cDlKSVNlYnA1SE1JYmYyaHhsVTFfcXRUVXNTcUJiYkVNcHdtZF9FZkJFWmpVMzM5RVktUDJMUjVTZG1EUTdGOHBBU0J0SHl1c3lDWnl4MG56X0lJZHQ2anZzNG54eVRvRlFtT3hlVDVlcUR0dVFDeW1zOGtoZE9jZmZPUWR6UXBSQkVYaVZsaHFkSVhVcnpmZEVGLUJJbjVlVUs5TnB3bV9RalBsSjFmcThNcV9MU1JtMmhR?oc=5",
-    "published": "Tue, 08 Dec 2026 19:08:30 GMT",
-    "publisher": "Investopedia",
+    "headline": "Current price of Bitcoin for December 8, 2026 - Fortune",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ieF8tNWdYczFzX1FqcEk4b1IzNkdnZkFyb28xa1EwT29UVGJwa2JIMjFoM0dNNEd6UkpWcTZKR3htUE9wMmJOcWx5dEdVY3k4MFFDMG53WWs4cmwwNVJwWC1Cc29OazQ?oc=5",
+    "published": "Tue, 08 Dec 2026 13:45:00 GMT",
+    "publisher": "Fortune",
     "via": "Google News RSS"
    }
   },
@@ -187,10 +187,10 @@
    "change_pts": 17.0,
    "from_date": "2026-12-03",
    "news": {
-    "headline": "Current price of Bitcoin for December 4, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Fb3FIQXlyaFkxQzhhZVV0V1hValo2YjdCdWdwdV9yVnhyZ0VNb3dfaE44MF9LV2JFSXRXZWltbTdWNGFKY19rNlpNT0NlM0FpNk1IWmNLV3NhZVNMVDVjMWxoYWE0X2c?oc=5",
-    "published": "Fri, 04 Dec 2026 11:15:00 GMT",
-    "publisher": "Fortune",
+    "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption - CNBC",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMTTZweUVEMGVlUGdJd0JyRmxBbE01cF83VU55OGlwV0lxWkFwYWcxVFVuN0pCNFRXbVZrR3dGV1dROTQycmtoNHg3Nk4tUXpvOWN2VTRaTXJHY2ZPVHFiUHNMLWl2MFZEbTg5cUhLUmliSFZaSkVuNjVn0gF_QVVfeXFMTmtrSXhlMjAyODZQdzFvbHJuNXM4WjVaRU1Qb2ZfcUotN0ZoU1dWcWRLMzU3XzdQT2Ewc2YzS0drUnBlb3dQQ1VJMlJvb1NGczN3R0Z3OGNNU01TcXNRamFPWkZKLVNvVnowa3NOc05EM2dkZGJwVnBaUDZXczdGbw?oc=5",
+    "published": "Fri, 04 Dec 2026 12:04:29 GMT",
+    "publisher": "CNBC",
     "via": "Google News RSS"
    }
   },
@@ -224,7 +224,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.007
+     "yes": 0.0065
     }
    ]
   },
@@ -258,5 +258,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-10T12:59:09+00:00"
+ "generated_utc": "2026-12-10T14:49:59+00:00"
 }
