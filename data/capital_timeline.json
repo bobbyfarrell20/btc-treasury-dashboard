@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T04:37:53+00:00",
+ "generated_utc": "2026-12-11T13:39:53+00:00",
  "version": 1,
  "MSTR": {
   "basic_shares": [
@@ -1498,7 +1498,7 @@
    ]
   },
   "strategy_kpi_latest": {
-   "fetched_utc": "2026-12-11T04:37:54+00:00",
+   "fetched_utc": "2026-12-11T13:39:54+00:00",
    "timestamp_utc": "2026-12-10T21:00:00",
    "market_cap_m": 27937.0,
    "ev_m": 42081.0,
