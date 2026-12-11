@@ -8,27 +8,6 @@
   {
    "date": "2026-12-10",
    "window": "7d",
-   "source": "polymarket",
-   "group": "BTC",
-   "market": "BTC price targets hit in 2026",
-   "outcome": "↓ 40,000",
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.051,
-   "to": 0.3005,
-   "change_pts": 24.9,
-   "from_date": "2026-12-03",
-   "news": {
-    "headline": "BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDU2WUpOaXA3bHRaLWhkdnk1dk1DcE1xcWg4SDV4SHFwSkxSbU0xX0JYSTUya1YtQzdVcFhlUTk3OGpIU212TEpIWGtpeHZFRFJCTmhxal9QTzZ4ek9Vd291aFRaLWl3STN0dEhNc1RoYXBzZjY1QWFRNjB0RjBUa0pFUDhEYWNCWXhESkxjd2R2VGhJWUFnSXBiWXBCSlJGZC1CRDBQYi1WSU1fWVE?oc=5",
-    "published": "Thu, 10 Dec 2026 10:55:03 GMT",
-    "publisher": "CoinDesk",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "window": "7d",
    "source": "kalshi",
    "group": "BTC",
    "market": "How low will BTC get in 2026",
@@ -39,55 +18,7 @@
    "to": 0.3,
    "change_pts": 23.0,
    "from_date": "2026-12-03",
-   "news": {
-    "headline": "BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDU2WUpOaXA3bHRaLWhkdnk1dk1DcE1xcWg4SDV4SHFwSkxSbU0xX0JYSTUya1YtQzdVcFhlUTk3OGpIU212TEpIWGtpeHZFRFJCTmhxal9QTzZ4ek9Vd291aFRaLWl3STN0dEhNc1RoYXBzZjY1QWFRNjB0RjBUa0pFUDhEYWNCWXhESkxjd2R2VGhJWUFnSXBiWXBCSlJGZC1CRDBQYi1WSU1fWVE?oc=5",
-    "published": "Thu, 10 Dec 2026 10:55:03 GMT",
-    "publisher": "CoinDesk",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-12-10",
-   "window": "24h",
-   "source": "polymarket",
-   "group": "BTC",
-   "market": "BTC price targets hit in 2026",
-   "outcome": "↓ 40,000",
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.36,
-   "to": 0.2255,
-   "change_pts": -13.4,
-   "from_date": "2026-12-09",
-   "news": {
-    "headline": "BTC news: Prices drop to $48K ahead of U.S. inflation report - CoinDesk",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUDU2WUpOaXA3bHRaLWhkdnk1dk1DcE1xcWg4SDV4SHFwSkxSbU0xX0JYSTUya1YtQzdVcFhlUTk3OGpIU212TEpIWGtpeHZFRFJCTmhxal9QTzZ4ek9Vd291aFRaLWl3STN0dEhNc1RoYXBzZjY1QWFRNjB0RjBUa0pFUDhEYWNCWXhESkxjd2R2VGhJWUFnSXBiWXBCSlJGZC1CRDBQYi1WSU1fWVE?oc=5",
-    "published": "Thu, 10 Dec 2026 10:55:03 GMT",
-    "publisher": "CoinDesk",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-12-08",
-   "window": "24h",
-   "source": "polymarket",
-   "group": "BTC",
-   "market": "BTC price targets hit in 2026",
-   "outcome": "↓ 40,000",
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.517,
-   "to": 0.3695,
-   "change_pts": -14.8,
-   "from_date": "2026-12-07",
-   "news": {
-    "headline": "Current price of Bitcoin for December 8, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ieF8tNWdYczFzX1FqcEk4b1IzNkdnZkFyb28xa1EwT29UVGJwa2JIMjFoM0dNNEd6UkpWcTZKR3htUE9wMmJOcWx5dEdVY3k4MFFDMG53WWs4cmwwNVJwWC1Cc29OazQ?oc=5",
-    "published": "Tue, 08 Dec 2026 13:45:00 GMT",
-    "publisher": "Fortune",
-    "via": "Google News RSS"
-   }
+   "news": null
   },
   {
    "date": "2026-12-07",
@@ -101,27 +32,6 @@
    "from": 0.63,
    "to": 0.42,
    "change_pts": -21.0,
-   "from_date": "2026-12-06",
-   "news": {
-    "headline": "Current price of Bitcoin for December 7, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KX2tJSEN3NnNOVkVzd3RBRjRSQVFzVGZudXRYV2dqNFFwMzVtOE1IWUloUkxGb0NnNHFCRy1jNHpBRGFkQnhmR3RuemdqYzZtNEotRC1qS0x3czdaZG5McVVobGVoUlk?oc=5",
-    "published": "Mon, 07 Dec 2026 13:30:00 GMT",
-    "publisher": "Fortune",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-12-07",
-   "window": "24h",
-   "source": "polymarket",
-   "group": "BTC",
-   "market": "BTC price targets hit in 2026",
-   "outcome": "↓ 40,000",
-   "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-   "from": 0.723,
-   "to": 0.517,
-   "change_pts": -20.6,
    "from_date": "2026-12-06",
    "news": {
     "headline": "Current price of Bitcoin for December 7, 2026 - Fortune",
@@ -241,7 +151,7 @@
    "odds": [
     {
      "outcome": "Before Jan 1, 2027",
-     "yes": 0.005
+     "yes": 0.011
     }
    ]
   },
@@ -258,5 +168,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-10T14:49:59+00:00"
+ "generated_utc": "2026-12-11T04:40:13+00:00"
 }
