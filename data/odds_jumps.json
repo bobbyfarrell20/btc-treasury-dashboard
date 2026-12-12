@@ -19,9 +19,9 @@
    "change_pts": 15.0,
    "from_date": "2026-12-04",
    "news": {
-    "headline": "BTC price news: Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks - CoinDesk",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWC1DWGhaNjB6ZDRTZ0ZNMVpWRWYyZ3VYVjVsTTJhRmZYYmNTcFpMUmxhNlc2LWRTTUIyTEVKZFExcno2bDlKTnR2RTM0Mmc4bTdMc1U2QnNnREx1VGpVZ3E2TGZUOGd4OEt5TGlVbWRHZVNBTi1vblpGY1ZZdlVTNnhnVXBuZDVKMEp0RDVxeU5hNXF6R29HSGFCTUZ2TzJKbWdzcWN5eTVaMmVLZzIwbl81MDMtOVE?oc=5",
-    "published": "Fri, 11 Dec 2026 05:50:37 GMT",
+    "headline": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse - CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON215M2FXSVY3bVcydHNPVHV6YlNMNVJUT3NuSG5MTHF3NTZFeGduYlRQX0RSNzJQMnVCYmhGNlFNYnc0OU5HT3hxTks1UURFbU9Xa2R4ZWE4cUg3d2tpWlFhY0JadmI0NXE5QTcyTXFsMjBHd2tuMjlVU1RRSjh4cU1RYnBodmZhSE5BcHgxNDRMSkVOZWE1YWRRVy1DTHpjeDZ0YUF4TFhkQThQWC1GUWVhN1RPTXg0LWJmaDJOb3c?oc=5",
+    "published": "Fri, 11 Dec 2026 12:15:38 GMT",
     "publisher": "CoinDesk",
     "via": "Google News RSS"
    }
@@ -88,48 +88,6 @@
     "publisher": "CryptoSlate",
     "via": "Google News RSS"
    }
-  },
-  {
-   "date": "2026-12-04",
-   "window": "24h",
-   "source": "kalshi",
-   "group": "BTC",
-   "market": "How low will BTC get in 2026",
-   "outcome": "Below $40,000.00",
-   "question": null,
-   "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.07,
-   "to": 0.24,
-   "change_pts": 17.0,
-   "from_date": "2026-12-03",
-   "news": {
-    "headline": "Current price of Bitcoin for December 3, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWWGNKbW5rR1dLUklLV3l3VVZRVTMxeXNQM0owWk13d2dCSXdCVUlKSWh4QnREWnNmTVdlUF9ZNWdXOFJvdFVoMVJlNE94ZG1rWWpFeHVndDMzdVg2VkhtNXhrMWtqSU0?oc=5",
-    "published": "Thu, 03 Dec 2026 12:00:00 GMT",
-    "publisher": "Fortune",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-12-04",
-   "window": "24h",
-   "source": "kalshi",
-   "group": "Congress",
-   "market": "Will the CLARITY Act become law (by date)",
-   "outcome": "Before Jan 1, 2028",
-   "question": null,
-   "url": "https://kalshi.com/markets/kxcryptostructure",
-   "from": 0.19,
-   "to": 0.08,
-   "change_pts": -11.0,
-   "from_date": "2026-12-03",
-   "news": {
-    "headline": "Who would the CLARITY Act treat as a crypto money transmitter? - Crypto News",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbVRKYVdldm9KdzN4SXlncGlRNWUydlpRTWpMdlV6U21PM1dxWTFiY1VhWW9sVldQTkRJWXVEdERydVZ3a1kzcWxMRmpJR2xrcFc4TXpqYUY0N1pXTDFXUEpTR0ZESjlrR0dfWjhYaWpEdXYxSXBkVVF6a2I1WXlUZ0hRVFAxU01vLXc?oc=5",
-    "published": "Fri, 04 Dec 2026 10:44:54 GMT",
-    "publisher": "Crypto News",
-    "via": "Google News RSS"
-   }
   }
  ],
  "summary": [
@@ -140,7 +98,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.0065
+     "yes": 0.004
     }
    ]
   },
@@ -157,7 +115,7 @@
    "odds": [
     {
      "outcome": "Before Jan 1, 2027",
-     "yes": 0.013
+     "yes": 0.017
     }
    ]
   },
@@ -174,5 +132,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-11T14:53:56+00:00"
+ "generated_utc": "2026-12-12T01:20:42+00:00"
 }
