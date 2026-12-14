@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-13T05:38:49+00:00",
+  "generated_utc": "2026-12-14T05:02:22+00:00",
   "as_of": "2026-12-11",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -2009,15 +2009,6 @@
       "prev_close": 68249.2734,
       "threshold": 0.04,
       "btc_change_same_day": -0.0604
-    },
-    {
-      "date": "2026-11-13",
-      "asset": "BTC",
-      "change": -0.0434,
-      "close": 68249.2734,
-      "prev_close": 71342.9688,
-      "threshold": 0.04,
-      "btc_change_same_day": -0.0434
     }
   ],
   "upcoming_events_7d": [],
@@ -2035,13 +2026,7 @@
       "to": 0.26,
       "change_pts": -37.0,
       "from_date": "2026-12-06",
-      "news": {
-        "headline": "BTC price range on Dec 13, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmxLN2kxRXl0dS1oS3JQVW5YUVN5aVFPUHE3M3A0TVdUdzdZcWtrZVlpenpzSmlnZ3JhakJSN3l2SWlRaGJBTGtfX0VIV3d4UmM2YUFkYWZFNnhRYnJGNXNTVnFhX0hpTG1HOWJyMTF1MHNCRXhPYTRiSVdndEREOTlfalVNQ19GRmluRzR6cGpwSWR4dHlhb3IyWDFTWWVDMVJqZk9iSnFEdkZxLVpnY2k5RTc0UQ?oc=5",
-        "published": "Sun, 13 Dec 2026 05:07:48 GMT",
-        "publisher": "Robinhood",
-        "via": "Google News RSS"
-      }
+      "news": null
     },
     {
       "date": "2026-12-07",
@@ -2073,7 +2058,7 @@
       "odds": [
         {
           "outcome": "\u2191 100,000",
-          "yes": 0.004
+          "yes": 0.0035
         }
       ]
     },
@@ -2090,7 +2075,7 @@
       "odds": [
         {
           "outcome": "Before Jan 1, 2027",
-          "yes": 0.004
+          "yes": 0.009
         }
       ]
     },
@@ -2115,19 +2100,19 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.2275
+          "yes": 0.2675
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.0845
+          "yes": 0.0985
         },
         {
           "outcome": "\u2193 30,000",
-          "yes": 0.037
+          "yes": 0.0475
         },
         {
           "outcome": "\u2193 25,000",
-          "yes": 0.0185
+          "yes": 0.023
         }
       ]
     },
@@ -2158,11 +2143,11 @@
         },
         {
           "outcome": "2 (50 bps)",
-          "yes": 0.0015
+          "yes": 0.001
         },
         {
           "outcome": "3 (75 bps)",
-          "yes": 0.0015
+          "yes": 0.001
         }
       ]
     },
@@ -2173,7 +2158,7 @@
       "top": [
         {
           "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.0065
+          "yes": 0.0055
         }
       ]
     },
@@ -2184,7 +2169,7 @@
       "top": [
         {
           "outcome": "Crypto Market Structure legislation becomes law in 2026?",
-          "yes": 0.01
+          "yes": 0.011
         }
       ]
     },
@@ -2258,7 +2243,7 @@
       "top": [
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.23
+          "yes": 0.28
         },
         {
           "outcome": "Below $35,000",
@@ -2266,7 +2251,7 @@
         },
         {
           "outcome": "Below $30,000",
-          "yes": 0.05
+          "yes": 0.06
         },
         {
           "outcome": "Below $25,000",
@@ -2292,12 +2277,12 @@
       "url": "https://kalshi.com/markets/kxcryptostructure",
       "top": [
         {
-          "outcome": "Before Jan 1, 2028",
-          "yes": 0.19
+          "outcome": "Before Oct 1, 2027",
+          "yes": 0.15
         },
         {
-          "outcome": "Before Oct 1, 2027",
-          "yes": 0.14
+          "outcome": "Before Jan 1, 2028",
+          "yes": 0.12
         },
         {
           "outcome": "Before Jul 1, 2027",

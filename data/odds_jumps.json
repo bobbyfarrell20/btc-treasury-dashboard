@@ -18,13 +18,7 @@
    "to": 0.26,
    "change_pts": -37.0,
    "from_date": "2026-12-06",
-   "news": {
-    "headline": "BTC price range on Dec 13, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmxLN2kxRXl0dS1oS3JQVW5YUVN5aVFPUHE3M3A0TVdUdzdZcWtrZVlpenpzSmlnZ3JhakJSN3l2SWlRaGJBTGtfX0VIV3d4UmM2YUFkYWZFNnhRYnJGNXNTVnFhX0hpTG1HOWJyMTF1MHNCRXhPYTRiSVdndEREOTlfalVNQ19GRmluRzR6cGpwSWR4dHlhb3IyWDFTWWVDMVJqZk9iSnFEdkZxLVpnY2k5RTc0UQ?oc=5",
-    "published": "Sun, 13 Dec 2026 05:07:48 GMT",
-    "publisher": "Robinhood",
-    "via": "Google News RSS"
-   }
+   "news": null
   },
   {
    "date": "2026-12-07",
@@ -56,7 +50,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.004
+     "yes": 0.0035
     }
    ]
   },
@@ -73,7 +67,7 @@
    "odds": [
     {
      "outcome": "Before Jan 1, 2027",
-     "yes": 0.004
+     "yes": 0.009
     }
    ]
   },
@@ -90,5 +84,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-13T05:38:49+00:00"
+ "generated_utc": "2026-12-14T05:02:22+00:00"
 }
