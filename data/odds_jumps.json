@@ -18,7 +18,13 @@
    "to": 0.26,
    "change_pts": -37.0,
    "from_date": "2026-12-06",
-   "news": null
+   "news": {
+    "headline": "5 key events that could trigger Bitcoin price volatility: Crypto week ahead - Crypto News",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kdWxYODNvZzdER0s3SnN0Nl85YlNxQnd6UU1EZHJIbFFyYy1tckdlb1RndXh4emt2UGJ5UEMzdjRrVHNqU1VXZVgydWdYMnRNdVRkY2VIWVllWUlEcnNRREs3Tk12WEdfRWQzb3Bmbl8?oc=5",
+    "published": "Mon, 14 Dec 2026 07:50:00 GMT",
+    "publisher": "Crypto News",
+    "via": "Google News RSS"
+   }
   },
   {
    "date": "2026-12-07",
@@ -50,7 +56,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.0035
+     "yes": 0.0045
     }
    ]
   },
@@ -67,7 +73,7 @@
    "odds": [
     {
      "outcome": "Before Jan 1, 2027",
-     "yes": 0.009
+     "yes": 0.001
     }
    ]
   },
@@ -84,5 +90,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-14T05:02:22+00:00"
+ "generated_utc": "2026-12-14T14:53:16+00:00"
 }
