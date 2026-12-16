@@ -5549,5 +5549,21 @@
 "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026079055/asst-20261215.htm",
 "v": 3,
 "parsed": {}
+},
+"0001193125-26-498519": {
+"filed": "2026-12-16",
+"url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/mstr-20261215.htm",
+"v": 3,
+"parsed": {}
+},
+"8k:0001193125-26-498519": {
+"v": 1,
+"filed": "2026-12-16",
+"url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/mstr-20261215.htm",
+"parsed": {
+"atm": [],
+"rep": [],
+"levels": {}
+}
 }
 }
