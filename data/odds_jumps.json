@@ -19,10 +19,10 @@
    "change_pts": 15.0,
    "from_date": "2026-12-14",
    "news": {
-    "headline": "Strategy’s Bitcoin floor price risks and what could trigger forced selling - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmdaWGlyaHlXSUUwVGlvYkZ4QmJGTG9Va2tQVkdqOXlHS0N3OTZBUm9FR0NYYWJmOXVzX0w4cnM1eGVvWVRUdGZlWENyaGFZMjZ0Sko3Ui1YQzRRRnRmSHIwSGFrOHhMUDJ1NEtmdnRleDB6ZGVYMnVfRlFFRjNNMzRQNl9pN1ZmVmdOYkRXTExScGxWLUdHVGRGZ1lQZGoz?oc=5",
-    "published": "Wed, 16 Dec 2026 05:05:00 GMT",
-    "publisher": "Yahoo Finance",
+    "headline": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd - The Washington Post",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlB6Vy02VzFrcmUzcHpTcFhaU2l3MVFCSENCUkVRblZCX0RGeURMOFZZcDFBeHh1T042bEluYXFhV0VDSlQxdjV3TjR5S25XVjFPU3lKMG9nXzdDWGVWYXZzVTktQkJ1al9Xb1hERGJJSTVSX0lDMUY2Wkk2cGlHbzZPQ1hyX1NPcHFMQlNkTTJhZGVXZUN5ZFNTZjFCMG1qdUlhcU9QWU56Z25CRmFOQ0RESlR2TmM5V2c?oc=5",
+    "published": "Wed, 16 Dec 2026 03:42:29 GMT",
+    "publisher": "The Washington Post",
     "via": "Google News RSS"
    }
   },
@@ -39,13 +39,7 @@
    "to": 0.26,
    "change_pts": -37.0,
    "from_date": "2026-12-06",
-   "news": {
-    "headline": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5",
-    "published": "Sun, 13 Dec 2026 07:41:00 GMT",
-    "publisher": "Yahoo Finance",
-    "via": "Google News RSS"
-   }
+   "news": null
   }
  ],
  "summary": [
@@ -56,7 +50,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.0025
+     "yes": 0.0035
     }
    ]
   },
@@ -90,5 +84,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-17T02:45:40+00:00"
+ "generated_utc": "2026-12-17T04:41:04+00:00"
 }
