@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-17T00:40:43+00:00",
+  "generated_utc": "2026-12-17T02:45:40+00:00",
   "as_of": "2026-12-16",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -298,7 +298,7 @@
         },
         {
           "t": 1797353400,
-          "c": 92.05
+          "c": 92.01
         },
         {
           "t": 1797353700,
@@ -2104,10 +2104,10 @@
       "change_pts": 15.0,
       "from_date": "2026-12-14",
       "news": {
-        "headline": "Opinion | Bitcoin\u2019s plunge shows why the \u2018digital Fort Knox\u2019 was always absurd - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlB6Vy02VzFrcmUzcHpTcFhaU2l3MVFCSENCUkVRblZCX0RGeURMOFZZcDFBeHh1T042bEluYXFhV0VDSlQxdjV3TjR5S25XVjFPU3lKMG9nXzdDWGVWYXZzVTktQkJ1al9Xb1hERGJJSTVSX0lDMUY2Wkk2cGlHbzZPQ1hyX1NPcHFMQlNkTTJhZGVXZUN5ZFNTZjFCMG1qdUlhcU9QWU56Z25CRmFOQ0RESlR2TmM5V2c?oc=5",
-        "published": "Wed, 16 Dec 2026 03:42:29 GMT",
-        "publisher": "The Washington Post",
+        "headline": "Strategy\u2019s Bitcoin floor price risks and what could trigger forced selling - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmdaWGlyaHlXSUUwVGlvYkZ4QmJGTG9Va2tQVkdqOXlHS0N3OTZBUm9FR0NYYWJmOXVzX0w4cnM1eGVvWVRUdGZlWENyaGFZMjZ0Sko3Ui1YQzRRRnRmSHIwSGFrOHhMUDJ1NEtmdnRleDB6ZGVYMnVfRlFFRjNNMzRQNl9pN1ZmVmdOYkRXTExScGxWLUdHVGRGZ1lQZGoz?oc=5",
+        "published": "Wed, 16 Dec 2026 05:05:00 GMT",
+        "publisher": "Yahoo Finance",
         "via": "Google News RSS"
       }
     },
@@ -2125,10 +2125,10 @@
       "change_pts": -37.0,
       "from_date": "2026-12-06",
       "news": {
-        "headline": "Prediction: What Could $2,000 in Bitcoin Be Worth by 2030? - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWlMQy1IQl9FMEM4Z2RhZ3ZWVXF5djBTZXZUelo0VkQyQ0NtVm12MV9OWC03S0tlaWFucFBtWk1xb2cxc1dubUJxRlozeXJyd1dUeDlHM2t3Sm9GdjhXWV9lQlVLTGVpUC1CQmlqX1o4TXVOckZNejlSVy1BbURBVWpnS2xIdzlJWFI1cER1bmxHOERyeENadXVPVy11YUpvdzcxd05RX0RtcmtwclNzR0YyMA?oc=5",
-        "published": "Sun, 13 Dec 2026 21:07:00 GMT",
-        "publisher": "24/7 Wall St.",
+        "headline": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5",
+        "published": "Sun, 13 Dec 2026 07:41:00 GMT",
+        "publisher": "Yahoo Finance",
         "via": "Google News RSS"
       }
     }
@@ -2183,19 +2183,19 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.465
+          "yes": 0.418
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.1705
+          "yes": 0.1365
         },
         {
           "outcome": "\u2193 30,000",
-          "yes": 0.062
+          "yes": 0.052
         },
         {
           "outcome": "\u2193 25,000",
-          "yes": 0.0305
+          "yes": 0.028
         }
       ]
     },
@@ -2326,15 +2326,15 @@
       "top": [
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.52
+          "yes": 0.41
         },
         {
           "outcome": "Below $35,000",
-          "yes": 0.2
+          "yes": 0.16
         },
         {
           "outcome": "Below $30,000",
-          "yes": 0.07
+          "yes": 0.06
         },
         {
           "outcome": "Below $25,000",
@@ -2361,7 +2361,7 @@
       "top": [
         {
           "outcome": "Before Jan 1, 2028",
-          "yes": 0.22
+          "yes": 0.21
         },
         {
           "outcome": "Before Oct 1, 2027",
