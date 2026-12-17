@@ -120,6 +120,7 @@ details.sec{margin-top:8px}details.sec>summary{font-size:13px;font-weight:600;co
 .extq .ch{font-weight:700}.extq .ch.pos{color:#3fb950}.extq .ch.neg{color:#f85149}
 [data-theme=light] .extq .ch.pos{color:#1a7f37}[data-theme=light] .extq .ch.neg{color:#cf222e}
 .tk .extq{font-size:10.5px;margin:2px 0 0;display:block}
+.extmn{font-size:11px;font-style:italic;margin-top:0}
 .fw .extq{margin-top:3px}
 .tb-ext{font-size:10.5px;color:var(--mut);font-weight:600;white-space:nowrap}
 .legend{text-align:center;font-size:12.5px;color:var(--mut);margin:2px 0 6px}
@@ -503,6 +504,10 @@ function extLine(t,opts){const x=extQuote(t);if(!x)return '';const o=opts||{};
   const tm=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).format(new Date(x.as_of));
   const ch=x.change_pct_vs_close,dp=o.dp??2;
   return `<div class="extq" title="${lab} $${fmt(x.price,dp)} vs regular close $${fmt(x.close,dp)} · ${tm} ET. Display only; mNAV and signals still use the official close.">${lab} $${fmt(x.price,dp)} <span class="ch ${cls(ch)}">(${spct(ch,1)})</span> <span class="note">${tm} ET</span></div>`}
+function extMnavLine(t){const x=extQuote(t);if(!x||x.mnav_est==null||(t!=='MSTR'&&t!=='ASST'))return '';
+  const lab=x.session==='pre'?'Pre-market':'After-hours';
+  const tip=lab+' mNAV estimate (incl. debt & preferreds): the official mNAV formula recomputed with the '+lab.toLowerCase()+' price $'+fmt(x.price)+' instead of the regular close $'+fmt(x.close)+', same shares, debt, preferreds and BTC. Display only: the official mNAV, zones, tiers and the call use the regular-session close.';
+  return '<div class="extq extmn" title="'+tip+'">'+lab+' mNAV ≈ '+fmt(x.mnav_est,3)+'× (est.)'+(x.mnav_official!=null?' <span class="note">vs '+fmt(x.mnav_official,3)+'× official</span>':'')+'</div>'}
 function chgN(k,n=10){const R=D.rows.filter(r=>r[k]!=null);if(R.length<=n)return null;return R[R.length-1][k]/R[R.length-1-n][k]-1}
 function diffN(k,n=10){const R=D.rows.filter(r=>r[k]!=null);if(R.length<=n)return null;return R[R.length-1][k]-R[R.length-1-n][k]}
 const BL=b=>({basic:'stock only',ev:'incl. debt & preferreds',diluted:'diluted equity'}[b]||b);
@@ -981,7 +986,7 @@ function renderValuation(){
     el.style.borderColor=(ZC[Ev.zone||x.zone]||'var(--line)')+'55';
     el.style.borderTop=`3px solid ${C[a]}`;
     el.innerHTML=`<h2 class="tkhead"><span class="tkbig" style="color:${C[a]}">${a}</span></h2>
-     ${extLine(a)}
+     ${extLine(a)}${extMnavLine(a)}
      <div class="vflags">${fc}${vl}</div>
      ${tierBox(a)}
      ${prim}${sec}

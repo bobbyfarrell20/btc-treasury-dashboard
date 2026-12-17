@@ -159,6 +159,37 @@ def fetch_ext_quotes():
             log("ext quote failed", t, e)
     return out
 
+def add_ext_mnav_estimates(ext, row):
+    """DISPLAY ONLY: estimated signal-basis mNAV at the extended-hours price.
+
+    Recomputes the official EV mNAV formula ((price x basic shares + debt + preferred - cash) / BTC NAV)
+    with the extended-hours stock price, keeping the same shares, debt/pref/cash and the same BTC close
+    the official mNAV used (only the stock price changes). Implemented as official mNAV plus the price
+    delta x shares / BTC NAV, which is algebraically identical and avoids rounding of the stored $M
+    components. Written only into dashboard.json -> ext; signals, zones, tiers and rows.csv never read it.
+    """
+    try:
+        btc = row.get("btc")
+        for A, a in (("MSTR", "mstr"), ("ASST", "asst")):
+            rec = (ext or {}).get(A)
+            if not rec or rec.get("session") not in ("pre", "post") or rec.get("price") is None:
+                continue
+            px, sh, bt, off = row.get(A), row.get(a + "_basic_shares"), row.get(a + "_btc"), row.get(a + "_mnav_ev")
+            if not (px and sh and bt and btc and off is not None):
+                continue
+            if CFG["mnav"].get("ev_share_basis", "basic") == "diluted" and row.get(a + "_shares"):
+                sh = row[a + "_shares"]
+            nav = bt * btc
+            rec["mnav_est"] = round(off + (float(rec["price"]) - float(px)) * sh / nav, 4)
+            rec["mnav_official"] = off
+            basic, bsh = row.get(a + "_mnav_basic"), row.get(a + "_basic_shares")
+            if basic is not None and bsh:
+                rec["mnav_basic_est"] = round(basic * float(rec["price"]) / float(px), 4)
+            rec["mnav_est_note"] = "display only; official mNAV, zones, tiers and call use the regular-session close"
+    except Exception as e:
+        log("ext mnav estimate skipped", e)
+    return ext
+
 # ---------------- EDGAR ----------------
 def edgar_docs(ticker, since, cache):
     cik = CIK[ticker]
@@ -999,7 +1030,7 @@ def main():
             "asst_events": a_ev, "mstr_holdings_edgar": edgar_h,
             "latest_btc_spot": {"date": max(btc), "price": btc[max(btc)]}, "big_moves": big, "signal_basis": BASIS, "basis_labels": BASIS_LABEL,
             "capital_residuals": cap["MSTR"]["residuals"], "strategy_kpi_latest": cap["MSTR"].get("strategy_kpi_latest"),
-            "sats": prices.get("SATS", {}), "ext": ext, "analytics": ana}
+            "sats": prices.get("SATS", {}), "ext": add_ext_mnav_estimates(ext, rows[-1] if rows else {}), "analytics": ana}
     (DATA / "dashboard.json").write_text(json.dumps(dash, separators=(",", ":")))
 
     # ---- SATS context (display only, never a trigger)
