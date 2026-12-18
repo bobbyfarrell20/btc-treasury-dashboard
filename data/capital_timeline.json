@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-18T03:54:57+00:00",
+ "generated_utc": "2026-12-18T14:47:59+00:00",
  "version": 1,
  "MSTR": {
   "basic_shares": [
@@ -520,8 +520,8 @@
     false
    ],
    [
-    "2026-12-17",
-    439829932.0,
+    "2026-12-18",
+    439831013.0,
     "https://api.strategy.com/btc/kpiData",
     false
    ]
@@ -618,7 +618,7 @@
     false
    ],
    [
-    "2026-12-17",
+    "2026-12-18",
     6714.0,
     "https://api.strategy.com/btc/mstrKpiData",
     false
@@ -1052,8 +1052,8 @@
     false
    ],
    [
-    "2026-12-17",
-    107648460.0,
+    "2026-12-18",
+    107667624.0,
     "https://api.strategy.com/btc/kpiData",
     false
    ]
@@ -1066,7 +1066,7 @@
     false
    ],
    [
-    "2026-12-17",
+    "2026-12-18",
     7744380,
     "https://api.strategy.com/btc/kpiData",
     false
@@ -1296,7 +1296,7 @@
     false
    ],
    [
-    "2026-12-17",
+    "2026-12-18",
     4529.0,
     "https://api.strategy.com/btc/mstrKpiData",
     false
@@ -1382,10 +1382,10 @@
      "src": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm"
     },
     {
-     "date": "2026-12-17",
-     "anchor": 439829932,
+     "date": "2026-12-18",
+     "anchor": 439831013,
      "predicted_from_flows": 439771111.0,
-     "residual": 58821.0,
+     "residual": 59902.0,
      "src": "https://api.strategy.com/btc/kpiData"
     }
    ],
@@ -1468,7 +1468,7 @@
      "src": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/"
     },
     {
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "anchor": 6714.0,
      "predicted_from_flows": 6715.414,
      "residual": -1.414,
@@ -1498,16 +1498,16 @@
      "src": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000044/"
     },
     {
-     "date": "2026-12-17",
-     "anchor": 107648460,
+     "date": "2026-12-18",
+     "anchor": 107667624,
      "predicted_from_flows": 107661526.0,
-     "residual": -13066.0,
+     "residual": 6098.0,
      "src": "https://api.strategy.com/btc/kpiData"
     }
    ],
    "pref_stre_shares": [
     {
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "anchor": 7744380,
      "predicted_from_flows": 7750000,
      "residual": -5620,
@@ -1516,33 +1516,33 @@
    ]
   },
   "strategy_kpi_latest": {
-   "fetched_utc": "2026-12-18T03:54:58+00:00",
-   "timestamp_utc": "2026-12-17T21:00:00",
-   "market_cap_m": 25862.0,
-   "ev_m": 39648.0,
+   "fetched_utc": "2026-12-18T14:48:00+00:00",
+   "timestamp_utc": "2026-12-18T14:47:00",
+   "market_cap_m": 25330.0,
+   "ev_m": 39116.0,
    "debt_m": 6714.0,
    "pref_m": 11601.0,
-   "price": 58.8,
+   "price": 57.59,
    "per_ticker": {
     "MSTR": {
-     "shares": 439829932,
-     "price": 58.8
+     "shares": 439831013,
+     "price": 57.5903
     },
     "STRK": {
-     "shares": 14016028,
-     "price": 56.15
+     "shares": 14024823,
+     "price": 56.4
     },
     "STRF": {
-     "shares": 12836664,
-     "price": 92.08
+     "shares": 12844734,
+     "price": 92.1
     },
     "STRD": {
-     "shares": 14019696,
-     "price": 55.85
+     "shares": 14022497,
+     "price": 55.6249
     },
     "STRC": {
-     "shares": 66776072,
-     "price": 94.45
+     "shares": 66775570,
+     "price": 94.885
     },
     "STRE": {
      "shares": 7744380,
@@ -1550,7 +1550,7 @@
     }
    },
    "cash_m": 4529.0,
-   "date": "2026-12-17"
+   "date": "2026-12-18"
   },
   "pref_check": [
    {
