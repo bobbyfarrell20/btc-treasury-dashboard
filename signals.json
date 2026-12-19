@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-19T03:53:10+00:00",
+  "generated_utc": "2026-12-19T18:24:20+00:00",
   "as_of": "2026-12-18",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1496,20 +1496,20 @@
   "values": {
     "MSTR": 59.15,
     "ASST": 9.4,
-    "btc": 45702.7305,
+    "btc": 45702.8281,
     "mstr_mnav": 1.0203,
     "asst_mnav": 1.4129,
     "mnav_avg": 1.2166,
     "mnav_spread": 0.3926,
     "spread_z": 0.814,
     "ratio": 0.15892,
-    "mstr_mnav_basic": 0.667,
+    "mstr_mnav_basic": 0.6669,
     "asst_mnav_basic": 0.5985,
     "mstr_mnav_ev": 1.0203,
     "asst_mnav_ev": 1.4129,
     "mstr_mnav_diluted": 0.7117,
     "asst_mnav_diluted": 0.6111,
-    "mstr_ev_m": 39798.9,
+    "mstr_ev_m": 39798.3,
     "asst_ev_m": 2861.2,
     "btc_chg": 0.0076,
     "mstr_chg": -0.0815,
@@ -1544,7 +1544,7 @@
         "rule": "overheated = mNAV >= floor AND 1y percentile >= percentile_min; the zone label (VERY RICH = floor OR 90th pct) does not block buys"
       },
       "market_standard": {
-        "mnav": 0.667,
+        "mnav": 0.6669,
         "mnav_pct_1y": 0.075,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
@@ -1594,13 +1594,13 @@
       "diluted_equity_mnav": 0.7117,
       "price": 59.15,
       "btc_held": 853500.0,
-      "basic_shares": 439830938.0,
-      "debt_m": 6714.0,
-      "preferred_notional_m": 11597.9,
-      "cash_m": 4529.0,
-      "enterprise_value_m": 39798.9,
+      "basic_shares": 439771111.0,
+      "debt_m": 6715.4,
+      "preferred_notional_m": 11597.8,
+      "cash_m": 4527.4,
+      "enterprise_value_m": 39798.3,
       "btc_nav_m": 39007,
-      "btc_nav_per_basic_share": 88.69
+      "btc_nav_per_basic_share": 88.7
     },
     "ASST": {
       "signal_basis": "ev",
@@ -1711,15 +1711,15 @@
       "basic": {
         "basis": "basic",
         "lookback_trading_days": 252,
-        "mstr_mnav": 0.667,
+        "mstr_mnav": 0.6669,
         "asst_mnav": 0.5985,
-        "ratio_now": 0.8973,
+        "ratio_now": 0.8974,
         "ratio_mean_1y": 1.1229,
         "ratio_median_1y": 1.1462,
         "ratio_sd_1y": 0.2403,
-        "ratio_z": -0.939,
+        "ratio_z": -0.938,
         "ratio_pct_1y": 0.194,
-        "diff_now": -0.0685,
+        "diff_now": -0.0684,
         "diff_mean_1y": 0.0976,
         "diff_sd_1y": 0.2043,
         "diff_z": -0.813,
@@ -1961,6 +1961,27 @@
   "upcoming_events_7d": [],
   "odds_jumps": [
     {
+      "date": "2026-12-19",
+      "window": "24h",
+      "source": "kalshi",
+      "group": "BTC",
+      "market": "How low will BTC get in 2026",
+      "outcome": "Below $40,000.00",
+      "question": null,
+      "url": "https://kalshi.com/markets/kxbtcminy",
+      "from": 0.41,
+      "to": 0.24,
+      "change_pts": -17.0,
+      "from_date": "2026-12-18",
+      "news": {
+        "headline": "Bitcoin Price $47,255: 7% Saturday Jump in Extreme Fear - FinanceFeeds",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2pCWGdGb0hqRzZOcW9xZ2ZNcjNraXNaamR3dmJQQ0xCa2ZraEZMWTVYWEI4MUtCNlNDLWV5a3hCYW11TGRxZFdxWEY2UmJPNGtoYWdDbkVteGZrV2UzcHlYUjhoSVRpUWxWczV4SEVKTXVMTFlyaFhlMDdpRTJfWndDNVp5MG9fQ1VuUUFQQ3RRODBhZE82a0FQWWZRT3ZENG5JWl9KODBnYU0?oc=5",
+        "published": "Sat, 19 Dec 2026 13:20:11 GMT",
+        "publisher": "FinanceFeeds",
+        "via": "Google News RSS"
+      }
+    },
+    {
       "date": "2026-12-15",
       "window": "24h",
       "source": "kalshi",
@@ -1995,10 +2016,10 @@
       "change_pts": -37.0,
       "from_date": "2026-12-06",
       "news": {
-        "headline": "Prediction: What Could $2,000 in Bitcoin Be Worth by 2030? - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWlMQy1IQl9FMEM4Z2RhZ3ZWVXF5djBTZXZUelo0VkQyQ0NtVm12MV9OWC03S0tlaWFucFBtWk1xb2cxc1dubUJxRlozeXJyd1dUeDlHM2t3Sm9GdjhXWV9lQlVLTGVpUC1CQmlqX1o4TXVOckZNejlSVy1BbURBVWpnS2xIdzlJWFI1cER1bmxHOERyeENadXVPVy11YUpvdzcxd05RX0RtcmtwclNzR0YyMA?oc=5",
-        "published": "Sun, 13 Dec 2026 21:07:00 GMT",
-        "publisher": "24/7 Wall St.",
+        "headline": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy - The Block",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHJyNnJuMkozY1U3bjRja2g5YVUyYS1OQWhnMWdPX21GU3pzYkE4MXlBaF9rZDFQbHZYVm1vbUtkakQzcGNHcFV2UmF0X0hla3VCV084TFpQOG5HMjBwTW1LZFJsdkp2UWRhTGhNMG1feTFmYTBhdlc3WFBBTEYxRlpxQ3lKMWc2VEdKbDlXLVE?oc=5",
+        "published": "Mon, 14 Dec 2026 04:34:00 GMT",
+        "publisher": "The Block",
         "via": "Google News RSS"
       }
     }
@@ -2011,7 +2032,7 @@
       "odds": [
         {
           "outcome": "\u2191 100,000",
-          "yes": 0.0025
+          "yes": 0.0015
         }
       ]
     },
@@ -2053,19 +2074,19 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.237
+          "yes": 0.23
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.063
+          "yes": 0.0655
         },
         {
           "outcome": "\u2193 30,000",
-          "yes": 0.018
+          "yes": 0.0235
         },
         {
           "outcome": "\u2193 25,000",
-          "yes": 0.008
+          "yes": 0.0075
         }
       ]
     },
@@ -2088,18 +2109,18 @@
       "top": [
         {
           "outcome": "0 (0 bps)",
-          "yes": 0.9965
+          "yes": 0.997
         },
         {
           "outcome": "1 (25 bps)",
           "yes": 0.0015
         },
         {
-          "outcome": "11 (275 bps)",
-          "yes": 0.0005
+          "outcome": "2 (50 bps)",
+          "yes": 0.001
         },
         {
-          "outcome": "10 (250 bps)",
+          "outcome": "11 (275 bps)",
           "yes": 0.0005
         }
       ]
@@ -2111,7 +2132,7 @@
       "top": [
         {
           "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.0025
+          "yes": 0.0035
         }
       ]
     },
@@ -2145,7 +2166,7 @@
       "top": [
         {
           "outcome": "1M+",
-          "yes": 0.005
+          "yes": 0.0015
         }
       ]
     },
@@ -2196,18 +2217,18 @@
       "top": [
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.24
+          "yes": 0.18
         },
         {
           "outcome": "Below $35,000",
-          "yes": 0.09
-        },
-        {
-          "outcome": "Below $30,000",
-          "yes": 0.04
+          "yes": 0.07
         },
         {
           "outcome": "Below $25,000",
+          "yes": 0.03
+        },
+        {
+          "outcome": "Below $30,000",
           "yes": 0.02
         }
       ]
@@ -2231,7 +2252,7 @@
       "top": [
         {
           "outcome": "Before Jan 1, 2028",
-          "yes": 0.19
+          "yes": 0.17
         },
         {
           "outcome": "Before Oct 1, 2027",
@@ -2243,7 +2264,7 @@
         },
         {
           "outcome": "Before Apr 1, 2027",
-          "yes": 0.03
+          "yes": 0.01
         }
       ]
     },

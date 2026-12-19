@@ -6,6 +6,27 @@
  },
  "jumps": [
   {
+   "date": "2026-12-19",
+   "window": "24h",
+   "source": "kalshi",
+   "group": "BTC",
+   "market": "How low will BTC get in 2026",
+   "outcome": "Below $40,000.00",
+   "question": null,
+   "url": "https://kalshi.com/markets/kxbtcminy",
+   "from": 0.41,
+   "to": 0.24,
+   "change_pts": -17.0,
+   "from_date": "2026-12-18",
+   "news": {
+    "headline": "Bitcoin Price $47,255: 7% Saturday Jump in Extreme Fear - FinanceFeeds",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2pCWGdGb0hqRzZOcW9xZ2ZNcjNraXNaamR3dmJQQ0xCa2ZraEZMWTVYWEI4MUtCNlNDLWV5a3hCYW11TGRxZFdxWEY2UmJPNGtoYWdDbkVteGZrV2UzcHlYUjhoSVRpUWxWczV4SEVKTXVMTFlyaFhlMDdpRTJfWndDNVp5MG9fQ1VuUUFQQ3RRODBhZE82a0FQWWZRT3ZENG5JWl9KODBnYU0?oc=5",
+    "published": "Sat, 19 Dec 2026 13:20:11 GMT",
+    "publisher": "FinanceFeeds",
+    "via": "Google News RSS"
+   }
+  },
+  {
    "date": "2026-12-15",
    "window": "24h",
    "source": "kalshi",
@@ -40,10 +61,10 @@
    "change_pts": -37.0,
    "from_date": "2026-12-06",
    "news": {
-    "headline": "Prediction: What Could $2,000 in Bitcoin Be Worth by 2030? - 24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWlMQy1IQl9FMEM4Z2RhZ3ZWVXF5djBTZXZUelo0VkQyQ0NtVm12MV9OWC03S0tlaWFucFBtWk1xb2cxc1dubUJxRlozeXJyd1dUeDlHM2t3Sm9GdjhXWV9lQlVLTGVpUC1CQmlqX1o4TXVOckZNejlSVy1BbURBVWpnS2xIdzlJWFI1cER1bmxHOERyeENadXVPVy11YUpvdzcxd05RX0RtcmtwclNzR0YyMA?oc=5",
-    "published": "Sun, 13 Dec 2026 21:07:00 GMT",
-    "publisher": "24/7 Wall St.",
+    "headline": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy - The Block",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHJyNnJuMkozY1U3bjRja2g5YVUyYS1OQWhnMWdPX21GU3pzYkE4MXlBaF9rZDFQbHZYVm1vbUtkakQzcGNHcFV2UmF0X0hla3VCV084TFpQOG5HMjBwTW1LZFJsdkp2UWRhTGhNMG1feTFmYTBhdlc3WFBBTEYxRlpxQ3lKMWc2VEdKbDlXLVE?oc=5",
+    "published": "Mon, 14 Dec 2026 04:34:00 GMT",
+    "publisher": "The Block",
     "via": "Google News RSS"
    }
   }
@@ -56,7 +77,7 @@
    "odds": [
     {
      "outcome": "↑ 100,000",
-     "yes": 0.0025
+     "yes": 0.0015
     }
    ]
   },
@@ -90,5 +111,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-19T03:53:10+00:00"
+ "generated_utc": "2026-12-19T18:24:20+00:00"
 }
