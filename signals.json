@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-19T18:24:20+00:00",
+  "generated_utc": "2026-12-20T18:22:07+00:00",
   "as_of": "2026-12-18",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1974,10 +1974,10 @@
       "change_pts": -17.0,
       "from_date": "2026-12-18",
       "news": {
-        "headline": "Bitcoin Price $47,255: 7% Saturday Jump in Extreme Fear - FinanceFeeds",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2pCWGdGb0hqRzZOcW9xZ2ZNcjNraXNaamR3dmJQQ0xCa2ZraEZMWTVYWEI4MUtCNlNDLWV5a3hCYW11TGRxZFdxWEY2UmJPNGtoYWdDbkVteGZrV2UzcHlYUjhoSVRpUWxWczV4SEVKTXVMTFlyaFhlMDdpRTJfWndDNVp5MG9fQ1VuUUFQQ3RRODBhZE82a0FQWWZRT3ZENG5JWl9KODBnYU0?oc=5",
-        "published": "Sat, 19 Dec 2026 13:20:11 GMT",
-        "publisher": "FinanceFeeds",
+        "headline": "BTC price range on Dec 20, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3h4Uzl6Y1ZEYjgxdDJjOGdWeHhGT21ON2lIMU1hdW5QVkQ0UThBLUlXSXJFVlFtWlNkR2pZVE9HWGcyWDBWajR2YVRJQU1LendiZy1ZMWJWX2ZsaDU1M2s2NktPSzBySF9zRjNsSUFTYkFmN3hQZDRkNE5fYWRqNktlU1B6eXZjMmktRXI0S001dVIzTFNlWTBkRVY5ZXpIWmZvV3Z3MjMzbkU3V185NnhzekpQQQ?oc=5",
+        "published": "Sun, 20 Dec 2026 06:03:08 GMT",
+        "publisher": "Robinhood",
         "via": "Google News RSS"
       }
     },
@@ -2049,7 +2049,7 @@
       "odds": [
         {
           "outcome": "Before Jan 1, 2027",
-          "yes": 0.009
+          "yes": 0.003
         }
       ]
     },
@@ -2074,15 +2074,15 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.23
+          "yes": 0.218
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.0655
+          "yes": 0.0585
         },
         {
           "outcome": "\u2193 30,000",
-          "yes": 0.0235
+          "yes": 0.0205
         },
         {
           "outcome": "\u2193 25,000",
@@ -2109,7 +2109,7 @@
       "top": [
         {
           "outcome": "0 (0 bps)",
-          "yes": 0.997
+          "yes": 0.9965
         },
         {
           "outcome": "1 (25 bps)",
@@ -2132,7 +2132,7 @@
       "top": [
         {
           "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.0035
+          "yes": 0.0025
         }
       ]
     },
@@ -2143,7 +2143,7 @@
       "top": [
         {
           "outcome": "Crypto Market Structure legislation becomes law in 2026?",
-          "yes": 0.0025
+          "yes": 0.0035
         }
       ]
     },
@@ -2166,7 +2166,7 @@
       "top": [
         {
           "outcome": "1M+",
-          "yes": 0.0015
+          "yes": 0.002
         }
       ]
     },
@@ -2217,18 +2217,18 @@
       "top": [
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.18
+          "yes": 0.21
         },
         {
           "outcome": "Below $35,000",
-          "yes": 0.07
-        },
-        {
-          "outcome": "Below $25,000",
-          "yes": 0.03
+          "yes": 0.06
         },
         {
           "outcome": "Below $30,000",
+          "yes": 0.02
+        },
+        {
+          "outcome": "Below $25,000",
           "yes": 0.02
         }
       ]
@@ -2252,19 +2252,19 @@
       "top": [
         {
           "outcome": "Before Jan 1, 2028",
-          "yes": 0.17
+          "yes": 0.18
         },
         {
           "outcome": "Before Oct 1, 2027",
-          "yes": 0.14
+          "yes": 0.18
         },
         {
           "outcome": "Before Jul 1, 2027",
-          "yes": 0.09
+          "yes": 0.07
         },
         {
           "outcome": "Before Apr 1, 2027",
-          "yes": 0.01
+          "yes": 0.04
         }
       ]
     },
