@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-22T21:05:56+00:00",
+  "generated_utc": "2026-12-23T01:28:04+00:00",
   "as_of": "2026-12-22",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -30,7 +30,7 @@
     "also_valid": null,
     "lean": null,
     "notes": [],
-    "rotation_z": 1.04,
+    "rotation_z": 0.997,
     "per_asset": {
       "MSTR": {
         "preferred": "STRC",
@@ -42,8 +42,8 @@
         "buyback_held": false,
         "flywheel_state": "Stalled",
         "flywheel_effect": "STRC stalled \u2192 flywheel off for MSTR",
-        "mnav_ev": 1.0196,
-        "mnav_ev_pct": 0.143,
+        "mnav_ev": 0.9983,
+        "mnav_ev_pct": 0.06,
         "has_data": true
       },
       "ASST": {
@@ -56,8 +56,8 @@
         "buyback_held": false,
         "flywheel_state": "Stalled",
         "flywheel_effect": "SATA stalled \u2192 flywheel off for ASST",
-        "mnav_ev": 1.4635,
-        "mnav_ev_pct": 0.794,
+        "mnav_ev": 1.4329,
+        "mnav_ev_pct": 0.734,
         "has_data": true
       }
     }
@@ -85,7 +85,7 @@
       "last_below_trigger": null,
       "minutes_below_trigger_now": null,
       "method": "intraday_1m",
-      "vol_mult": 0.84,
+      "vol_mult": 0.87,
       "vol_partial_session": false,
       "share_vol_at_or_above_100": 0.0,
       "days_in_state": 153,
@@ -794,7 +794,7 @@
       "last_below_trigger": null,
       "minutes_below_trigger_now": null,
       "method": "intraday_1m",
-      "vol_mult": 0.51,
+      "vol_mult": 0.53,
       "vol_partial_session": false,
       "share_vol_at_or_above_100": 0.0,
       "days_in_state": 54,
@@ -1298,14 +1298,14 @@
         "peg_state": "SELL",
         "flywheel_code": "STALLED",
         "flywheel_state": "Stalled",
-        "mnav": 1.0196,
-        "mnav_pct_1y": 0.143,
+        "mnav": 0.9983,
+        "mnav_pct_1y": 0.06,
         "zone": "CHEAP",
         "low_fair": false,
         "cheap_or_low_fair": true,
         "flywheel_cheap": false,
         "very_low_mnav": true,
-        "very_low_reason": "1y percentile 14% <= 20%",
+        "very_low_reason": "mNAV incl. debt & preferreds 1.00x <= 1.0x; 1y percentile 6% <= 20%",
         "very_low_with_peg_near_or_on": false
       },
       "ASST": {
@@ -1313,8 +1313,8 @@
         "peg_state": "SELL",
         "flywheel_code": "STALLED",
         "flywheel_state": "Stalled",
-        "mnav": 1.4635,
-        "mnav_pct_1y": 0.794,
+        "mnav": 1.4329,
+        "mnav_pct_1y": 0.734,
         "zone": "OVERVALUED",
         "low_fair": false,
         "cheap_or_low_fair": false,
@@ -1355,11 +1355,11 @@
       "flywheel_code": "STALLED",
       "overheated_floor": 1.25,
       "action": "SELL",
-      "mnav": 1.0196,
-      "mnav_pct_1y": 0.143,
+      "mnav": 0.9983,
+      "mnav_pct_1y": 0.06,
       "overheated": false,
       "price_chg_dip_window": -0.0449,
-      "mnav_chg_dip_window": -0.0231
+      "mnav_chg_dip_window": -0.0435
     },
     "ASST": {
       "peg_state": "SELL",
@@ -1369,26 +1369,26 @@
       "flywheel_code": "STALLED",
       "overheated_floor": 1.3,
       "action": "SELL",
-      "mnav": 1.4635,
-      "mnav_pct_1y": 0.794,
+      "mnav": 1.4329,
+      "mnav_pct_1y": 0.734,
       "overheated": false,
       "price_chg_dip_window": 0.1043,
-      "mnav_chg_dip_window": 0.049
+      "mnav_chg_dip_window": 0.0271
     }
   },
   "both_overheated": false,
-  "rotation": "FAVOR_MSTR",
+  "rotation": "NEUTRAL",
   "dip": {
     "active": false,
     "target": null,
     "lookback_trading_days": 10,
     "trigger_btc_drop": 0.15,
-    "btc_change": -0.0069,
+    "btc_change": 0.0143,
     "cheapened_most": "MSTR",
     "mstr_price_change": -0.0449,
     "asst_price_change": 0.1043,
-    "mstr_mnav_change": -0.0231,
-    "asst_mnav_change": 0.049
+    "mstr_mnav_change": -0.0435,
+    "asst_mnav_change": 0.0271
   },
   "strc_buyback_support": true,
   "buyback_support": {
@@ -1496,28 +1496,28 @@
   "values": {
     "MSTR": 61.51,
     "ASST": 10.8,
-    "btc": 46969.6992,
-    "mstr_mnav": 1.0196,
-    "asst_mnav": 1.4635,
-    "mnav_avg": 1.2416,
-    "mnav_spread": 0.4439,
-    "spread_z": 1.04,
+    "btc": 47973.5117,
+    "mstr_mnav": 0.9983,
+    "asst_mnav": 1.4329,
+    "mnav_avg": 1.2156,
+    "mnav_spread": 0.4346,
+    "spread_z": 0.997,
     "ratio": 0.17558,
-    "mstr_mnav_basic": 0.6904,
-    "asst_mnav_basic": 0.6711,
-    "mstr_mnav_ev": 1.0196,
-    "asst_mnav_ev": 1.4635,
-    "mstr_mnav_diluted": 0.7356,
-    "asst_mnav_diluted": 0.6851,
-    "mstr_ev_m": 40946.4,
+    "mstr_mnav_basic": 0.676,
+    "asst_mnav_basic": 0.6571,
+    "mstr_mnav_ev": 0.9983,
+    "asst_mnav_ev": 1.4329,
+    "mstr_mnav_diluted": 0.7203,
+    "asst_mnav_diluted": 0.6708,
+    "mstr_ev_m": 40946.6,
     "asst_ev_m": 3048.6,
-    "btc_chg": -0.0069,
+    "btc_chg": 0.0143,
     "mstr_chg": -0.0449,
     "asst_chg": 0.1043,
-    "mstr_mnav_chg": -0.0231,
-    "asst_mnav_chg": 0.049,
-    "mstr_nav_ps": 83.61,
-    "asst_nav_ps": 15.76
+    "mstr_mnav_chg": -0.0435,
+    "asst_mnav_chg": 0.0271,
+    "mstr_nav_ps": 85.4,
+    "asst_nav_ps": 16.1
   },
   "zone_display_labels": {
     "CHEAP": "CHEAP",
@@ -1534,8 +1534,8 @@
         "overheated": false,
         "blocks_buys": false,
         "basis": "ev",
-        "mnav": 1.0196,
-        "mnav_pct_1y": 0.143,
+        "mnav": 0.9983,
+        "mnav_pct_1y": 0.06,
         "floor": 1.25,
         "percentile_min": 0.9,
         "above_floor": false,
@@ -1544,8 +1544,8 @@
         "rule": "overheated = mNAV >= floor AND 1y percentile >= percentile_min; the zone label (VERY RICH = floor OR 90th pct) does not block buys"
       },
       "market_standard": {
-        "mnav": 0.6904,
-        "mnav_pct_1y": 0.147,
+        "mnav": 0.676,
+        "mnav_pct_1y": 0.107,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
         "cutoffs": {
@@ -1568,8 +1568,8 @@
         }
       },
       "all_in_ev": {
-        "mnav": 1.0196,
-        "mnav_pct_1y": 0.143,
+        "mnav": 0.9983,
+        "mnav_pct_1y": 0.06,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
         "cutoffs": {
@@ -1591,16 +1591,16 @@
           "anticip_score": 0.0
         }
       },
-      "diluted_equity_mnav": 0.7356,
+      "diluted_equity_mnav": 0.7203,
       "price": 61.51,
       "btc_held": 855000.0,
       "basic_shares": 450772232.0,
       "debt_m": 6714.0,
-      "preferred_notional_m": 11243.4,
+      "preferred_notional_m": 11243.6,
       "cash_m": 4738.0,
-      "enterprise_value_m": 40946.4,
-      "btc_nav_m": 40159,
-      "btc_nav_per_basic_share": 89.09
+      "enterprise_value_m": 40946.6,
+      "btc_nav_m": 41017,
+      "btc_nav_per_basic_share": 90.99
     },
     "ASST": {
       "signal_basis": "ev",
@@ -1610,8 +1610,8 @@
         "overheated": false,
         "blocks_buys": false,
         "basis": "ev",
-        "mnav": 1.4635,
-        "mnav_pct_1y": 0.794,
+        "mnav": 1.4329,
+        "mnav_pct_1y": 0.734,
         "floor": 1.3,
         "percentile_min": 0.9,
         "above_floor": true,
@@ -1620,8 +1620,8 @@
         "rule": "overheated = mNAV >= floor AND 1y percentile >= percentile_min; the zone label (VERY RICH = floor OR 90th pct) does not block buys"
       },
       "market_standard": {
-        "mnav": 0.6711,
-        "mnav_pct_1y": 0.147,
+        "mnav": 0.6571,
+        "mnav_pct_1y": 0.139,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
         "cutoffs": {
@@ -1644,14 +1644,14 @@
         }
       },
       "all_in_ev": {
-        "mnav": 1.4635,
-        "mnav_pct_1y": 0.794,
+        "mnav": 1.4329,
+        "mnav_pct_1y": 0.734,
         "zone": "OVERVALUED",
         "zone_display": "VERY RICH",
         "cutoffs": {
           "p25": 1.2218,
           "median": 1.3207,
-          "p75": 1.4463,
+          "p75": 1.4415,
           "p90": 1.6047,
           "cheap_cap": 1.1,
           "cheap_cap_eff": 1.1083,
@@ -1667,7 +1667,7 @@
           "anticip_score": 0.1667
         }
       },
-      "diluted_equity_mnav": 0.6851,
+      "diluted_equity_mnav": 0.6708,
       "price": 10.8,
       "btc_held": 44350.0,
       "basic_shares": 129445329.0,
@@ -1675,54 +1675,54 @@
       "preferred_notional_m": 2120.8,
       "cash_m": 470.2,
       "enterprise_value_m": 3048.6,
-      "btc_nav_m": 2083,
-      "btc_nav_per_basic_share": 16.09
+      "btc_nav_m": 2128,
+      "btc_nav_per_basic_share": 16.44
     },
     "spread_z": {
-      "basic": -0.56,
-      "ev": 1.04
+      "basic": -0.558,
+      "ev": 0.997
     },
     "relative_verdict": {
-      "basic": "Neither is clearly cheaper vs its usual gap (spread z -0.56, within \u00b11); ASST has the lower mNAV today (0.67x vs 0.69x)",
-      "ev": "MSTR is cheaper than ASST right now (spread z +1.04: ASST's premium is unusually high vs MSTR's)"
+      "basic": "Neither is clearly cheaper vs its usual gap (spread z -0.56, within \u00b11); ASST has the lower mNAV today (0.66x vs 0.68x)",
+      "ev": "Neither is clearly cheaper vs its usual gap (spread z +1.00, within \u00b11); MSTR has the lower mNAV today (1.00x vs 1.43x)"
     },
     "relative_value": {
       "ev": {
         "basis": "ev",
         "lookback_trading_days": 252,
-        "mstr_mnav": 1.0196,
-        "asst_mnav": 1.4635,
-        "ratio_now": 1.4354,
+        "mstr_mnav": 0.9983,
+        "asst_mnav": 1.4329,
+        "ratio_now": 1.4353,
         "ratio_mean_1y": 1.2049,
         "ratio_median_1y": 1.2261,
         "ratio_sd_1y": 0.1989,
         "ratio_z": 1.158,
         "ratio_pct_1y": 0.913,
-        "diff_now": 0.4439,
+        "diff_now": 0.4346,
         "diff_mean_1y": 0.218,
         "diff_sd_1y": 0.2172,
-        "diff_z": 1.04,
-        "diff_pct_1y": 0.877,
-        "verdict": "MSTR_CHEAP",
-        "verdict_text": "MSTR cheap vs usual spread",
-        "cheaper_vs_usual": "MSTR",
+        "diff_z": 0.997,
+        "diff_pct_1y": 0.861,
+        "verdict": "NORMAL",
+        "verdict_text": "Spread normal",
+        "cheaper_vs_usual": null,
         "rule": "verdict from spread_z (ASST-MSTR mNAV difference vs trailing 252d mean/sd): <= -1.0 ASST cheap, >= 1.0 MSTR cheap; ratio stats are context only"
       },
       "basic": {
         "basis": "basic",
         "lookback_trading_days": 252,
-        "mstr_mnav": 0.6904,
-        "asst_mnav": 0.6711,
+        "mstr_mnav": 0.676,
+        "asst_mnav": 0.6571,
         "ratio_now": 0.972,
         "ratio_mean_1y": 1.1191,
         "ratio_median_1y": 1.1415,
         "ratio_sd_1y": 0.2395,
         "ratio_z": -0.614,
         "ratio_pct_1y": 0.254,
-        "diff_now": -0.0193,
+        "diff_now": -0.0189,
         "diff_mean_1y": 0.0946,
         "diff_sd_1y": 0.2035,
-        "diff_z": -0.56,
+        "diff_z": -0.558,
         "diff_pct_1y": 0.262,
         "verdict": "NORMAL",
         "verdict_text": "Spread normal",
@@ -1734,21 +1734,21 @@
   "latest_big_move": {
     "date": "2026-12-22",
     "asset": "BTC",
-    "change": 0.0441,
-    "close": 46969.6992,
+    "change": 0.0664,
+    "close": 47973.5117,
     "prev_close": 44984.3203,
     "threshold": 0.04,
-    "btc_change_same_day": 0.0441
+    "btc_change_same_day": 0.0664
   },
   "big_moves_last_30d": [
     {
       "date": "2026-12-22",
       "asset": "BTC",
-      "change": 0.0441,
-      "close": 46969.6992,
+      "change": 0.0664,
+      "close": 47973.5117,
       "prev_close": 44984.3203,
       "threshold": 0.04,
-      "btc_change_same_day": 0.0441
+      "btc_change_same_day": 0.0664
     },
     {
       "date": "2026-12-22",
@@ -1757,7 +1757,7 @@
       "close": 10.8,
       "prev_close": 9.4,
       "threshold": 0.07,
-      "btc_change_same_day": 0.0441
+      "btc_change_same_day": 0.0664
     },
     {
       "date": "2026-12-17",
@@ -1964,13 +1964,7 @@
       "to": 0.21,
       "change_pts": -23.0,
       "from_date": "2026-12-15",
-      "news": {
-        "headline": "Bitcoin (BTC-USD) Today: What\u2019s Driving the Cryptocurrency\u2019s Price and What Investors Should Watch Next - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSlhqclJPOU5BSjk0X0U3c2U1U09PdGVsR3p1QjdNUjEtdndUYTg0LXB2Mmk1VTdpeldtN3FBMFhBVklDV2hWa0FWNzFQalRmdjBrN3BNT08wbHhLMmNxZzVabDlnZDZiVUFkcHZZZ1VnVVQxaTVGVjVXNWttNEJsVWVmNnlaV213WkUzUGtwVVFNcmVnTEdJa213?oc=5",
-        "published": "Tue, 22 Dec 2026 14:34:25 GMT",
-        "publisher": "Yahoo Finance",
-        "via": "Google News RSS"
-      }
+      "news": null
     },
     {
       "date": "2026-12-19",
@@ -1990,27 +1984,6 @@
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VHdqdUk0SW83ZUkyMlN6YWtTbDRpUEQ5a0FEakMxQmNQVWgzWmplTFdXTUxyY3V4aWVzZFJPdldTM2FXNXRocmNnV1pBNERGQ0xVLS12WllZdk9xTFdyV2Vhejdja0loYTNZSWZ2eHhYdzI3by1EdWx3?oc=5",
         "published": "Sat, 19 Dec 2026 12:20:00 GMT",
         "publisher": "Nasdaq",
-        "via": "Google News RSS"
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "window": "24h",
-      "source": "kalshi",
-      "group": "BTC",
-      "market": "How low will BTC get in 2026",
-      "outcome": "Below $40,000.00",
-      "question": null,
-      "url": "https://kalshi.com/markets/kxbtcminy",
-      "from": 0.29,
-      "to": 0.44,
-      "change_pts": 15.0,
-      "from_date": "2026-12-14",
-      "news": {
-        "headline": "Current price of Bitcoin for December 15, 2026 - Fortune",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sa3NpcmVBNTdFQU81cDhqYjFSdXZmLVVXeFFpYnZVNk02dEgzeW5sVzlzVm9lQzVhRTB0WWJYNUxtNUtvTEVBdXlfdlY0NmNaZ1hwRWlrUnpub29yallOTHFBV0hMejA?oc=5",
-        "published": "Tue, 15 Dec 2026 12:00:00 GMT",
-        "publisher": "Fortune",
         "via": "Google News RSS"
       }
     }
@@ -2065,19 +2038,19 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.1385
+          "yes": 0.1405
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.0335
+          "yes": 0.036
         },
         {
           "outcome": "\u2193 30,000",
-          "yes": 0.019
+          "yes": 0.023
         },
         {
           "outcome": "\u2193 25,000",
-          "yes": 0.007
+          "yes": 0.0045
         }
       ]
     },
@@ -2123,7 +2096,7 @@
       "top": [
         {
           "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.0025
+          "yes": 0.0035
         }
       ]
     },
@@ -2208,19 +2181,19 @@
       "top": [
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.14
-        },
-        {
-          "outcome": "Below $35,000",
-          "yes": 0.03
+          "yes": 0.1
         },
         {
           "outcome": "Below $30,000",
           "yes": 0.03
         },
         {
+          "outcome": "Below $35,000",
+          "yes": 0.02
+        },
+        {
           "outcome": "Below $25,000",
-          "yes": 0.03
+          "yes": 0.02
         }
       ]
     },
@@ -2255,7 +2228,7 @@
         },
         {
           "outcome": "Before Apr 1, 2027",
-          "yes": 0.02
+          "yes": 0.04
         }
       ]
     },
@@ -2493,7 +2466,7 @@
       "tier": "NIBBLE",
       "label": "NIBBLE",
       "size": 0.25,
-      "mnav": 1.0196,
+      "mnav": 0.9983,
       "zone": "CHEAP",
       "preferred": "STRC",
       "criteria": {
@@ -2503,15 +2476,15 @@
         "in_official_call": false,
         "buyback_held_par": true,
         "dip_target": false,
-        "below_par": false
+        "below_par": true
       },
-      "reason": "CHEAP 1.02x, flywheel off, buyback-held par"
+      "reason": "CHEAP 1.00x, flywheel off, buyback-held par"
     },
     "ASST": {
       "tier": "WAIT",
       "label": "WAIT",
       "size": 0.0,
-      "mnav": 1.4635,
+      "mnav": 1.4329,
       "zone": "OVERVALUED",
       "preferred": "SATA",
       "criteria": {
@@ -2523,7 +2496,7 @@
         "dip_target": false,
         "below_par": false
       },
-      "reason": "VERY RICH 1.46x, flywheel off"
+      "reason": "VERY RICH 1.43x, flywheel off"
     }
   },
   "tier_sizes": {
@@ -2532,7 +2505,7 @@
     "BUY": 0.6,
     "STRONG_BUY": 1.0
   },
-  "tier_headline": "MSTR: NIBBLE 25% (CHEAP 1.02x, flywheel off, buyback-held par) \u00b7 ASST: WAIT",
+  "tier_headline": "MSTR: NIBBLE 25% (CHEAP 1.00x, flywheel off, buyback-held par) \u00b7 ASST: WAIT",
   "tier_hash": "ae0ed677052d",
   "tier_last_changed": {
     "date": "2026-12-11",

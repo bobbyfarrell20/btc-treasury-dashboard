@@ -18,13 +18,7 @@
    "to": 0.21,
    "change_pts": -23.0,
    "from_date": "2026-12-15",
-   "news": {
-    "headline": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSlhqclJPOU5BSjk0X0U3c2U1U09PdGVsR3p1QjdNUjEtdndUYTg0LXB2Mmk1VTdpeldtN3FBMFhBVklDV2hWa0FWNzFQalRmdjBrN3BNT08wbHhLMmNxZzVabDlnZDZiVUFkcHZZZ1VnVVQxaTVGVjVXNWttNEJsVWVmNnlaV213WkUzUGtwVVFNcmVnTEdJa213?oc=5",
-    "published": "Tue, 22 Dec 2026 14:34:25 GMT",
-    "publisher": "Yahoo Finance",
-    "via": "Google News RSS"
-   }
+   "news": null
   },
   {
    "date": "2026-12-19",
@@ -44,27 +38,6 @@
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VHdqdUk0SW83ZUkyMlN6YWtTbDRpUEQ5a0FEakMxQmNQVWgzWmplTFdXTUxyY3V4aWVzZFJPdldTM2FXNXRocmNnV1pBNERGQ0xVLS12WllZdk9xTFdyV2Vhejdja0loYTNZSWZ2eHhYdzI3by1EdWx3?oc=5",
     "published": "Sat, 19 Dec 2026 12:20:00 GMT",
     "publisher": "Nasdaq",
-    "via": "Google News RSS"
-   }
-  },
-  {
-   "date": "2026-12-15",
-   "window": "24h",
-   "source": "kalshi",
-   "group": "BTC",
-   "market": "How low will BTC get in 2026",
-   "outcome": "Below $40,000.00",
-   "question": null,
-   "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.29,
-   "to": 0.44,
-   "change_pts": 15.0,
-   "from_date": "2026-12-14",
-   "news": {
-    "headline": "Current price of Bitcoin for December 15, 2026 - Fortune",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sa3NpcmVBNTdFQU81cDhqYjFSdXZmLVVXeFFpYnZVNk02dEgzeW5sVzlzVm9lQzVhRTB0WWJYNUxtNUtvTEVBdXlfdlY0NmNaZ1hwRWlrUnpub29yallOTHFBV0hMejA?oc=5",
-    "published": "Tue, 15 Dec 2026 12:00:00 GMT",
-    "publisher": "Fortune",
     "via": "Google News RSS"
    }
   }
@@ -111,5 +84,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-22T21:05:56+00:00"
+ "generated_utc": "2026-12-23T01:28:04+00:00"
 }
