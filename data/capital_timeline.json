@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T04:46:16+00:00",
+ "generated_utc": "2026-12-23T14:49:04+00:00",
  "version": 1,
  "MSTR": {
   "basic_shares": [
@@ -527,7 +527,7 @@
    ],
    [
     "2026-12-23",
-    450772232.0,
+    450758321.0,
     "https://api.strategy.com/btc/kpiData",
     false
    ]
@@ -1065,7 +1065,7 @@
    ],
    [
     "2026-12-23",
-    104133831.0,
+    104132511.0,
     "https://api.strategy.com/btc/kpiData",
     false
    ]
@@ -1315,7 +1315,7 @@
    ],
    [
     "2026-12-23",
-    4738.0,
+    4737.0,
     "https://api.strategy.com/btc/mstrKpiData",
     false
    ]
@@ -1401,9 +1401,9 @@
     },
     {
      "date": "2026-12-23",
-     "anchor": 450772232,
+     "anchor": 450758321,
      "predicted_from_flows": 450704573.0,
-     "residual": 67659.0,
+     "residual": 53748.0,
      "src": "https://api.strategy.com/btc/kpiData"
     }
    ],
@@ -1517,9 +1517,9 @@
     },
     {
      "date": "2026-12-23",
-     "anchor": 104133831,
+     "anchor": 104132511,
      "predicted_from_flows": 104131422.0,
-     "residual": 2409.0,
+     "residual": 1089.0,
      "src": "https://api.strategy.com/btc/kpiData"
     }
    ],
@@ -1534,40 +1534,40 @@
    ]
   },
   "strategy_kpi_latest": {
-   "fetched_utc": "2026-12-23T04:46:16+00:00",
-   "timestamp_utc": "2026-12-22T21:00:00",
-   "market_cap_m": 27727.0,
-   "ev_m": 40944.0,
+   "fetched_utc": "2026-12-23T14:49:05+00:00",
+   "timestamp_utc": "2026-12-23T14:48:00",
+   "market_cap_m": 27040.0,
+   "ev_m": 40258.0,
    "debt_m": 6714.0,
    "pref_m": 11241.0,
-   "price": 61.51,
+   "price": 59.99,
    "per_ticker": {
     "MSTR": {
-     "shares": 450772232,
-     "price": 61.51
+     "shares": 450758321,
+     "price": 59.9878
     },
     "STRK": {
-     "shares": 14023399,
-     "price": 61.54
+     "shares": 14014934,
+     "price": 60.935
     },
     "STRF": {
-     "shares": 12837909,
-     "price": 94.33
+     "shares": 12835821,
+     "price": 93.8
     },
     "STRD": {
-     "shares": 14025268,
-     "price": 62.53
+     "shares": 14029972,
+     "price": 61.725
     },
     "STRC": {
-     "shares": 63247255,
-     "price": 98.36
+     "shares": 63251784,
+     "price": 98.1
     },
     "STRE": {
      "shares": 7754253,
      "price": 71.3157
     }
    },
-   "cash_m": 4738.0,
+   "cash_m": 4737.0,
    "date": "2026-12-23"
   },
   "pref_check": [
