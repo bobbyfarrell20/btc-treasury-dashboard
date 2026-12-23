@@ -18,7 +18,13 @@
    "to": 0.21,
    "change_pts": -23.0,
    "from_date": "2026-12-15",
-   "news": null
+   "news": {
+    "headline": "Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzh6TUxNQURDaEd1VW1KbUVYSGJDOUFDczZ2YVhnN1ZEa01vM25pUWJFQjc2Qjd6eWxHZEdtZ0hPM0xLUjFGT1cxeVVLTFpxWXducVJXSjBoZWhKNXZSalhZOGNXNGgyd3k4OTRNZGh0eTFwbG5WQUFqR3BtQjVCSDNpeXJTWGxpOHdhSDhvTVRWRERYM0E?oc=5",
+    "published": "Tue, 22 Dec 2026 23:55:03 GMT",
+    "publisher": "Yahoo Finance",
+    "via": "Google News RSS"
+   }
   },
   {
    "date": "2026-12-19",
@@ -84,5 +90,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-23T01:28:04+00:00"
+ "generated_utc": "2026-12-23T04:48:29+00:00"
 }
