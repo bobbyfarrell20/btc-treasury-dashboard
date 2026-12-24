@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-24T01:16:51+00:00",
+  "generated_utc": "2026-12-24T04:54:30+00:00",
   "as_of": "2026-12-23",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -30,7 +30,7 @@
     "also_valid": null,
     "lean": null,
     "notes": [],
-    "rotation_z": 1.184,
+    "rotation_z": 1.185,
     "per_asset": {
       "MSTR": {
         "preferred": "STRC",
@@ -42,7 +42,7 @@
         "buyback_held": false,
         "flywheel_state": "Stalled",
         "flywheel_effect": "STRC stalled \u2192 flywheel off for MSTR",
-        "mnav_ev": 1.0178,
+        "mnav_ev": 1.0177,
         "mnav_ev_pct": 0.139,
         "has_data": true
       },
@@ -1262,7 +1262,7 @@
         "peg_state": "SELL",
         "flywheel_code": "STALLED",
         "flywheel_state": "Stalled",
-        "mnav": 1.0178,
+        "mnav": 1.0177,
         "mnav_pct_1y": 0.139,
         "zone": "CHEAP",
         "low_fair": false,
@@ -1319,11 +1319,11 @@
       "flywheel_code": "STALLED",
       "overheated_floor": 1.25,
       "action": "SELL",
-      "mnav": 1.0178,
+      "mnav": 1.0177,
       "mnav_pct_1y": 0.139,
       "overheated": false,
       "price_chg_dip_window": -0.124,
-      "mnav_chg_dip_window": -0.0181
+      "mnav_chg_dip_window": -0.0182
     },
     "ASST": {
       "peg_state": "SELL",
@@ -1351,7 +1351,7 @@
     "cheapened_most": "MSTR",
     "mstr_price_change": -0.124,
     "asst_price_change": 0.076,
-    "mstr_mnav_change": -0.0181,
+    "mstr_mnav_change": -0.0182,
     "asst_mnav_change": 0.1058
   },
   "strc_buyback_support": true,
@@ -1461,24 +1461,24 @@
     "MSTR": 61.41,
     "ASST": 11.32,
     "btc": 47000.4688,
-    "mstr_mnav": 1.0178,
+    "mstr_mnav": 1.0177,
     "asst_mnav": 1.4948,
     "mnav_avg": 1.2563,
-    "mnav_spread": 0.477,
-    "spread_z": 1.184,
+    "mnav_spread": 0.4771,
+    "spread_z": 1.185,
     "ratio": 0.18433,
     "mstr_mnav_basic": 0.6888,
     "asst_mnav_basic": 0.703,
-    "mstr_mnav_ev": 1.0178,
+    "mstr_mnav_ev": 1.0177,
     "asst_mnav_ev": 1.4948,
     "mstr_mnav_diluted": 0.734,
     "asst_mnav_diluted": 0.7176,
-    "mstr_ev_m": 40901.6,
+    "mstr_ev_m": 40895.8,
     "asst_ev_m": 3115.9,
     "btc_chg": -0.0678,
     "mstr_chg": -0.124,
     "asst_chg": 0.076,
-    "mstr_mnav_chg": -0.0181,
+    "mstr_mnav_chg": -0.0182,
     "asst_mnav_chg": 0.1058,
     "mstr_nav_ps": 83.67,
     "asst_nav_ps": 15.77
@@ -1498,7 +1498,7 @@
         "overheated": false,
         "blocks_buys": false,
         "basis": "ev",
-        "mnav": 1.0178,
+        "mnav": 1.0177,
         "mnav_pct_1y": 0.139,
         "floor": 1.25,
         "percentile_min": 0.9,
@@ -1532,7 +1532,7 @@
         }
       },
       "all_in_ev": {
-        "mnav": 1.0178,
+        "mnav": 1.0177,
         "mnav_pct_1y": 0.139,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
@@ -1558,13 +1558,13 @@
       "diluted_equity_mnav": 0.734,
       "price": 61.41,
       "btc_held": 855000.0,
-      "basic_shares": 450757206.0,
-      "debt_m": 6714.0,
-      "preferred_notional_m": 11243.6,
-      "cash_m": 4737.0,
-      "enterprise_value_m": 40901.6,
+      "basic_shares": 450704573.0,
+      "debt_m": 6715.4,
+      "preferred_notional_m": 11242.6,
+      "cash_m": 4740.0,
+      "enterprise_value_m": 40895.8,
       "btc_nav_m": 40185,
-      "btc_nav_per_basic_share": 89.15
+      "btc_nav_per_basic_share": 89.16
     },
     "ASST": {
       "signal_basis": "ev",
@@ -1644,28 +1644,28 @@
     },
     "spread_z": {
       "basic": -0.39,
-      "ev": 1.184
+      "ev": 1.185
     },
     "relative_verdict": {
       "basic": "Neither is clearly cheaper vs its usual gap (spread z -0.39, within \u00b11); MSTR has the lower mNAV today (0.69x vs 0.70x)",
-      "ev": "MSTR is cheaper than ASST right now (spread z +1.18: ASST's premium is unusually high vs MSTR's)"
+      "ev": "MSTR is cheaper than ASST right now (spread z +1.19: ASST's premium is unusually high vs MSTR's)"
     },
     "relative_value": {
       "ev": {
         "basis": "ev",
         "lookback_trading_days": 252,
-        "mstr_mnav": 1.0178,
+        "mstr_mnav": 1.0177,
         "asst_mnav": 1.4948,
-        "ratio_now": 1.4687,
+        "ratio_now": 1.4688,
         "ratio_mean_1y": 1.206,
         "ratio_median_1y": 1.2264,
         "ratio_sd_1y": 0.1996,
         "ratio_z": 1.316,
         "ratio_pct_1y": 0.937,
-        "diff_now": 0.477,
+        "diff_now": 0.4771,
         "diff_mean_1y": 0.2191,
         "diff_sd_1y": 0.2178,
-        "diff_z": 1.184,
+        "diff_z": 1.185,
         "diff_pct_1y": 0.913,
         "verdict": "MSTR_CHEAP",
         "verdict_text": "MSTR cheap vs usual spread",
@@ -1999,19 +1999,19 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.1145
+          "yes": 0.0995
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.024
+          "yes": 0.022
         },
         {
           "outcome": "\u2193 30,000",
-          "yes": 0.0125
+          "yes": 0.0115
         },
         {
           "outcome": "\u2193 25,000",
-          "yes": 0.004
+          "yes": 0.0035
         }
       ]
     },
@@ -2108,7 +2108,7 @@
       "top": [
         {
           "outcome": "Will MicroStrategy be margin called in 2026?",
-          "yes": 0.007
+          "yes": 0.006
         }
       ]
     },
@@ -2185,7 +2185,7 @@
         },
         {
           "outcome": "Before Jul 1, 2027",
-          "yes": 0.07
+          "yes": 0.09
         },
         {
           "outcome": "Before Apr 1, 2027",
@@ -2427,7 +2427,7 @@
       "tier": "NIBBLE",
       "label": "NIBBLE",
       "size": 0.25,
-      "mnav": 1.0178,
+      "mnav": 1.0177,
       "zone": "CHEAP",
       "preferred": "STRC",
       "criteria": {
