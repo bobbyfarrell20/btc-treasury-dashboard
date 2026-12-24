@@ -2183,40 +2183,40 @@
   "date": "2026-12-23"
  },
  {
-  "fetched_utc": "2026-12-24T04:52:17+00:00",
-  "timestamp_utc": "2026-12-23T21:00:00",
-  "market_cap_m": 27681.0,
-  "ev_m": 40899.0,
+  "fetched_utc": "2026-12-24T14:34:14+00:00",
+  "timestamp_utc": "2026-12-24T14:34:00",
+  "market_cap_m": 28306.0,
+  "ev_m": 41523.0,
   "debt_m": 6714.0,
   "pref_m": 11241.0,
-  "price": 61.41,
+  "price": 62.8,
   "per_ticker": {
    "MSTR": {
-    "shares": 450757206,
-    "price": 61.41
+    "shares": 450768373,
+    "price": 62.795
    },
    "STRK": {
-    "shares": 14025157,
-    "price": 63.6
+    "shares": 14027994,
+    "price": 64.3
    },
    "STRF": {
-    "shares": 12843647,
-    "price": 94.21
+    "shares": 12835128,
+    "price": 94.74
    },
    "STRD": {
-    "shares": 14023551,
-    "price": 65.39
+    "shares": 14017120,
+    "price": 65.42
    },
    "STRC": {
-    "shares": 63243957,
-    "price": 98.46
+    "shares": 63243025,
+    "price": 98.92
    },
    "STRE": {
     "shares": 7754253,
     "price": 71.3157
    }
   },
-  "cash_m": 4737.0,
+  "cash_m": 4738.0,
   "date": "2026-12-24"
  }
 ]

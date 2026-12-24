@@ -6,7 +6,7 @@
  },
  "jumps": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "window": "7d",
    "source": "kalshi",
    "group": "BTC",
@@ -14,15 +14,15 @@
    "outcome": "Below $40,000.00",
    "question": null,
    "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.43,
-   "to": 0.12,
+   "from": 0.42,
+   "to": 0.11,
    "change_pts": -31.0,
-   "from_date": "2026-12-16",
+   "from_date": "2026-12-17",
    "news": {
-    "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SMlZEalFuN2dmTmJLM1FRMm9waWpTcEJ0c0pmMUluVnByWVoyRGZGSkQ1SE53VnNpRkdVZm94azdyR1E1bC1JTDl4ekczMEdqMWdfd01sZWdmZ0REdEQzRWhOdUFLNWNBRVRzWlBZZGIxaWgzMG90Yk5LaUJSUdIBgwFBVV95cUxQVlpzSmdOb2NwcmZGYk45UTRjUms5aDlUd3FVZmZZOFhMdmF5d2VINEJDVC0xc2dlQmVEdXllUDhYNGlya0EzYlc2ckpNRFhYc1hNTDFCX1hWZVoyZ1JLcEx5YjhsRUxiSFlCVXNGd3FYTUxQam93d2QtU25PZGFXMEpNTQ?oc=5",
-    "published": "Wed, 23 Dec 2026 17:48:13 GMT",
-    "publisher": "CNBC",
+    "headline": "ChatGPT Predicts Bitcoin’s Price Every Christmas Until 2030 — Its Bull Case May Surprise You - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXBRTXdoRjJJSzVJbFN5Q1o5NV82OVBNc2lmS3JjRERnNmFlREs1X3ZMV0ZpUXlUVDdTQjdCM1prSFJKSG9ZTEhyOE5sODNyNHViY01CeU04STh4MlpDRUdBak9PeVhJMmlPc3IyYk00RENjcjhFQU0xTnd2WlVlT0hQQzUtejNIN0Vqb1VNU0Z4ZGkzZ19CbUhoMmlBekIyOGQ0?oc=5",
+    "published": "Thu, 24 Dec 2026 11:32:16 GMT",
+    "publisher": "Yahoo Finance",
     "via": "Google News RSS"
    }
   },
@@ -73,7 +73,7 @@
    "odds": [
     {
      "outcome": "Before Jan 1, 2027",
-     "yes": 0.003
+     "yes": 0.002
     }
    ]
   },
@@ -90,5 +90,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-24T04:54:30+00:00"
+ "generated_utc": "2026-12-24T14:36:28+00:00"
 }
