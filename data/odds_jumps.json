@@ -18,13 +18,7 @@
    "to": 0.11,
    "change_pts": -31.0,
    "from_date": "2026-12-17",
-   "news": {
-    "headline": "ChatGPT Predicts Bitcoin’s Price Every Christmas Until 2030 — Its Bull Case May Surprise You - Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXBRTXdoRjJJSzVJbFN5Q1o5NV82OVBNc2lmS3JjRERnNmFlREs1X3ZMV0ZpUXlUVDdTQjdCM1prSFJKSG9ZTEhyOE5sODNyNHViY01CeU04STh4MlpDRUdBak9PeVhJMmlPc3IyYk00RENjcjhFQU0xTnd2WlVlT0hQQzUtejNIN0Vqb1VNU0Z4ZGkzZ19CbUhoMmlBekIyOGQ0?oc=5",
-    "published": "Thu, 24 Dec 2026 11:32:16 GMT",
-    "publisher": "Yahoo Finance",
-    "via": "Google News RSS"
-   }
+   "news": null
   },
   {
    "date": "2026-12-19",
@@ -39,13 +33,7 @@
    "to": 0.24,
    "change_pts": -17.0,
    "from_date": "2026-12-18",
-   "news": {
-    "headline": "Will Bitcoin Crash in 2027? What the Data Says. - Nasdaq",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VHdqdUk0SW83ZUkyMlN6YWtTbDRpUEQ5a0FEakMxQmNQVWgzWmplTFdXTUxyY3V4aWVzZFJPdldTM2FXNXRocmNnV1pBNERGQ0xVLS12WllZdk9xTFdyV2Vhejdja0loYTNZSWZ2eHhYdzI3by1EdWx3?oc=5",
-    "published": "Sat, 19 Dec 2026 12:20:00 GMT",
-    "publisher": "Nasdaq",
-    "via": "Google News RSS"
-   }
+   "news": null
   }
  ],
  "summary": [
@@ -90,5 +78,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-24T14:48:54+00:00"
+ "generated_utc": "2026-12-24T15:34:06+00:00"
 }
