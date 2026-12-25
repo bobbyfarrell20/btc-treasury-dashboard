@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-25T15:35:46+00:00",
+  "generated_utc": "2026-12-25T20:56:35+00:00",
   "as_of": "2026-12-24",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1733,10 +1733,10 @@
       "change_pts": -36.0,
       "from_date": "2026-12-18",
       "news": {
-        "headline": "BTC price news: Bitcoin zooms above $50,000 in Christmas rally - CoinDesk",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUVMVkdndWJJWm5yVVRPbUY1VGxPOWdMbzZxWDUzZDczSEVRdURfWTUxYmw0S0NYeXFERU50S1F1YnAxSjRYWVRiMnJfUmdBbzRFS3JkSl8xcURHaWJXTmJrRGFUZzR1ZjhfWjhGY2EteDZva1RfMnk4QUo1VFMzd09GU01USnNMWHhKUXVYYzVNZzhhRVhHelVYN3RyOS01MUxvZC15UW1UTmpGd3ZuU29n?oc=5",
-        "published": "Fri, 25 Dec 2026 11:21:34 GMT",
-        "publisher": "CoinDesk",
+        "headline": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 \u2018Shock\u2019 - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5",
+        "published": "Fri, 25 Dec 2026 20:07:43 GMT",
+        "publisher": "Forbes",
         "via": "Google News RSS"
       }
     },
@@ -1812,15 +1812,15 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.0405
+          "yes": 0.0395
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.0105
+          "yes": 0.0095
         },
         {
           "outcome": "\u2193 30,000",
-          "yes": 0.006
+          "yes": 0.0055
         },
         {
           "outcome": "\u2193 25,000",
@@ -1870,7 +1870,7 @@
       "top": [
         {
           "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.0035
+          "yes": 0.0025
         }
       ]
     },
@@ -1955,7 +1955,7 @@
       "top": [
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.03
+          "yes": 0.05
         },
         {
           "outcome": "Below $35,000",
@@ -1990,7 +1990,7 @@
       "top": [
         {
           "outcome": "Before Jan 1, 2028",
-          "yes": 0.19
+          "yes": 0.17
         },
         {
           "outcome": "Before Oct 1, 2027",
