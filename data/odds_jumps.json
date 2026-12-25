@@ -6,7 +6,7 @@
  },
  "jumps": [
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "window": "7d",
    "source": "kalshi",
    "group": "BTC",
@@ -14,15 +14,15 @@
    "outcome": "Below $40,000.00",
    "question": null,
    "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.42,
-   "to": 0.11,
-   "change_pts": -31.0,
-   "from_date": "2026-12-17",
+   "from": 0.41,
+   "to": 0.05,
+   "change_pts": -36.0,
+   "from_date": "2026-12-18",
    "news": {
-    "headline": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? - 24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ3FUbjhNVFV0ZVRyaFdzeGhxRDdPZGlJenFDcHF0TTRuTFA4RW1fR081UVRObzJqUEVEWWNDaXRfdVd2dXRvSFVveDJJTUZoWE9EM1BKR0RrOC1HUWZ3QkdETUlaZDBpSnpIRE1aLTdJQXJiOVBIYURmaVZ2di0wZXptTGJ5ekRmWGZYNkR5ejdZNGUza0pmSkczM3BSOHZGcVQ0TVVaN0tmVmZmTF9QZU5vYlVybEUtRU9aeWltQl9lcll0MGJEcUM0NjZfdjJqNUsw?oc=5",
-    "published": "Thu, 24 Dec 2026 19:01:00 GMT",
-    "publisher": "24/7 Wall St.",
+    "headline": "BTC price news: Bitcoin zooms above $50,000 in Christmas rally - CoinDesk",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUVMVkdndWJJWm5yVVRPbUY1VGxPOWdMbzZxWDUzZDczSEVRdURfWTUxYmw0S0NYeXFERU50S1F1YnAxSjRYWVRiMnJfUmdBbzRFS3JkSl8xcURHaWJXTmJrRGFUZzR1ZjhfWjhGY2EteDZva1RfMnk4QUo1VFMzd09GU01USnNMWHhKUXVYYzVNZzhhRVhHelVYN3RyOS01MUxvZC15UW1UTmpGd3ZuU29n?oc=5",
+    "published": "Fri, 25 Dec 2026 11:21:34 GMT",
+    "publisher": "CoinDesk",
     "via": "Google News RSS"
    }
   },
@@ -90,5 +90,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-25T04:40:46+00:00"
+ "generated_utc": "2026-12-25T14:53:46+00:00"
 }
