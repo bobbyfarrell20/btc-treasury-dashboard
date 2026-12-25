@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-25T14:53:46+00:00",
+  "generated_utc": "2026-12-25T15:35:46+00:00",
   "as_of": "2026-12-24",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1812,11 +1812,11 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.0385
+          "yes": 0.0405
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.0095
+          "yes": 0.0105
         },
         {
           "outcome": "\u2193 30,000",
