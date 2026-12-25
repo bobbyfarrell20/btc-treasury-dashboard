@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-25T01:11:55+00:00",
+  "generated_utc": "2026-12-25T04:40:46+00:00",
   "as_of": "2026-12-24",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -30,7 +30,7 @@
     "also_valid": null,
     "lean": null,
     "notes": [],
-    "rotation_z": 1.084,
+    "rotation_z": 1.085,
     "per_asset": {
       "MSTR": {
         "preferred": "STRC",
@@ -42,7 +42,7 @@
         "buyback_held": false,
         "flywheel_state": "Stalled",
         "flywheel_effect": "STRC stalled \u2192 flywheel off for MSTR",
-        "mnav_ev": 1.0205,
+        "mnav_ev": 1.0204,
         "mnav_ev_pct": 0.163,
         "has_data": true
       },
@@ -1066,7 +1066,7 @@
         "peg_state": "SELL",
         "flywheel_code": "STALLED",
         "flywheel_state": "Stalled",
-        "mnav": 1.0205,
+        "mnav": 1.0204,
         "mnav_pct_1y": 0.163,
         "zone": "CHEAP",
         "low_fair": false,
@@ -1123,11 +1123,11 @@
       "flywheel_code": "STALLED",
       "overheated_floor": 1.25,
       "action": "SELL",
-      "mnav": 1.0205,
+      "mnav": 1.0204,
       "mnav_pct_1y": 0.163,
       "overheated": false,
       "price_chg_dip_window": 0.0244,
-      "mnav_chg_dip_window": -0.0303
+      "mnav_chg_dip_window": -0.0304
     },
     "ASST": {
       "peg_state": "SELL",
@@ -1155,7 +1155,7 @@
     "cheapened_most": "MSTR",
     "mstr_price_change": 0.0244,
     "asst_price_change": 0.3002,
-    "mstr_mnav_change": -0.0303,
+    "mstr_mnav_change": -0.0304,
     "asst_mnav_change": 0.0703
   },
   "strc_buyback_support": true,
@@ -1265,24 +1265,24 @@
     "MSTR": 65.9,
     "ASST": 12.15,
     "btc": 49192.8125,
-    "mstr_mnav": 1.0205,
+    "mstr_mnav": 1.0204,
     "asst_mnav": 1.4774,
-    "mnav_avg": 1.249,
-    "mnav_spread": 0.4569,
-    "spread_z": 1.084,
+    "mnav_avg": 1.2489,
+    "mnav_spread": 0.457,
+    "spread_z": 1.085,
     "ratio": 0.18437,
-    "mstr_mnav_basic": 0.7063,
+    "mstr_mnav_basic": 0.7062,
     "asst_mnav_basic": 0.7209,
-    "mstr_mnav_ev": 1.0205,
+    "mstr_mnav_ev": 1.0204,
     "asst_mnav_ev": 1.4774,
     "mstr_mnav_diluted": 0.7525,
     "asst_mnav_diluted": 0.7359,
-    "mstr_ev_m": 42920.6,
+    "mstr_ev_m": 42917.3,
     "asst_ev_m": 3223.4,
     "btc_chg": 0.0494,
     "mstr_chg": 0.0244,
     "asst_chg": 0.3002,
-    "mstr_mnav_chg": -0.0303,
+    "mstr_mnav_chg": -0.0304,
     "asst_mnav_chg": 0.0703,
     "mstr_nav_ps": 87.57,
     "asst_nav_ps": 16.51
@@ -1302,7 +1302,7 @@
         "overheated": false,
         "blocks_buys": false,
         "basis": "ev",
-        "mnav": 1.0205,
+        "mnav": 1.0204,
         "mnav_pct_1y": 0.163,
         "floor": 1.25,
         "percentile_min": 0.9,
@@ -1312,7 +1312,7 @@
         "rule": "overheated = mNAV >= floor AND 1y percentile >= percentile_min; the zone label (VERY RICH = floor OR 90th pct) does not block buys"
       },
       "market_standard": {
-        "mnav": 0.7063,
+        "mnav": 0.7062,
         "mnav_pct_1y": 0.202,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
@@ -1336,7 +1336,7 @@
         }
       },
       "all_in_ev": {
-        "mnav": 1.0205,
+        "mnav": 1.0204,
         "mnav_pct_1y": 0.163,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
@@ -1362,13 +1362,13 @@
       "diluted_equity_mnav": 0.7525,
       "price": 65.9,
       "btc_held": 855000.0,
-      "basic_shares": 450758725.0,
-      "debt_m": 6714.0,
-      "preferred_notional_m": 11238.6,
-      "cash_m": 4737.0,
-      "enterprise_value_m": 42920.6,
+      "basic_shares": 450704573.0,
+      "debt_m": 6715.4,
+      "preferred_notional_m": 11240.5,
+      "cash_m": 4740.0,
+      "enterprise_value_m": 42917.3,
       "btc_nav_m": 42060,
-      "btc_nav_per_basic_share": 93.31
+      "btc_nav_per_basic_share": 93.32
     },
     "ASST": {
       "signal_basis": "ev",
@@ -1447,8 +1447,8 @@
       "btc_nav_per_basic_share": 16.85
     },
     "spread_z": {
-      "basic": -0.384,
-      "ev": 1.084
+      "basic": -0.383,
+      "ev": 1.085
     },
     "relative_verdict": {
       "basic": "Neither is clearly cheaper vs its usual gap (spread z -0.38, within \u00b11); MSTR has the lower mNAV today (0.71x vs 0.72x)",
@@ -1458,18 +1458,18 @@
       "ev": {
         "basis": "ev",
         "lookback_trading_days": 252,
-        "mstr_mnav": 1.0205,
+        "mstr_mnav": 1.0204,
         "asst_mnav": 1.4774,
-        "ratio_now": 1.4477,
+        "ratio_now": 1.4479,
         "ratio_mean_1y": 1.2072,
         "ratio_median_1y": 1.2268,
         "ratio_sd_1y": 0.2002,
-        "ratio_z": 1.202,
+        "ratio_z": 1.203,
         "ratio_pct_1y": 0.917,
-        "diff_now": 0.4569,
+        "diff_now": 0.457,
         "diff_mean_1y": 0.2202,
         "diff_sd_1y": 0.2183,
-        "diff_z": 1.084,
+        "diff_z": 1.085,
         "diff_pct_1y": 0.881,
         "verdict": "MSTR_CHEAP",
         "verdict_text": "MSTR cheap vs usual spread",
@@ -1479,18 +1479,18 @@
       "basic": {
         "basis": "basic",
         "lookback_trading_days": 252,
-        "mstr_mnav": 0.7063,
+        "mstr_mnav": 0.7062,
         "asst_mnav": 0.7209,
-        "ratio_now": 1.0207,
+        "ratio_now": 1.0208,
         "ratio_mean_1y": 1.1165,
         "ratio_median_1y": 1.1372,
         "ratio_sd_1y": 0.2388,
         "ratio_z": -0.401,
         "ratio_pct_1y": 0.302,
-        "diff_now": 0.0146,
+        "diff_now": 0.0147,
         "diff_mean_1y": 0.0924,
         "diff_sd_1y": 0.2029,
-        "diff_z": -0.384,
+        "diff_z": -0.383,
         "diff_pct_1y": 0.302,
         "verdict": "NORMAL",
         "verdict_text": "Spread normal",
@@ -1733,10 +1733,10 @@
       "change_pts": -31.0,
       "from_date": "2026-12-17",
       "news": {
-        "headline": "ChatGPT Predicts Bitcoin\u2019s Price Every Christmas Until 2030 \u2014 Its Bull Case May Surprise You - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXBRTXdoRjJJSzVJbFN5Q1o5NV82OVBNc2lmS3JjRERnNmFlREs1X3ZMV0ZpUXlUVDdTQjdCM1prSFJKSG9ZTEhyOE5sODNyNHViY01CeU04STh4MlpDRUdBak9PeVhJMmlPc3IyYk00RENjcjhFQU0xTnd2WlVlT0hQQzUtejNIN0Vqb1VNU0Z4ZGkzZ19CbUhoMmlBekIyOGQ0?oc=5",
-        "published": "Thu, 24 Dec 2026 11:32:16 GMT",
-        "publisher": "Yahoo Finance",
+        "headline": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold\u2019s Market Value? - 24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ3FUbjhNVFV0ZVRyaFdzeGhxRDdPZGlJenFDcHF0TTRuTFA4RW1fR081UVRObzJqUEVEWWNDaXRfdVd2dXRvSFVveDJJTUZoWE9EM1BKR0RrOC1HUWZ3QkdETUlaZDBpSnpIRE1aLTdJQXJiOVBIYURmaVZ2di0wZXptTGJ5ekRmWGZYNkR5ejdZNGUza0pmSkczM3BSOHZGcVQ0TVVaN0tmVmZmTF9QZU5vYlVybEUtRU9aeWltQl9lcll0MGJEcUM0NjZfdjJqNUsw?oc=5",
+        "published": "Thu, 24 Dec 2026 19:01:00 GMT",
+        "publisher": "24/7 Wall St.",
         "via": "Google News RSS"
       }
     },
@@ -1812,15 +1812,15 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.0495
+          "yes": 0.0485
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.015
+          "yes": 0.0145
         },
         {
           "outcome": "\u2193 30,000",
-          "yes": 0.009
+          "yes": 0.008
         },
         {
           "outcome": "\u2193 25,000",
@@ -1955,7 +1955,7 @@
       "top": [
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.04
+          "yes": 0.05
         },
         {
           "outcome": "Below $35,000",
@@ -2240,7 +2240,7 @@
       "tier": "NIBBLE",
       "label": "NIBBLE",
       "size": 0.25,
-      "mnav": 1.0205,
+      "mnav": 1.0204,
       "zone": "CHEAP",
       "preferred": "STRC",
       "criteria": {
