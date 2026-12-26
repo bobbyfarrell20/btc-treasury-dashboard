@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-25T20:56:35+00:00",
+  "generated_utc": "2026-12-26T01:01:08+00:00",
   "as_of": "2026-12-24",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1732,13 +1732,7 @@
       "to": 0.05,
       "change_pts": -36.0,
       "from_date": "2026-12-18",
-      "news": {
-        "headline": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 \u2018Shock\u2019 - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5",
-        "published": "Fri, 25 Dec 2026 20:07:43 GMT",
-        "publisher": "Forbes",
-        "via": "Google News RSS"
-      }
+      "news": null
     },
     {
       "date": "2026-12-19",
@@ -1812,15 +1806,15 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.0395
+          "yes": 0.0295
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.0095
+          "yes": 0.01
         },
         {
           "outcome": "\u2193 30,000",
-          "yes": 0.0055
+          "yes": 0.006
         },
         {
           "outcome": "\u2193 25,000",
@@ -1955,7 +1949,7 @@
       "top": [
         {
           "outcome": "Below $40,000.00",
-          "yes": 0.05
+          "yes": 0.03
         },
         {
           "outcome": "Below $35,000",

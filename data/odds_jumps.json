@@ -18,13 +18,7 @@
    "to": 0.05,
    "change_pts": -36.0,
    "from_date": "2026-12-18",
-   "news": {
-    "headline": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ - Forbes",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5",
-    "published": "Fri, 25 Dec 2026 20:07:43 GMT",
-    "publisher": "Forbes",
-    "via": "Google News RSS"
-   }
+   "news": null
   },
   {
    "date": "2026-12-19",
@@ -90,5 +84,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-25T20:56:35+00:00"
+ "generated_utc": "2026-12-26T01:01:08+00:00"
 }
