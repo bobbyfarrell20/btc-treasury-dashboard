@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-26T18:52:17+00:00",
+  "generated_utc": "2026-12-27T18:53:16+00:00",
   "as_of": "2026-12-24",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1720,7 +1720,7 @@
   "upcoming_events_7d": [],
   "odds_jumps": [
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "window": "7d",
       "source": "kalshi",
       "group": "BTC",
@@ -1728,36 +1728,15 @@
       "outcome": "Below $40,000.00",
       "question": null,
       "url": "https://kalshi.com/markets/kxbtcminy",
-      "from": 0.24,
-      "to": 0.05,
-      "change_pts": -19.0,
-      "from_date": "2026-12-19",
+      "from": 0.21,
+      "to": 0.03,
+      "change_pts": -18.0,
+      "from_date": "2026-12-20",
       "news": {
-        "headline": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC\u2019s Price? - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGhVa0xxaV81b0RrelBIWDVhNjhHbmt3TVI3aFE2eVh0MlZuYVd1c3NieTZHQnhqVDFBek9RUUFtVHViRTFwaEZrNlFwbnEwVnhmVnd6bU50d2R2a2ZhQ29qM2laaVNncnRKWWJlcE5Ed0lnbURYTkxIaXllRGc4RTcwcVM2N3JRMGloZWpma3hZWmp0VmNHdk1KVF9fWVhzajM2MndZaVVmWlJnUFdwODJQRFdKeUxkRUJwakxfNzM2YkE?oc=5",
-        "published": "Sat, 26 Dec 2026 16:03:00 GMT",
-        "publisher": "24/7 Wall St.",
-        "via": "Google News RSS"
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "window": "24h",
-      "source": "kalshi",
-      "group": "BTC",
-      "market": "How low will BTC get in 2026",
-      "outcome": "Below $40,000.00",
-      "question": null,
-      "url": "https://kalshi.com/markets/kxbtcminy",
-      "from": 0.41,
-      "to": 0.24,
-      "change_pts": -17.0,
-      "from_date": "2026-12-18",
-      "news": {
-        "headline": "Will Bitcoin Crash in 2027? What the Data Says. - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VHdqdUk0SW83ZUkyMlN6YWtTbDRpUEQ5a0FEakMxQmNQVWgzWmplTFdXTUxyY3V4aWVzZFJPdldTM2FXNXRocmNnV1pBNERGQ0xVLS12WllZdk9xTFdyV2Vhejdja0loYTNZSWZ2eHhYdzI3by1EdWx3?oc=5",
-        "published": "Sat, 19 Dec 2026 12:20:00 GMT",
-        "publisher": "Nasdaq",
+        "headline": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 \u2018Shock\u2019 - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFQyT1hLNG05UEU4dU1SdDlSYkluNnd5TFNFaW92akF0WDRoeWhkVW5GbTNDZE1vUjQxeE5wY0VxWFEyRWJoS05Lc2ktamllNDM0ZnNiRy03cWotZE1Fbm1faEE2NF9ETFNDeWNEeHN6ejZXZVVLSmpsLS1XY05qanVhdFhZYkdtNEVYUDJxeGJHWGhnMHNLMzB5ZXpkRnoxMG45Um10YTREYlJKOHhNdmZIcjRNejZEMFpYUWNLUUFjYzVFeFluTUpmdVQ4RzB1YUljUGJRN2RxUjVJ?oc=5",
+        "published": "Sun, 27 Dec 2026 12:35:00 GMT",
+        "publisher": "Forbes",
         "via": "Google News RSS"
       }
     }
@@ -1787,7 +1766,7 @@
       "odds": [
         {
           "outcome": "Before Jan 1, 2027",
-          "yes": 0.002
+          "yes": 0.003
         }
       ]
     },
@@ -1812,19 +1791,19 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.0305
+          "yes": 0.016
         },
         {
           "outcome": "\u2193 35,000",
-          "yes": 0.007
+          "yes": 0.006
         },
         {
           "outcome": "\u2193 30,000",
-          "yes": 0.0045
+          "yes": 0.0035
         },
         {
           "outcome": "\u2193 25,000",
-          "yes": 0.0025
+          "yes": 0.003
         }
       ]
     },
@@ -1847,7 +1826,7 @@
       "top": [
         {
           "outcome": "0 (0 bps)",
-          "yes": 0.9975
+          "yes": 0.9985
         },
         {
           "outcome": "1 (25 bps)",
@@ -1870,7 +1849,7 @@
       "top": [
         {
           "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.0025
+          "yes": 0.003
         }
       ]
     },
@@ -1881,7 +1860,7 @@
       "top": [
         {
           "outcome": "Crypto Market Structure legislation becomes law in 2026?",
-          "yes": 0.0015
+          "yes": 0.0005
         }
       ]
     },
@@ -1959,7 +1938,7 @@
         },
         {
           "outcome": "Below $35,000",
-          "yes": 0.02
+          "yes": 0.01
         },
         {
           "outcome": "Below $30,000",
@@ -1990,11 +1969,11 @@
       "top": [
         {
           "outcome": "Before Jan 1, 2028",
-          "yes": 0.18
+          "yes": 0.19
         },
         {
           "outcome": "Before Oct 1, 2027",
-          "yes": 0.15
+          "yes": 0.14
         },
         {
           "outcome": "Before Jul 1, 2027",
