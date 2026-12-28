@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27T18:51:02+00:00",
+ "generated_utc": "2026-12-28T14:57:17+00:00",
  "version": 1,
  "MSTR": {
   "basic_shares": [
@@ -527,7 +527,13 @@
    ],
    [
     "2026-12-27",
-    450758725.0,
+    455575338.0,
+    "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
+    false
+   ],
+   [
+    "2026-12-28",
+    455636826.0,
     "https://api.strategy.com/btc/kpiData",
     false
    ]
@@ -624,7 +630,7 @@
     false
    ],
    [
-    "2026-12-27",
+    "2026-12-28",
     6714.0,
     "https://api.strategy.com/btc/mstrKpiData",
     false
@@ -1065,7 +1071,13 @@
    ],
    [
     "2026-12-27",
-    104113962.0,
+    101653536.0,
+    "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
+    false
+   ],
+   [
+    "2026-12-28",
+    101653827.0,
     "https://api.strategy.com/btc/kpiData",
     false
    ]
@@ -1078,7 +1090,7 @@
     false
    ],
    [
-    "2026-12-27",
+    "2026-12-28",
     7749356,
     "https://api.strategy.com/btc/kpiData",
     false
@@ -1315,7 +1327,13 @@
    ],
    [
     "2026-12-27",
-    4737.0,
+    4780.0,
+    "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm",
+    false
+   ],
+   [
+    "2026-12-28",
+    4783.0,
     "https://api.strategy.com/btc/mstrKpiData",
     false
    ]
@@ -1400,10 +1418,10 @@
      "src": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm"
     },
     {
-     "date": "2026-12-27",
-     "anchor": 450758725,
-     "predicted_from_flows": 450704573.0,
-     "residual": 54152.0,
+     "date": "2026-12-28",
+     "anchor": 455636826,
+     "predicted_from_flows": 455575338.0,
+     "residual": 61488.0,
      "src": "https://api.strategy.com/btc/kpiData"
     }
    ],
@@ -1486,7 +1504,7 @@
      "src": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/"
     },
     {
-     "date": "2026-12-27",
+     "date": "2026-12-28",
      "anchor": 6714.0,
      "predicted_from_flows": 6715.414,
      "residual": -1.414,
@@ -1516,16 +1534,16 @@
      "src": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000044/"
     },
     {
-     "date": "2026-12-27",
-     "anchor": 104113962,
-     "predicted_from_flows": 104131422.0,
-     "residual": -17460.0,
+     "date": "2026-12-28",
+     "anchor": 101653827,
+     "predicted_from_flows": 101653536.0,
+     "residual": 291.0,
      "src": "https://api.strategy.com/btc/kpiData"
     }
    ],
    "pref_stre_shares": [
     {
-     "date": "2026-12-27",
+     "date": "2026-12-28",
      "anchor": 7749356,
      "predicted_from_flows": 7750000,
      "residual": -644,
@@ -1534,41 +1552,41 @@
    ]
   },
   "strategy_kpi_latest": {
-   "fetched_utc": "2026-12-27T18:51:03+00:00",
-   "timestamp_utc": "2026-12-24T18:00:00",
-   "market_cap_m": 29705.0,
-   "ev_m": 42923.0,
+   "fetched_utc": "2026-12-28T14:57:18+00:00",
+   "timestamp_utc": "2026-12-28T14:57:00",
+   "market_cap_m": 28655.0,
+   "ev_m": 41581.0,
    "debt_m": 6714.0,
-   "pref_m": 11241.0,
-   "price": 65.9,
+   "pref_m": 10995.0,
+   "price": 62.89,
    "per_ticker": {
     "MSTR": {
-     "shares": 450758725,
-     "price": 65.9
+     "shares": 455636826,
+     "price": 62.89
     },
     "STRK": {
-     "shares": 14015556,
-     "price": 65.57
+     "shares": 14014397,
+     "price": 65.29
     },
     "STRF": {
-     "shares": 12835068,
-     "price": 95.13
+     "shares": 12839117,
+     "price": 95.1
     },
     "STRD": {
-     "shares": 14019110,
-     "price": 66.98
+     "shares": 14030303,
+     "price": 66.0
     },
     "STRC": {
-     "shares": 63244228,
-     "price": 98.76
+     "shares": 60770010,
+     "price": 98.7
     },
     "STRE": {
      "shares": 7749356,
      "price": 72.6512
     }
    },
-   "cash_m": 4737.0,
-   "date": "2026-12-27"
+   "cash_m": 4783.0,
+   "date": "2026-12-28"
   },
   "pref_check": [
    {
@@ -1844,6 +1862,12 @@
     129445329.0,
     "https://www.sec.gov/Archives/edgar/data/1920406/000162828026080533/asst-20261221.htm",
     false
+   ],
+   [
+    "2026-12-24",
+    131857778.0,
+    "https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/asst-20261228.htm",
+    false
    ]
   ],
   "sata_shares": [
@@ -2098,6 +2122,12 @@
     14030176.0,
     "https://www.sec.gov/Archives/edgar/data/1920406/000162828026080533/asst-20261221.htm",
     false
+   ],
+   [
+    "2026-12-24",
+    14030176.0,
+    "https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/asst-20261228.htm",
+    false
    ]
   ],
   "sats_shares": [
@@ -2159,6 +2189,12 @@
     "2026-12-18",
     7177904.0,
     "https://www.sec.gov/Archives/edgar/data/1920406/000162828026080533/asst-20261221.htm",
+    false
+   ],
+   [
+    "2026-12-24",
+    7177904.0,
+    "https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/asst-20261228.htm",
     false
    ]
   ],
@@ -2377,6 +2413,12 @@
     "2026-12-18",
     470.215,
     "https://www.sec.gov/Archives/edgar/data/1920406/000162828026080533/asst-20261221.htm",
+    false
+   ],
+   [
+    "2026-12-24",
+    489.074,
+    "https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/asst-20261228.htm",
     false
    ]
   ],

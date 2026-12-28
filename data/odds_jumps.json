@@ -6,7 +6,7 @@
  },
  "jumps": [
   {
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "window": "7d",
    "source": "kalshi",
    "group": "BTC",
@@ -14,14 +14,14 @@
    "outcome": "Below $40,000.00",
    "question": null,
    "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.21,
+   "from": 0.26,
    "to": 0.03,
-   "change_pts": -18.0,
-   "from_date": "2026-12-20",
+   "change_pts": -23.0,
+   "from_date": "2026-12-21",
    "news": {
-    "headline": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ - Forbes",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFQyT1hLNG05UEU4dU1SdDlSYkluNnd5TFNFaW92akF0WDRoeWhkVW5GbTNDZE1vUjQxeE5wY0VxWFEyRWJoS05Lc2ktamllNDM0ZnNiRy03cWotZE1Fbm1faEE2NF9ETFNDeWNEeHN6ejZXZVVLSmpsLS1XY05qanVhdFhZYkdtNEVYUDJxeGJHWGhnMHNLMzB5ZXpkRnoxMG45Um10YTREYlJKOHhNdmZIcjRNejZEMFpYUWNLUUFjYzVFeFluTUpmdVQ4RzB1YUljUGJRN2RxUjVJ?oc=5",
-    "published": "Sun, 27 Dec 2026 12:35:00 GMT",
+    "headline": "‘Global Anarchy’—Trump’s Cuba Strike Fuels Massive 2027 Bitcoin Price Predictions As War Fears Hit Gold - Forbes",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeGMwRGtkU2JkSDlVbDRLVUlYZU14VmJTaEphZzZwUzN6SzhLUHIzNVBYNHBGa2NzdDFKRElDd05nbEJkX1FaY2ttQmtYNjNaem96MDZvUkdUWnJCbnR0QmxoN0lRVG5sRURwQkhCbkVyR1BPRzIyYUktQXROcG1rNXVoeExfemRMclk1N2lTSHZZNGlDV2ZPWXNOQktGZG5tLUFudWttWDViLXkybVBHM0FuQlQ3b1lCN0QwVnl5enRtVDZJODM1bUk5N0pnUTRlZkd6LVJ6c0w2NG1WSjFKcmw4M1FZbTJQR3pSbQ?oc=5",
+    "published": "Mon, 28 Dec 2026 11:12:22 GMT",
     "publisher": "Forbes",
     "via": "Google News RSS"
    }
@@ -52,7 +52,7 @@
    "odds": [
     {
      "outcome": "Before Jan 1, 2027",
-     "yes": 0.003
+     "yes": 0.001
     }
    ]
   },
@@ -69,5 +69,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-27T18:53:16+00:00"
+ "generated_utc": "2026-12-28T14:59:29+00:00"
 }
