@@ -19,7 +19,7 @@
    "change_pts": -20.0,
    "from_date": "2026-12-22",
    "news": {
-    "headline": "Current price of Bitcoin for Dec. 29, 2026 - Fortune",
+    "headline": "Current price of Bitcoin for December 29, 2026 - Fortune",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmVFRscm5LYzBnYllIU2FzaUIyN1ByUWlod25sVDFnSEUxNXRsZDg2Uk5rNmxORTdCSG4xT2VJNGk4UHlaaGVTZFBhZWVKY1JxVWJPZEJSTFh4SEE1cEtBcFM1SzFsV2M?oc=5",
     "published": "Tue, 29 Dec 2026 14:00:00 GMT",
     "publisher": "Fortune",
@@ -52,7 +52,7 @@
    "odds": [
     {
      "outcome": "Before Jan 1, 2027",
-     "yes": 0.001
+     "yes": 0.005
     }
    ]
   },
@@ -69,5 +69,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-29T16:21:19+00:00"
+ "generated_utc": "2026-12-29T22:22:14+00:00"
 }
