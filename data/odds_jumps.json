@@ -6,7 +6,7 @@
  },
  "jumps": [
   {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "window": "7d",
    "source": "kalshi",
    "group": "BTC",
@@ -14,15 +14,15 @@
    "outcome": "Below $40,000.00",
    "question": null,
    "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.26,
-   "to": 0.03,
-   "change_pts": -23.0,
-   "from_date": "2026-12-21",
+   "from": 0.21,
+   "to": 0.01,
+   "change_pts": -20.0,
+   "from_date": "2026-12-22",
    "news": {
-    "headline": "Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss - Barron's",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc3dBelJIQlNaZGdMOTY4RkNZVzRvbkw5ckRsYTM5OEFWR3hmTVVTQkRUQlZfV0RfdlE1SVhkQ3MyTXdoMFo5QWRHVk81b0UwV1VBd2IzajhTMVhUZERVR19yNFhYOHIxZ0RTcl9nNFRqVFRlU2Zub3lYRGZXbVN6eWZMZi1xX1FWdmpr?oc=5",
-    "published": "Mon, 28 Dec 2026 15:44:00 GMT",
-    "publisher": "Barron's",
+    "headline": "BTC price range on Dec 29, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeWZJdHBlMkRjdlptSy1hbDlscUFpa2xQeDBNT19rUUxOeVRKeGRtQlZJMm5xd1NhazhBRnpQc3dtYlFreW9RbTJaT2d4RGhEYjhYZ1l3ZllGVk9FWFFBS2c2Z3NWcnR1R0dkS19WTm9LQTRtM1B3ZjJZNE00TVpVbDB4N1kxMk51WGZ4bk9MSWhyRFljSUo0U3NYR2ZnVDhTMXZ6Ti1VaHA5eDd4WFFYTXVuTFRKQQ?oc=5",
+    "published": "Tue, 29 Dec 2026 05:10:27 GMT",
+    "publisher": "Robinhood",
     "via": "Google News RSS"
    }
   }
@@ -69,5 +69,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2026-12-29T02:16:52+00:00"
+ "generated_utc": "2026-12-29T05:56:27+00:00"
 }

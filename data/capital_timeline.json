@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T02:14:40+00:00",
+ "generated_utc": "2026-12-29T05:54:16+00:00",
  "version": 1,
  "MSTR": {
   "basic_shares": [
@@ -532,7 +532,7 @@
     false
    ],
    [
-    "2026-12-28",
+    "2026-12-29",
     455644654.0,
     "https://api.strategy.com/btc/kpiData",
     false
@@ -630,7 +630,7 @@
     false
    ],
    [
-    "2026-12-28",
+    "2026-12-29",
     6714.0,
     "https://api.strategy.com/btc/mstrKpiData",
     false
@@ -1076,7 +1076,7 @@
     false
    ],
    [
-    "2026-12-28",
+    "2026-12-29",
     101641761.0,
     "https://api.strategy.com/btc/kpiData",
     false
@@ -1090,7 +1090,7 @@
     false
    ],
    [
-    "2026-12-28",
+    "2026-12-29",
     7749356,
     "https://api.strategy.com/btc/kpiData",
     false
@@ -1332,7 +1332,7 @@
     false
    ],
    [
-    "2026-12-28",
+    "2026-12-29",
     4783.0,
     "https://api.strategy.com/btc/mstrKpiData",
     false
@@ -1418,7 +1418,7 @@
      "src": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm"
     },
     {
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "anchor": 455644654,
      "predicted_from_flows": 455575338.0,
      "residual": 69316.0,
@@ -1504,7 +1504,7 @@
      "src": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/"
     },
     {
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "anchor": 6714.0,
      "predicted_from_flows": 6715.414,
      "residual": -1.414,
@@ -1534,7 +1534,7 @@
      "src": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000044/"
     },
     {
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "anchor": 101641761,
      "predicted_from_flows": 101653536.0,
      "residual": -11775.0,
@@ -1543,7 +1543,7 @@
    ],
    "pref_stre_shares": [
     {
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "anchor": 7749356,
      "predicted_from_flows": 7750000,
      "residual": -644,
@@ -1552,7 +1552,7 @@
    ]
   },
   "strategy_kpi_latest": {
-   "fetched_utc": "2026-12-29T02:14:41+00:00",
+   "fetched_utc": "2026-12-29T05:54:17+00:00",
    "timestamp_utc": "2026-12-28T21:00:00",
    "market_cap_m": 28979.0,
    "ev_m": 41905.0,
@@ -1586,7 +1586,7 @@
     }
    },
    "cash_m": 4783.0,
-   "date": "2026-12-28"
+   "date": "2026-12-29"
   },
   "pref_check": [
    {
