@@ -437,7 +437,14 @@
      "ASST": -0.0128,
      "ASST_mnav_ev": -0.0018
     },
-    "7d": null,
+    "7d": {
+     "to": "2026-12-31",
+     "BTC": 0.0276,
+     "MSTR": 0.0089,
+     "MSTR_mnav_ev": -0.0203,
+     "ASST": 0.0209,
+     "ASST_mnav_ev": -0.0168
+    },
     "30d": null
    }
   },
@@ -459,7 +466,14 @@
      "ASST": -0.0128,
      "ASST_mnav_ev": -0.0018
     },
-    "7d": null,
+    "7d": {
+     "to": "2026-12-31",
+     "BTC": 0.0276,
+     "MSTR": 0.0089,
+     "MSTR_mnav_ev": -0.0203,
+     "ASST": 0.0209,
+     "ASST_mnav_ev": -0.0168
+    },
     "30d": null
    }
   },
@@ -517,7 +531,14 @@
    "reason": "No flywheel ON (STRC cooling off \u2192 flywheel off for MSTR; SATA stalled \u2192 flywheel off for ASST): wait (no buy right now)",
    "initial": false,
    "after": {
-    "1d": null,
+    "1d": {
+     "to": "2026-12-31",
+     "BTC": 0.0122,
+     "MSTR": 0.0652,
+     "MSTR_mnav_ev": 0.0321,
+     "ASST": 0.0459,
+     "ASST_mnav_ev": 0.0101
+    },
     "7d": null,
     "30d": null
    }
