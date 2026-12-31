@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2026-12-31T02:20:59+00:00",
+  "generated_utc": "2026-12-31T05:01:18+00:00",
   "as_of": "2026-12-30",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -754,7 +754,7 @@
         },
         {
           "t": 1798664340,
-          "c": 99.24
+          "c": 99.26
         }
       ],
       "sparkline_par": 100.0,
@@ -1451,13 +1451,13 @@
     "mnav_spread": 0.471,
     "spread_z": 1.124,
     "ratio": 0.19,
-    "mstr_mnav_basic": 0.6661,
+    "mstr_mnav_basic": 0.666,
     "asst_mnav_basic": 0.7046,
     "mstr_mnav_ev": 0.9687,
     "asst_mnav_ev": 1.4397,
     "mstr_mnav_diluted": 0.7092,
     "asst_mnav_diluted": 0.7189,
-    "mstr_ev_m": 41361.9,
+    "mstr_ev_m": 41361.5,
     "asst_ev_m": 3195.6,
     "btc_chg": 0.129,
     "mstr_chg": 0.0997,
@@ -1492,7 +1492,7 @@
         "rule": "overheated = mNAV >= floor AND 1y percentile >= percentile_min; the zone label (VERY RICH = floor OR 90th pct) does not block buys"
       },
       "market_standard": {
-        "mnav": 0.6661,
+        "mnav": 0.666,
         "mnav_pct_1y": 0.075,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
@@ -1542,13 +1542,13 @@
       "diluted_equity_mnav": 0.7092,
       "price": 62.42,
       "btc_held": 855000.0,
-      "basic_shares": 455639218.0,
-      "debt_m": 6714.0,
-      "preferred_notional_m": 10989.9,
-      "cash_m": 4783.0,
-      "enterprise_value_m": 41361.9,
+      "basic_shares": 455575338.0,
+      "debt_m": 6715.4,
+      "preferred_notional_m": 10989.1,
+      "cash_m": 4780.0,
+      "enterprise_value_m": 41361.5,
       "btc_nav_m": 42700,
-      "btc_nav_per_basic_share": 93.71
+      "btc_nav_per_basic_share": 93.73
     },
     "ASST": {
       "signal_basis": "ev",
@@ -1659,15 +1659,15 @@
       "basic": {
         "basis": "basic",
         "lookback_trading_days": 252,
-        "mstr_mnav": 0.6661,
+        "mstr_mnav": 0.666,
         "asst_mnav": 0.7046,
-        "ratio_now": 1.0578,
+        "ratio_now": 1.058,
         "ratio_mean_1y": 1.1132,
         "ratio_median_1y": 1.1277,
         "ratio_sd_1y": 0.2375,
-        "ratio_z": -0.233,
-        "ratio_pct_1y": 0.333,
-        "diff_now": 0.0385,
+        "ratio_z": -0.232,
+        "ratio_pct_1y": 0.337,
+        "diff_now": 0.0386,
         "diff_mean_1y": 0.0896,
         "diff_sd_1y": 0.2019,
         "diff_z": -0.253,
@@ -1970,19 +1970,19 @@
       "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
       "top": [
         {
-          "outcome": "\u2193 35,000",
-          "yes": 0.0015
-        },
-        {
-          "outcome": "\u2193 30,000",
-          "yes": 0.0015
-        },
-        {
           "outcome": "\u2193 25,000",
           "yes": 0.0015
         },
         {
-          "outcome": "\u2193 40,000",
+          "outcome": "\u2191 90,000",
+          "yes": 0.001
+        },
+        {
+          "outcome": "\u2191 110,000",
+          "yes": 0.001
+        },
+        {
+          "outcome": "\u2191 130,000",
           "yes": 0.001
         }
       ]
