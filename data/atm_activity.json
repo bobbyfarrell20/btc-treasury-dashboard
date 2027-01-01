@@ -280,6 +280,28 @@
       "note": "no ATM activity; closed $90.40; still well below $100; 162k volume"
     }
   },
+  "2026-12-03": {
+    "STRC": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2128595921629769889",
+      "note": "no ATM activity"
+    },
+    "SATA": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2128595921629769889",
+      "note": "no ATM activity"
+    }
+  },
+  "2026-12-04": {
+    "SATA": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2128958343838351797",
+      "note": "no ATM activity; closed $75.54; still well below $100; weekly recap: zero ATM all week"
+    }
+  },
   "2026-12-07": {
     "STRC": {
       "shares_sold": 0,
@@ -334,6 +356,104 @@
       "btc_raised": 0,
       "source_url": "https://x.com/STRC_live/status/2131132638232498333",
       "note": "no ATM activity; closed $70.92; still well below $100"
+    }
+  },
+  "2026-12-11": {
+    "STRC": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2131495045928767506",
+      "note": "no ATM activity; closed $92.04; still well below $100; weekly recap: zero ATM all week"
+    },
+    "SATA": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2131495085082595793",
+      "note": "no ATM activity; closed $70.08; still well below $100; weekly recap: zero ATM all week"
+    }
+  },
+  "2026-12-14": {
+    "STRC": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2132582186482028914",
+      "note": "no ATM activity; closed $93.48; still well below $100"
+    },
+    "SATA": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2132582186482028914",
+      "note": "no ATM activity; closed $67.93; still well below $100"
+    }
+  },
+  "2026-12-15": {
+    "STRC": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2132944573529747878",
+      "note": "no ATM activity; closed $92.50; still well below $100"
+    },
+    "SATA": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2132944573529747878",
+      "note": "no ATM activity; closed $67.03; still well below $100"
+    }
+  },
+  "2026-12-16": {
+    "STRC": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2133306962641109336",
+      "note": "no ATM activity; closed $89.63; still well below $100"
+    },
+    "SATA": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2133306962641109336",
+      "note": "no ATM activity; closed $67.51; still well below $100"
+    }
+  },
+  "2026-12-17": {
+    "STRC": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2133669350968009009",
+      "note": "no ATM activity; closed $94.35; still well below $100"
+    },
+    "SATA": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2133669350968009009",
+      "note": "no ATM activity; closed $72.76; still well below $100"
+    }
+  },
+  "2026-12-18": {
+    "STRC": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2134031736061186142",
+      "note": "no ATM activity; closed $95.06; still below par; weekly recap: zero ATM all week"
+    },
+    "SATA": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2134031771226280211",
+      "note": "no ATM activity; closed $76.78; still well below $100; weekly recap: zero ATM all week"
+    }
+  },
+  "2026-12-21": {
+    "STRC": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2135118904179478861",
+      "note": "no ATM activity; closed $96.69; still below par"
+    },
+    "SATA": {
+      "shares_sold": 0,
+      "btc_raised": 0,
+      "source_url": "https://x.com/STRC_live/status/2135118904179478861",
+      "note": "no ATM activity; closed $76.89; still well below $100"
     }
   }
 }
