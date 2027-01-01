@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2027-01-01T05:23:37+00:00",
+  "generated_utc": "2027-01-01T14:54:21+00:00",
   "as_of": "2026-12-31",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1448,7 +1448,7 @@
   "values": {
     "MSTR": 64.1,
     "ASST": 11.98,
-    "btc": 49322.4375,
+    "btc": 49323.1875,
     "mstr_mnav": 0.9989,
     "asst_mnav": 1.465,
     "mnav_avg": 1.232,
@@ -1459,7 +1459,7 @@
     "asst_mnav_basic": 0.7206,
     "mstr_mnav_ev": 0.9989,
     "asst_mnav_ev": 1.465,
-    "mstr_mnav_diluted": 0.7375,
+    "mstr_mnav_diluted": 0.7374,
     "asst_mnav_diluted": 0.7353,
     "mstr_ev_m": 42124.4,
     "asst_ev_m": 3211.4,
@@ -1543,7 +1543,7 @@
           "anticip_score": 0.0
         }
       },
-      "diluted_equity_mnav": 0.7375,
+      "diluted_equity_mnav": 0.7374,
       "price": 64.1,
       "btc_held": 855000.0,
       "basic_shares": 455575338.0,
@@ -1899,12 +1899,7 @@
       "short": "BTC in 2026",
       "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
       "source": "polymarket",
-      "odds": [
-        {
-          "outcome": "\u2191 100,000",
-          "yes": 0.0005
-        }
-      ]
+      "odds": []
     },
     {
       "short": "Fed Oct 28",
@@ -1936,24 +1931,7 @@
       "source": "polymarket",
       "label": "BTC price targets hit in 2026",
       "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
-      "top": [
-        {
-          "outcome": "\u2193 40,000",
-          "yes": 0.0005
-        },
-        {
-          "outcome": "\u2193 35,000",
-          "yes": 0.0005
-        },
-        {
-          "outcome": "\u2191 250,000",
-          "yes": 0.0005
-        },
-        {
-          "outcome": "\u2193 15,000",
-          "yes": 0.0005
-        }
-      ]
+      "top": []
     },
     {
       "source": "polymarket",
@@ -1971,46 +1949,19 @@
       "source": "polymarket",
       "label": "Fed cuts in 2026",
       "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2026",
-      "top": [
-        {
-          "outcome": "0 (0 bps)",
-          "yes": 0.9995
-        },
-        {
-          "outcome": "10 (250 bps)",
-          "yes": 0.0035
-        },
-        {
-          "outcome": "11 (275 bps)",
-          "yes": 0.0005
-        },
-        {
-          "outcome": "1 (25 bps)",
-          "yes": 0.0005
-        }
-      ]
+      "top": []
     },
     {
       "source": "polymarket",
       "label": "CLARITY Act signed in 2026",
       "url": "https://polymarket.com/event/clarity-act-signed-into-law-in-2026",
-      "top": [
-        {
-          "outcome": "Clarity Act (H.R.3633) signed into law in 2026?",
-          "yes": 0.0005
-        }
-      ]
+      "top": []
     },
     {
       "source": "polymarket",
       "label": "Market-structure law in 2026",
       "url": "https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088",
-      "top": [
-        {
-          "outcome": "Crypto Market Structure legislation becomes law in 2026?",
-          "yes": 0.0005
-        }
-      ]
+      "top": []
     },
     {
       "source": "polymarket",
@@ -2028,12 +1979,7 @@
       "source": "polymarket",
       "label": "MSTR BTC holdings by Dec 31",
       "url": "https://polymarket.com/event/will-microstrategy-announce-holding-800k-btc-by-december-31-2026",
-      "top": [
-        {
-          "outcome": "1M+",
-          "yes": 0.0005
-        }
-      ]
+      "top": []
     },
     {
       "source": "polymarket",
@@ -2045,12 +1991,7 @@
       "source": "polymarket",
       "label": "MSTR margin called in 2026",
       "url": "https://polymarket.com/event/will-microstrategy-be-margin-called-in-2026",
-      "top": [
-        {
-          "outcome": "Will MicroStrategy be margin called in 2026?",
-          "yes": 0.004
-        }
-      ]
+      "top": []
     },
     {
       "source": "kalshi",
@@ -2082,12 +2023,12 @@
       "url": "https://kalshi.com/markets/kxcryptostructure",
       "top": [
         {
-          "outcome": "Before Oct 1, 2027",
-          "yes": 0.17
-        },
-        {
           "outcome": "Before Jan 1, 2028",
           "yes": 0.16
+        },
+        {
+          "outcome": "Before Oct 1, 2027",
+          "yes": 0.12
         },
         {
           "outcome": "Before Jul 1, 2027",
@@ -2095,7 +2036,7 @@
         },
         {
           "outcome": "Before Apr 1, 2027",
-          "yes": 0.05
+          "yes": 0.04
         }
       ]
     },
