@@ -439,11 +439,11 @@
     },
     "7d": {
      "to": "2026-12-31",
-     "BTC": 0.0036,
+     "BTC": 0.0027,
      "MSTR": -0.0273,
-     "MSTR_mnav_ev": -0.0221,
+     "MSTR_mnav_ev": -0.0212,
      "ASST": -0.014,
-     "ASST_mnav_ev": -0.0105
+     "ASST_mnav_ev": -0.0097
     },
     "30d": null
    }
@@ -468,11 +468,11 @@
     },
     "7d": {
      "to": "2026-12-31",
-     "BTC": 0.0036,
+     "BTC": 0.0027,
      "MSTR": -0.0273,
-     "MSTR_mnav_ev": -0.0221,
+     "MSTR_mnav_ev": -0.0212,
      "ASST": -0.014,
-     "ASST_mnav_ev": -0.0105
+     "ASST_mnav_ev": -0.0097
     },
     "30d": null
    }
@@ -533,11 +533,11 @@
    "after": {
     "1d": {
      "to": "2026-12-31",
-     "BTC": -0.0115,
+     "BTC": -0.0123,
      "MSTR": 0.0269,
-     "MSTR_mnav_ev": 0.0301,
+     "MSTR_mnav_ev": 0.0312,
      "ASST": 0.0101,
-     "ASST_mnav_ev": 0.0166
+     "ASST_mnav_ev": 0.0175
     },
     "7d": null,
     "30d": null
