@@ -4,29 +4,7 @@
   "jump_7d_pts": 15,
   "window_days": 7
  },
- "jumps": [
-  {
-   "date": "2026-12-29",
-   "window": "7d",
-   "source": "kalshi",
-   "group": "BTC",
-   "market": "How low will BTC get in 2026",
-   "outcome": "Below $40,000.00",
-   "question": null,
-   "url": "https://kalshi.com/markets/kxbtcminy",
-   "from": 0.21,
-   "to": 0.01,
-   "change_pts": -20.0,
-   "from_date": "2026-12-22",
-   "news": {
-    "headline": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000 - CNBC",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ybm9TZjFYNjAycHd4c0gtcVc5c2ZzOWk1UW45bGZVLVp4NXBSVjJsNHdyQ2tiZ2hIZW9PUWduQ05nbEJjNVdRbGZfSDljcDgyc04yQ3o4anRjT01KTW5yV1R2R1Z3amJlS253Q3VxMjlxb1FyQ3fSAXtBVV95cUxNZnlqVC1WYVA0eG5XcGptUnJBUUlGR3g5dHVmaDFoQll4eXFzQkszNGFlcHVGRm1veW1JcDQ3LXRHSkpESXIzTzdWSlhKUTNveFdlUFVkQ0U0LUpWQkR0UDlxRXFOdnhzekRkc2RXRm03MUp5Njc0SzlPWDA?oc=5",
-    "published": "Wed, 30 Dec 2026 06:06:23 GMT",
-    "publisher": "CNBC",
-    "via": "Google News RSS"
-   }
-  }
- ],
+ "jumps": [],
  "summary": [
   {
    "short": "BTC in 2026",
@@ -49,12 +27,7 @@
    "short": "CLARITY law in 2026",
    "url": "https://kalshi.com/markets/kxcryptostructure",
    "source": "kalshi",
-   "odds": [
-    {
-     "outcome": "Before Jan 1, 2027",
-     "yes": 0.01
-    }
-   ]
+   "odds": []
   },
   {
    "short": "House",
@@ -69,5 +42,5 @@
    "odds": []
   }
  ],
- "generated_utc": "2027-01-01T02:34:05+00:00"
+ "generated_utc": "2027-01-01T05:23:37+00:00"
 }

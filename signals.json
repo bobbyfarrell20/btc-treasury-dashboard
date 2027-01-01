@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2027-01-01T02:34:05+00:00",
+  "generated_utc": "2027-01-01T05:23:37+00:00",
   "as_of": "2026-12-31",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -478,7 +478,7 @@
         },
         {
           "t": 1798664340,
-          "c": 99.26
+          "c": 99.24
         },
         {
           "t": 1798727400,
@@ -1455,13 +1455,13 @@
     "mnav_spread": 0.4661,
     "spread_z": 1.093,
     "ratio": 0.1869,
-    "mstr_mnav_basic": 0.6926,
+    "mstr_mnav_basic": 0.6925,
     "asst_mnav_basic": 0.7206,
     "mstr_mnav_ev": 0.9989,
     "asst_mnav_ev": 1.465,
     "mstr_mnav_diluted": 0.7375,
     "asst_mnav_diluted": 0.7353,
-    "mstr_ev_m": 42124.2,
+    "mstr_ev_m": 42124.4,
     "asst_ev_m": 3211.4,
     "btc_chg": 0.1213,
     "mstr_chg": 0.1952,
@@ -1496,7 +1496,7 @@
         "rule": "overheated = mNAV >= floor AND 1y percentile >= percentile_min; the zone label (VERY RICH = floor OR 90th pct) does not block buys"
       },
       "market_standard": {
-        "mnav": 0.6926,
+        "mnav": 0.6925,
         "mnav_pct_1y": 0.167,
         "zone": "CHEAP",
         "zone_display": "CHEAP",
@@ -1546,13 +1546,13 @@
       "diluted_equity_mnav": 0.7375,
       "price": 64.1,
       "btc_held": 855000.0,
-      "basic_shares": 455631825.0,
-      "debt_m": 6714.0,
-      "preferred_notional_m": 10986.2,
-      "cash_m": 4782.0,
-      "enterprise_value_m": 42124.2,
+      "basic_shares": 455575338.0,
+      "debt_m": 6715.4,
+      "preferred_notional_m": 10986.6,
+      "cash_m": 4780.0,
+      "enterprise_value_m": 42124.4,
       "btc_nav_m": 42171,
-      "btc_nav_per_basic_share": 92.55
+      "btc_nav_per_basic_share": 92.57
     },
     "ASST": {
       "signal_basis": "ev",
@@ -1663,15 +1663,15 @@
       "basic": {
         "basis": "basic",
         "lookback_trading_days": 252,
-        "mstr_mnav": 0.6926,
+        "mstr_mnav": 0.6925,
         "asst_mnav": 0.7206,
-        "ratio_now": 1.0404,
+        "ratio_now": 1.0406,
         "ratio_mean_1y": 1.1125,
         "ratio_median_1y": 1.1268,
         "ratio_sd_1y": 0.2374,
-        "ratio_z": -0.304,
+        "ratio_z": -0.303,
         "ratio_pct_1y": 0.313,
-        "diff_now": 0.028,
+        "diff_now": 0.0281,
         "diff_mean_1y": 0.089,
         "diff_sd_1y": 0.2018,
         "diff_z": -0.302,
@@ -1893,29 +1893,7 @@
     }
   ],
   "upcoming_events_7d": [],
-  "odds_jumps": [
-    {
-      "date": "2026-12-29",
-      "window": "7d",
-      "source": "kalshi",
-      "group": "BTC",
-      "market": "How low will BTC get in 2026",
-      "outcome": "Below $40,000.00",
-      "question": null,
-      "url": "https://kalshi.com/markets/kxbtcminy",
-      "from": 0.21,
-      "to": 0.01,
-      "change_pts": -20.0,
-      "from_date": "2026-12-22",
-      "news": {
-        "headline": "The boldest bitcoin predictions for 2027 are in \u2014 from $25,000 to $150,000 - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ybm9TZjFYNjAycHd4c0gtcVc5c2ZzOWk1UW45bGZVLVp4NXBSVjJsNHdyQ2tiZ2hIZW9PUWduQ05nbEJjNVdRbGZfSDljcDgyc04yQ3o4anRjT01KTW5yV1R2R1Z3amJlS253Q3VxMjlxb1FyQ3fSAXtBVV95cUxNZnlqVC1WYVA0eG5XcGptUnJBUUlGR3g5dHVmaDFoQll4eXFzQkszNGFlcHVGRm1veW1JcDQ3LXRHSkpESXIzTzdWSlhKUTNveFdlUFVkQ0U0LUpWQkR0UDlxRXFOdnhzekRkc2RXRm03MUp5Njc0SzlPWDA?oc=5",
-        "published": "Wed, 30 Dec 2026 06:06:23 GMT",
-        "publisher": "CNBC",
-        "via": "Google News RSS"
-      }
-    }
-  ],
+  "odds_jumps": [],
   "key_odds": [
     {
       "short": "BTC in 2026",
@@ -1938,12 +1916,7 @@
       "short": "CLARITY law in 2026",
       "url": "https://kalshi.com/markets/kxcryptostructure",
       "source": "kalshi",
-      "odds": [
-        {
-          "outcome": "Before Jan 1, 2027",
-          "yes": 0.01
-        }
-      ]
+      "odds": []
     },
     {
       "short": "House",
@@ -1966,11 +1939,7 @@
       "top": [
         {
           "outcome": "\u2193 40,000",
-          "yes": 0.001
-        },
-        {
-          "outcome": "\u2191 120,000",
-          "yes": 0.001
+          "yes": 0.0005
         },
         {
           "outcome": "\u2193 35,000",
@@ -1978,6 +1947,10 @@
         },
         {
           "outcome": "\u2191 250,000",
+          "yes": 0.0005
+        },
+        {
+          "outcome": "\u2193 15,000",
           "yes": 0.0005
         }
       ]
@@ -2004,15 +1977,15 @@
           "yes": 0.9995
         },
         {
-          "outcome": "1 (25 bps)",
-          "yes": 0.001
-        },
-        {
           "outcome": "10 (250 bps)",
-          "yes": 0.0005
+          "yes": 0.0035
         },
         {
           "outcome": "11 (275 bps)",
+          "yes": 0.0005
+        },
+        {
+          "outcome": "1 (25 bps)",
           "yes": 0.0005
         }
       ]
@@ -2083,47 +2056,13 @@
       "source": "kalshi",
       "label": "How high will BTC get in 2026",
       "url": "https://kalshi.com/markets/kxbtcmaxy",
-      "top": [
-        {
-          "outcome": "Above $99,999.99",
-          "yes": 0.01
-        },
-        {
-          "outcome": "Above $199,999.99",
-          "yes": 0.01
-        },
-        {
-          "outcome": "Above $109,999.99",
-          "yes": 0.01
-        },
-        {
-          "outcome": "Above $119,999.99",
-          "yes": 0.01
-        }
-      ]
+      "top": []
     },
     {
       "source": "kalshi",
       "label": "How low will BTC get in 2026",
       "url": "https://kalshi.com/markets/kxbtcminy",
-      "top": [
-        {
-          "outcome": "Below $40,000.00",
-          "yes": 0.01
-        },
-        {
-          "outcome": "Below $35,000",
-          "yes": 0.01
-        },
-        {
-          "outcome": "Below $30,000",
-          "yes": 0.01
-        },
-        {
-          "outcome": "Below $25,000",
-          "yes": 0.01
-        }
-      ]
+      "top": []
     },
     {
       "source": "kalshi",
@@ -2148,7 +2087,7 @@
         },
         {
           "outcome": "Before Jan 1, 2028",
-          "yes": 0.14
+          "yes": 0.16
         },
         {
           "outcome": "Before Jul 1, 2027",
