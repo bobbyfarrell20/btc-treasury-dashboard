@@ -21,7 +21,7 @@
     "new": "STAY_BTC"
   },
   "_hash_note": "signal_hash changes when the recommendation, also_valid, any preferred peg state (on for the call = RUNNING_HOT/ON, hashed alike; WARMING_UP and COOLING_OFF hash as WATCH, STALLED as SELL; ON held by buybacks hashes as WATCH) or any overheated flag changes; last_changed is the most recent trading day it changed.",
-  "generated_utc": "2027-01-01T22:25:37+00:00",
+  "generated_utc": "2027-01-02T02:51:02+00:00",
   "as_of": "2026-12-31",
   "disclaimer": "Rules-based indicator, not financial advice.",
   "recommendation_detail": {
@@ -1684,15 +1684,24 @@
     }
   },
   "latest_big_move": {
-    "date": "2026-12-24",
-    "asset": "MSTR",
-    "change": 0.0731,
-    "close": 65.9,
-    "prev_close": 61.41,
-    "threshold": 0.07,
-    "btc_change_same_day": 0.0466
+    "date": "2027-01-01",
+    "asset": "BTC",
+    "change": -0.0403,
+    "close": 47337.4414,
+    "prev_close": 49323.1875,
+    "threshold": 0.04,
+    "btc_change_same_day": -0.0403
   },
   "big_moves_last_30d": [
+    {
+      "date": "2027-01-01",
+      "asset": "BTC",
+      "change": -0.0403,
+      "close": 47337.4414,
+      "prev_close": 49323.1875,
+      "threshold": 0.04,
+      "btc_change_same_day": -0.0403
+    },
     {
       "date": "2026-12-24",
       "asset": "MSTR",
@@ -2024,7 +2033,7 @@
       "top": [
         {
           "outcome": "Before Jan 1, 2028",
-          "yes": 0.17
+          "yes": 0.16
         },
         {
           "outcome": "Before Oct 1, 2027",
@@ -2036,7 +2045,7 @@
         },
         {
           "outcome": "Before Apr 1, 2027",
-          "yes": 0.03
+          "yes": 0.04
         }
       ]
     },
